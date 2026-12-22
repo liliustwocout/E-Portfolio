@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ha-giang",
+    "place": { "en": "Hà Giang", "vi": "Hà Giang" },
+    "province": { "en": "Hà Giang", "vi": "Hà Giang" },
+    "date": "TODO",
+    "caption": { "en": "Mã Pì Lèng pass, the jade-green Nho Quế river.", "vi": "Đèo Mã Pì Lèng, sông Nho Quế xanh ngọc." },
+    "clip": "P7.ha-giang.clip",
+    "poster": "P7.ha-giang.album-1",
+    "album": ["P7.ha-giang.album-1", "P7.ha-giang.album-2", "P7.ha-giang.album-3"],
+    "stamp": "G10.stamp-ha-giang",
+    "lat": 23.08, "lon": 105.0
+  },
+  {
+    "id": "tam-dao",
+    "place": { "en": "Tam Đảo", "vi": "Tam Đảo" },
+    "province": { "en": "Vĩnh Phúc", "vi": "Vĩnh Phúc" },
+    "date": "TODO",
+    "caption": { "en": "A little town inside the clouds.", "vi": "Thị trấn nằm trong mây." },
+    "clip": "P7.tam-dao.clip",
+    "poster": "P7.tam-dao.album-1",
+    "album": ["P7.tam-dao.album-1", "P7.tam-dao.album-2", "P7.tam-dao.album-3"],
+    "stamp": "G10.stamp-tam-dao",
+    "lat": 21.46, "lon": 105.64
+  },
+  {
+    "id": "ta-xua",
+    "isOrigin": true,
+    "place": { "en": "Tà Xùa", "vi": "Tà Xùa" },
+    "province": { "en": "Sơn La", "vi": "Sơn La" },
+    "date": "TODO",
+    "caption": { "en": "Where the journey begins: the dinosaur-spine ridge above a sea of clouds.", "vi": "Nơi hành trình bắt đầu: sống lưng khủng long trên biển mây." },
+    "clip": "P7.ta-xua.clip",
+    "poster": "P7.ta-xua.album-1",
+    "album": ["P7.ta-xua.album-1", "P7.ta-xua.album-2", "P7.ta-xua.album-3"],
+    "stamp": "G10.stamp-ta-xua",
+    "lat": 21.31, "lon": 104.47
+  }
+]

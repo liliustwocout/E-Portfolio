@@ -1,0 +1,9 @@
+{
+  "groups": [
+    { "id": "ai-cv", "label": { "en": "AI / Computer Vision", "vi": "AI / Thị giác máy tính" }, "does": { "en": "Teaching machines to see, understand and answer", "vi": "Dạy máy nhìn, hiểu và trả lời" }, "items": ["PyTorch", "YOLO", "OpenCV", "LangGraph", "Ollama"] },
+    { "id": "backend", "label": { "en": "Backend", "vi": "Backend" }, "does": { "en": "Takes the data in, works on it, keeps it safe", "vi": "Nhận dữ liệu, xử lý rồi cất giữ" }, "items": ["FastAPI", "Django", "PostgreSQL"] },
+    { "id": "frontend", "label": { "en": "Frontend", "vi": "Frontend" }, "does": { "en": "What people see and touch", "vi": "Phần người dùng nhìn thấy và chạm vào" }, "items": ["React", "Next.js", "Three.js"] },
+    { "id": "hardware", "label": { "en": "Hardware", "vi": "Phần cứng" }, "does": { "en": "Measures the real world and sends it home", "vi": "Đo thế giới thật rồi gửi số liệu về" }, "items": ["ESP32", "Raspberry Pi", "RS-485 / Modbus"] },
+    { "id": "devops", "label": { "en": "DevOps", "vi": "DevOps" }, "does": { "en": "Packs it, tests it, ships it to a server", "vi": "Đóng gói, kiểm tra rồi đưa lên máy chủ" }, "items": ["Docker", "GitHub Actions", "VPS / Caddy"] }
+  ]
+}

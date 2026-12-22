@@ -1,0 +1,36 @@
+/* S09: dusk turns to night over the last stop. --night runs 0 → 1 with the scroll. */
+.s09 { min-height: 0; overflow: visible; background: #1b2550; height: calc(100vh + 150vh + var(--in, 0vh)); cursor: default; }
+.s09__stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.s09__plate > .s09__night { opacity: var(--night); }
+.s09__plate::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, rgb(255 249 238 / calc(.34 * (1 - var(--night)))), transparent 55%); pointer-events: none; }
+.s09--art .s09__beam { opacity: calc(.4 + .6 * var(--night)); }
+.nightsky, .s09__flies { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.s09__flies { opacity: calc(.15 + .85 * var(--night)); }
+/* warm light breathing from the train's headlights and the platform lamp (measured on the painting) */
+.s09__lamps { position: absolute; left: var(--mid); bottom: 0; translate: -50% 0; width: max(100cqw, 177.78cqh); height: max(56.25cqw, 100cqh); opacity: var(--night); pointer-events: none; mix-blend-mode: screen; }
+.s09__lamps i { position: absolute; width: 15%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 214 130 / .75), rgb(255 180 90 / .25) 45%, transparent); animation: lampGlow 3.6s ease-in-out infinite; }
+.s09__lamps i:nth-child(1) { left: 66.9%; top: 79.1%; width: 11%; } .s09__lamps i:nth-child(2) { left: 73.5%; top: 79.1%; width: 11%; animation-delay: -.8s; } .s09__lamps i:nth-child(3) { left: 86.9%; top: 65.6%; animation-delay: -1.9s; }
+@keyframes lampGlow { 0%, 100% { transform: scale(.92); opacity: .8; } 45% { transform: scale(1.1); opacity: 1; } 52% { opacity: .82; } 60% { opacity: 1; } }
+
+.s09 .s09__inner { position: sticky; top: 0; height: 100vh; margin-top: -100vh; box-sizing: border-box; padding: 5vh 0 3vh; display: flex; flex-direction: column; justify-content: center; text-align: left; pointer-events: none; }
+.s09__inner > * { pointer-events: auto; }
+.s09__inner > :is(h2, p) { pointer-events: none; }
+.s09__title { font-size: clamp(48px, 6.4vw, 100px); line-height: 1; transition: color .5s; }
+.s09__next { margin: .5rem 0 1.6rem; font-size: clamp(1.1rem, 1.7vw, 1.4rem); transition: color .5s; }
+.s09__thanks { margin: 1.6rem 0 0; transition: color .5s; } .s09__foot { margin-top: .5rem; transition: color .5s; }
+.s09__sky { margin: .2rem 0 0; font-weight: 600; color: #ffe9b8; opacity: calc((var(--night) - .5) * 2); }
+.s09.is-night :is(.s09__title, .s09__next, .s09__thanks, .s09__foot) { color: #fff6df; text-shadow: 0 2px 16px rgb(10 16 46 / .8); }
+.s09 .rticket { transform-origin: 0 100%; transform: rotate(calc(-7deg + 6deg * min(1, var(--night) * 2.2))) translate3d(calc((1 - min(1, var(--night) * 2.2)) * -8vw), calc((1 - min(1, var(--night) * 2.2)) * 26vh), 0); transition: transform .5s cubic-bezier(.2,.9,.3,1.1); }
+.s09 .rticket:hover { transform: rotate(0deg) translateY(-6px); }
+.s09.is-night .rticket { box-shadow: 0 0 60px rgb(255 206 120 / .32), 0 24px 44px rgb(6 10 34 / .6); }
+
+@media (prefers-reduced-motion: reduce) { .s09 { height: auto; } .s09 .s09__inner { position: relative; height: auto; min-height: 100vh; } .s09 .rticket { transform: none; } }
+@media (max-width: 1099px), (max-height: 640px) {
+  .s09 { height: auto; }
+  .s09 .s09__inner { position: relative; height: auto; display: block; text-align: center; padding: 34vh 0 6vh; margin-top: calc(-100vh + var(--in, 0vh)); margin-inline: auto; }
+  .s09 .rticket { transform: rotate(-1deg); text-align: left; }
+  .s09.is-night :is(.s09__next, .s09__thanks, .s09__foot) { background: rgb(18 26 66 / .78); }
+}
+.s09 .rticket :is(small, header, button, span) { font-family: var(--font-body); letter-spacing: 0; text-transform: none; }
+.s09 .rticket__head span { font-size: 1.02rem; font-weight: 700; } .s09 .rticket__head span[lang='ja'] { font-family: var(--font-jp); margin-right: 1.9rem; }
+.s09 .rticket small { font-size: .92rem; } .s09 .rticket__links a { font-size: 1.05rem; }
