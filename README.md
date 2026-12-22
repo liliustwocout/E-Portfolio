@@ -14,3 +14,7 @@ npm test
 ## Thay tư liệu
 
 Bỏ file vào `raw-assets/<thư mục>` (xem `raw-assets/CHECKLIST.md`), xuất bằng `npm run media:img` / `media:loop`, rồi sửa `src` của ô tương ứng trong `frontend/src/content/media.json`.
+
+## Logo và icon
+
+Logo vẽ trong `frontend/scripts/art/make-brand.mjs`. Sửa ở đó rồi chạy `node scripts/art/make-brand.mjs` để xuất lại favicon, icon điện thoại và logo. Ảnh hiện khi chia sẻ link: `node scripts/art/make-og.mjs`.

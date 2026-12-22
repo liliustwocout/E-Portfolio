@@ -11,7 +11,6 @@
     "vi": "Sinh viên năm cuối ngành CNTT (Việt–Nhật) tại Đại học Phenikaa, học viên chương trình AI in Action – Vingroup Applied AI Talent Program (AI20K, khoá 5) tại VinUniversity. Mình thích làm trọn một hệ thống: từ dữ liệu, mô hình, backend tới giao diện người dùng chạm vào. Quan tâm nhất tới thị giác máy tính, LLM agent và AI cho robotics."
   },
   "stats": [
-    { "value": 3.57, "decimals": 2, "suffix": "", "label": { "en": "GPA / 4.0", "vi": "GPA / 4.0" } },
     { "value": "N3", "label": { "en": "JLPT", "vi": "JLPT" } },
     { "value": 705, "decimals": 0, "suffix": "", "label": { "en": "TOEIC", "vi": "TOEIC" } },
     { "value": 4, "decimals": 0, "prefix": "Top ", "suffix": "", "label": { "en": "PSI 2026 Innovation & Startup", "vi": "PSI 2026 Đổi mới & Khởi nghiệp" } },

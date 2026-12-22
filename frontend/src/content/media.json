@@ -547,6 +547,27 @@
       "fallback": "G14.demo-day"
     },
     {
+      "id": "P4.internship.vinrobotics",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "VinRobotics internship (if allowed)",
+        "vi": "Thực tập VinRobotics (nếu được phép đăng)"
+      },
+      "need": {
+        "vi": "Thực tập VinRobotics (nếu được phép đăng)",
+        "en": "VinRobotics internship (if allowed)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.robotics-lab"
+    },
+    {
       "id": "P4.internship.phenikaax",
       "kind": "image",
       "group": "P4",
@@ -3591,6 +3612,27 @@
       "fallback": null
     },
     {
+      "id": "G14.robotics-lab",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/robotics-lab-864.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: Robotics lab",
+        "vi": "Tranh: Phòng lab robot"
+      },
+      "need": {
+        "vi": "Tranh: Phòng lab robot",
+        "en": "Painting: Robotics lab"
+      },
+      "spec": "Tranh Gemini web · Gemini web painting",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
       "id": "G14.ai-studio",
       "kind": "image",
       "group": "G",
@@ -3881,6 +3923,27 @@
         "en": "Gold cup with a ball"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.vinrobotics",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/vinrobotics-365.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Robot arm holding a sprout",
+        "vi": "Cánh tay robot cầm mầm cây"
+      },
+      "need": {
+        "vi": "Cánh tay robot cầm mầm cây",
+        "en": "Robot arm holding a sprout"
+      },
+      "spec": "Tranh Gemini web · Gemini web painting",
       "folder": "gen/N",
       "fallback": null
     },

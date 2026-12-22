@@ -10,7 +10,7 @@ describe('StatTag', () => {
   afterEach(() => vi.useRealTimers())
 
   it('shows the final value at once under reduced motion', () => {
-    render(<StatTag value={3.57} decimals={2} label="GPA" />)
+    render(<StatTag value={3.57} decimals={2} label="Score" />)
     expect(screen.getByTestId('stat-value')).toHaveTextContent(/^3\.57$/)
   })
   it('appends the suffix and prepends the prefix', () => {
