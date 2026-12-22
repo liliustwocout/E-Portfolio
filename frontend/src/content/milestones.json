@@ -12,5 +12,6 @@
   { "id": "innoworks", "date": "Aug 2026", "title": { "en": "Top 20 AIoT Developer", "vi": "Top 20 AIoT Developer" }, "desc": { "en": "Innoworks 2026.", "vi": "Innoworks 2026." }, "image": "P6.innoworks" },
   { "id": "ai20k", "date": "Nov – Dec 2026", "title": { "en": "AI20K Build Phase", "vi": "AI20K Build Phase" }, "desc": { "en": "Project Manager of EstateSmart at VinUniversity.", "vi": "Quản lý dự án EstateSmart tại VinUniversity." }, "image": "P6.ai20k" },
   { "id": "psi-2026", "date": "Dec 2026", "title": { "en": "Top 4 · PSI 2026", "vi": "Top 4 · PSI 2026" }, "desc": { "en": "SmartBilliard.", "vi": "SmartBilliard." }, "image": "P6.psi-2026" },
-  { "id": "next", "date": "Next", "title": { "en": "Next station: AI / Robotics internship", "vi": "Ga kế tiếp: thực tập AI / Robotics" }, "desc": { "en": "Maybe at your company.", "vi": "Có thể là ở công ty của bạn." }, "image": null }
+  { "id": "vinrobotics", "date": "", "title": { "en": "Intern · VinRobotics", "vi": "Thực tập · VinRobotics" }, "desc": { "en": "Vingroup's robotics company.", "vi": "Công ty robot của Vingroup." }, "image": null },
+  { "id": "next", "date": "Next", "title": { "en": "Next station: AI / Robotics", "vi": "Ga kế tiếp: AI / Robotics" }, "desc": { "en": "Maybe at your company.", "vi": "Có thể là ở công ty của bạn." }, "image": null }
 ]

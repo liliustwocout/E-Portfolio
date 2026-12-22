@@ -16,7 +16,7 @@ const C = {
 const PHOTOS = [
   { id: 'P4.ai20k.class', name: { en: 'AI20K class', vi: 'Lớp học AI20K' }, note: { en: 'VinUniversity, 2026', vi: 'VinUniversity, 2026' } },
   { id: 'P4.ai20k.team', name: { en: 'Building with the team', vi: 'Làm sản phẩm cùng nhóm' }, note: { en: 'AI20K Build Phase', vi: 'AI20K Build Phase' } },
-  { id: 'P4.ai20k.demo-day', name: { en: 'Demo day', vi: 'Demo day' }, note: { en: 'AI20K, 2026', vi: 'AI20K, 2026' } },
+  { id: 'P4.internship.vinrobotics', name: { en: 'Intern VinRobotics', vi: 'Intern VinRobotics' }, note: { en: 'Robotics, Vingroup', vi: 'Robotics, Vingroup' } },
   { id: 'P4.internship.phenikaax', name: { en: 'Intern at PhenikaaX', vi: 'Thực tập ở PhenikaaX' }, note: { en: 'May – Jun 2025', vi: '05 – 06/2025' } },
   { id: 'P4.internship.ai-studio', name: { en: 'Intern at AI-Studio', vi: 'Thực tập ở AI-Studio' }, note: { en: 'Aug 2023 – Jul 2024', vi: '08/2023 – 07/2024' } },
   { id: 'P8.experience-1' }, { id: 'P8.experience-2' }, { id: 'P8.experience-3' },

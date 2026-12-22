@@ -8,7 +8,7 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x))
 function Face({ award, lang, side }) {
   const ref = useRef(null)
   useEffect(() => { drawCardFace(ref.current.getContext('2d'), award, lang, side) }, [award, lang, side])
-  return <canvas ref={ref} className={`hang__face hang__face--${side}`} width={CARD_W} height={CARD_H} />
+  return <canvas ref={ref} className={`award__face award__face--${side}`} width={CARD_W} height={CARD_H} />
 }
 
 // The award cards of LanyardCards without WebGL: same place, same faces; each one is a pendulum on a springy cord.
@@ -32,7 +32,7 @@ export default function HangingCards({ awards, lang, progress, lanterns, held })
 
   useEffect(() => {
     if (!w) return
-    const els = [...row.current.querySelectorAll('.hang')], L = h * CORD
+    const els = [...row.current.querySelectorAll('.award')], L = h * CORD
     let raf = 0, last = performance.now(), was = null
     const tick = (now) => {
       const dt = clamp((now - last) / 1000, 0.001, 0.033); last = now
@@ -88,11 +88,11 @@ export default function HangingCards({ awards, lang, progress, lanterns, held })
           <img key={i} src={lanterns} alt="" draggable="false" style={{ left: (i - 1) * sw, top: h * ROPE_TOP, width: sw }} />
         ))}
         {w > 0 && awards.map((a, i) => (
-          <div key={a.id} className="hang" style={{ left: hooks[i].x, top: hooks[i].y }}>
-            <span className="hang__cord" style={{ height: h * CORD }} />
-            <div className="hang__card" style={{ width: cw, height: ch }} onPointerDown={(e) => take(e, i, a.id)}>
-              <span className="hang__clip" />
-              <div className={`hang__turn ${flipped[a.id] ? 'is-back' : ''}`}><Face award={a} lang={lang} side="front" /><Face award={a} lang={lang} side="back" /></div>
+          <div key={a.id} className="award" style={{ left: hooks[i].x, top: hooks[i].y }}>
+            <span className="award__cord" style={{ height: h * CORD }} />
+            <div className="award__card" style={{ width: cw, height: ch }} onPointerDown={(e) => take(e, i, a.id)}>
+              <span className="award__clip" />
+              <div className={`award__turn ${flipped[a.id] ? 'is-back' : ''}`}><Face award={a} lang={lang} side="front" /><Face award={a} lang={lang} side="back" /></div>
             </div>
           </div>
         ))}

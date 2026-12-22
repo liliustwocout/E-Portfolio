@@ -30,7 +30,7 @@ function Keepsake({ m }) {
 function Sign({ m, lang }) {
   return (
     <div className="stop__sign">
-      <p className="stop__date">{m.date}</p>
+      {m.date && <p className="stop__date">{m.date}</p>}
       <h3 className="stop__title">{t(m.title, lang)}</h3>
       <p className="stop__desc">{t(m.desc, lang)}</p>
     </div>
@@ -80,7 +80,7 @@ export default function S07Timeline() {
         <ol className="s07__stops">
           {ms.map((m, i) => {
             const d = i - at, near = clamp01(1 - Math.abs(d) * 1.25), pop = near * near * (3 - 2 * near)
-            if (Math.abs(d) > 2.2) return <li key={m.id} className="sr-only">{m.date}: {t(m.title, lang)}. {t(m.desc, lang)}</li>
+            if (Math.abs(d) > 2.2) return <li key={m.id} className="sr-only">{m.date && `${m.date}: `}{t(m.title, lang)}. {t(m.desc, lang)}</li>
             return (
               <li key={m.id} className={`stop ${i === here ? 'is-here' : ''}`} style={{ '--pop': pop.toFixed(3), transform: `translate3d(calc(${(d * step).toFixed(1)}px - 50%), 0, 0)`, zIndex: 10 - Math.abs(i - here) }}>
                 <span className="stop__posts" aria-hidden="true" />
