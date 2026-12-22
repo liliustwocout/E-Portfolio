@@ -16,9 +16,8 @@ export function hookPoint(i, stageW) {
   return { x: (Math.floor(k / GAPS.length) + x) * w, y: y * w }
 }
 
-// Number of steps the row can slide, and the step nearest to a scroll progress.
+// Number of steps the row can slide.
 export const slideSteps = (n) => Math.max(0, n - VISIBLE)
-export const stepAt = (p, n) => Math.round(Math.min(1, Math.max(0, p)) * slideSteps(n))
 
 // How far a horizontal track has to slide so its end reaches the viewport's right edge.
 export function horizontalDistance(trackWidth, viewportWidth) {

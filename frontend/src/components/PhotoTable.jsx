@@ -1,11 +1,11 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Lightbox from './Lightbox.jsx'
 import MediaSlot from './MediaSlot.jsx'
 import useNarrow from '../hooks/useNarrow.js'
 import useReducedMotion from '../hooks/useReducedMotion.js'
 import useSceneProgress from '../hooks/useSceneProgress.js'
 import { resolveMedia } from '../lib/media.js'
-import { rangeProgress } from '../lib/scroll.js'
+import { addRests, rangeProgress } from '../lib/scroll.js'
 import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
@@ -38,6 +38,11 @@ export default function PhotoTable() {
   const narrow = useNarrow('(max-width: 767px)')
   const open = useSceneProgress(wrap, { start: openStart, end: openEnd })
   const deal = useSceneProgress(wrap, { start: dealStart })
+  // Never left half unfolded.
+  useEffect(() => addRests(() => {
+    const top = wrap.current.getBoundingClientRect().top + window.scrollY
+    return [[top, top + OPEN * window.innerHeight]]
+  }), [])
   const [moved, setMoved] = useState({}) // id → [dx, dy] in px
   const [order, setOrder] = useState([])
   const [box, setBox] = useState(null)

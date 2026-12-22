@@ -3,7 +3,6 @@ import MediaSlot from '../components/MediaSlot.jsx'
 import SplitFlapBoard from '../components/SplitFlapBoard.jsx'
 import useStops from '../hooks/useStops.js'
 import useReducedMotion from '../hooks/useReducedMotion.js'
-import useSceneProgress from '../hooks/useSceneProgress.js'
 import { content } from '../content/index.js'
 import { resolveMedia } from '../lib/media.js'
 import { clamp01 } from '../lib/scroll.js'
@@ -42,7 +41,13 @@ function Picture({ project }) {
   return <MediaSlot id={real || `G13.${project.id}`} compact />
 }
 
-// The scene re-renders with every scroll frame; the board and the cards only when their own content changes.
+// The walk through the station, frame by frame. The only part of the scene React redraws while the page moves.
+function Walk({ steer }) {
+  const [at, setAt] = useState(0)
+  useEffect(() => { steer.current = setAt; return () => { steer.current = null } }, [steer])
+  return <div className="s05__walk" aria-hidden="true"><MediaSlot id="V5.subway" progress={at} /></div>
+}
+
 const ProjectCard = memo(function ProjectCard({ project: p, index, lang, onOpen }) {
   return (
     <article className="pcard" aria-labelledby={`plat-${p.id}`}>
@@ -103,14 +108,27 @@ export default function S05Platform() {
   const wrap = useRef(null), space = useRef(null)
   const { lang } = useLang()
   const reduced = useReducedMotion()
-  const p = useSceneProgress(wrap)
   const openId = useProjectHash()
   const open = useCallback((id) => { location.hash = `p/${id}` }, [])
   const close = useCallback(() => { history.replaceState(null, '', '#s05'); window.dispatchEvent(new HashChangeEvent('hashchange')) }, [])
   const openProject = BOARD.find((x) => x.id === openId)
 
   const count = FEATURED.length + 2 // the board, the big projects, the fan of small ones
-  const { at, here, go } = useStops(wrap, p, count, { still: reduced })
+  const cards = useRef([]), walk = useRef(null)
+  const draw = (at) => {
+    walk.current?.(at / (count - 1))
+    cards.current.forEach((el, i) => {
+      if (!el) return
+      const d = i - at, pose = cardPose(d), on = pose.opacity > 0
+      el.style.visibility = on ? 'visible' : 'hidden'
+      if (!on) return
+      el.style.opacity = pose.opacity
+      el.style.setProperty('--haze', pose.haze.toFixed(3))
+      if (i === count - 1) el.style.setProperty('--spread', clamp01(1 - Math.abs(d) * 1.15).toFixed(3))
+      el.style.transform = `translate(-50%, -50%) translate3d(calc(var(--qx) * ${pose.x.toFixed(4)}), calc(var(--qy) * ${pose.y.toFixed(4)}), ${pose.z.toFixed(1)}px) rotateY(${pose.turn.toFixed(2)}deg)`
+    })
+  }
+  const { here, go } = useStops(wrap, count, { still: reduced, draw })
 
   // The whole space leans a little towards the pointer, so the layers of a card slide over each other.
   useEffect(() => {
@@ -145,18 +163,13 @@ export default function S05Platform() {
   return (
     <div ref={wrap} className="s05" style={{ '--stops': count }}>
       <div className="s05__stage stage">
-        <div className="s05__walk" aria-hidden="true"><MediaSlot id="V5.subway" progress={at / (count - 1)} /></div>
+        <Walk steer={walk} />
         <div ref={space} className="s05__space">
           {items.map((x, i) => {
-            const d = i - at, pose = cardPose(d)
-            if (pose.opacity <= 0) return null
+            // Far ones are not built yet; `draw` hides whatever is not in sight.
+            if (i - here > 3 || here - i > 1) return null
             return (
-              <div key={x.id} className={`ride ${x.wide ? 'ride--wide' : ''} ${i === here ? 'is-here' : ''}`} inert={i !== here}
-                style={{
-                  zIndex: 50 - i, opacity: pose.opacity, '--haze': pose.haze.toFixed(3),
-                  ...(x.wide && { '--spread': clamp01(1 - Math.abs(d) * 1.15).toFixed(3) }),
-                  transform: `translate(-50%, -50%) translate3d(calc(var(--qx) * ${pose.x.toFixed(4)}), calc(var(--qy) * ${pose.y.toFixed(4)}), ${pose.z.toFixed(1)}px) rotateY(${pose.turn.toFixed(2)}deg)`,
-                }}>
+              <div key={x.id} ref={(el) => { cards.current[i] = el }} className={`ride ${x.wide ? 'ride--wide' : ''} ${i === here ? 'is-here' : ''}`} inert={i !== here} style={{ zIndex: 50 - i }}>
                 <div className="ride__body">{x.node}</div>
               </div>
             )

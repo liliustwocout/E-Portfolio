@@ -48,3 +48,5 @@
 .award__clip { position: absolute; left: 50%; top: -9px; width: 13%; height: 12px; translate: -50% 0; background: #55595d; border-radius: 2px; }
 .award__turn { width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.3, .8, .4, 1); } .award__turn.is-back { transform: rotateY(180deg); }
 .award__face { position: absolute; inset: 0; width: 100%; height: 100%; backface-visibility: hidden; } .award__face--back { transform: rotateY(180deg); }
+/* A scene nobody can see does not animate: its loops would still cost work on every frame. */
+[data-idle] :is(*, *::before, *::after) { animation-play-state: paused !important; }

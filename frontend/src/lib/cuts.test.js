@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CUTS, cutClip, cutEdge, trainAt } from './cuts.js'
+import { CUTS, cutClip, cutEdge, trainAt, unseen } from './cuts.js'
 
 const W = 1200, H = 800
 
@@ -23,5 +23,16 @@ describe('scene openings', () => {
       if (t.edge > 0 && t.edge < W) { expect(t.edge).toBeGreaterThan(t.left); expect(t.edge).toBeLessThan(t.left + t.width) }
     }
     expect(trainAt(1, W, H).edge).toBe(W)
+  })
+})
+
+describe('unseen', () => {
+  const at = (top, bottom) => ({ top, bottom })
+  it('keeps the scene on screen and the one opening over it alive', () => {
+    expect(unseen([at(-900, 900), at(-300, 2000), at(2000, 4000)], [1, 0.4, 0], H)).toEqual([false, false, true])
+  })
+  it('rests scenes that are off the screen, still shut or covered', () => {
+    expect(unseen([at(-3000, -10), at(-2000, 800), at(-680, 2000)], [1, 1, 1], H)).toEqual([true, true, false])
+    expect(unseen([at(-900, 900), at(100, 2000)], [1, 0], H)).toEqual([false, true])
   })
 })

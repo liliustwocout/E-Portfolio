@@ -4,12 +4,10 @@ import MediaSlot from '../components/MediaSlot.jsx'
 import PhotoTable, { OPEN } from '../components/PhotoTable.jsx'
 import StampMap from '../components/StampMap.jsx'
 import useReducedMotion from '../hooks/useReducedMotion.js'
-import useSceneProgress from '../hooks/useSceneProgress.js'
+import useRide from '../hooks/useRide.js'
 import { content } from '../content/index.js'
-import { cutSpan } from '../lib/cuts.js'
 import { resolveMedia } from '../lib/media.js'
-import { clamp01, scrollToId, scrollToY } from '../lib/scroll.js'
-import { rideAt } from '../lib/stops.js'
+import { scrollToId, scrollToY } from '../lib/scroll.js'
 import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
@@ -20,7 +18,6 @@ const C = {
   back: { en: 'Back to the start', vi: 'Về đầu hành trình' },
   album: { en: 'Open album', vi: 'Xem album' },
 }
-const rideEnd = () => `bottom-=${OPEN * window.innerHeight} bottom`
 const POLES = [0.24, 0.5, 0.77] // when, between two places, a pole whips past
 
 // Own clip once there is one, else the painting of the place.
@@ -36,15 +33,31 @@ export default function S08Travel() {
   const [hover, setHover] = useState(null)
   const [album, setAlbum] = useState(null)
   const travels = content.travels
-  const p = useSceneProgress(wrap, { end: rideEnd })
   const count = travels.length + 1 // the coast we come from, then the places
-  const at = rideAt(p, count, 0.46), here = Math.round(at), f = at % 1
+  const views = ['G16.whole', ...travels.map(viewOf)]
+  const worlds = useRef([]), poles = useRef([])
+  // Only transforms and visibility change while the train moves.
+  const draw = (at) => {
+    worlds.current.forEach((el, i) => {
+      if (!el) return
+      const d = i - at, on = Math.abs(d) < 1.24
+      el.style.visibility = on ? 'visible' : 'hidden'
+      if (!on) return
+      el.style.transform = `translate3d(${(d * 100).toFixed(2)}%, 0, 0)`
+      el.firstChild.style.transform = `translate3d(${(-d * 11).toFixed(2)}%, 0, 0) scale(${(1.02 + 0.05 * Math.abs(d)).toFixed(3)})`
+    })
+    const f = at % 1
+    poles.current.forEach((el, k) => {
+      if (!el) return
+      el.style.visibility = f > 0 ? 'visible' : 'hidden'
+      el.style.transform = `translate3d(${((POLES[k] - f) * 620).toFixed(1)}cqw, 0, 0)`
+    })
+  }
+  const { here, yOf } = useRide(wrap, count, { draw, tail: OPEN, on: !reduced })
   const active = hover ?? travels[here - 1]?.id ?? null
 
   const goTo = (i) => {
-    if (reduced) return
-    const r = wrap.current.getBoundingClientRect(), a = cutSpan(wrap.current.closest('[data-scene]')).in
-    scrollToY(r.top + window.scrollY + a + clamp01(i / (count - 1)) * (r.height - window.innerHeight * (1 + OPEN) - a))
+    if (!reduced) scrollToY(yOf(i), { calm: 2.2 })
   }
 
   const ticket = (tr) => (
@@ -81,12 +94,12 @@ export default function S08Travel() {
         <div className="s08__stage">
           <div className="win">
             <div className="win__view" role="img" aria-label={t(C.title, lang)}>
-              {['G16.whole', ...travels.map(viewOf)].map((id, i) => Math.abs(i - at) < 1.25 && (
-                <div key={id} className="win__world" style={{ transform: `translate3d(${((i - at) * 100).toFixed(2)}%, 0, 0)`, zIndex: i }}>
-                  <div style={{ transform: `translate3d(${((at - i) * 11).toFixed(2)}%, 0, 0) scale(${(1.02 + 0.05 * Math.abs(i - at)).toFixed(3)})` }}><MediaSlot id={id} compact /></div>
+              {views.map((id, i) => (
+                <div key={id} ref={(el) => { worlds.current[i] = el }} className="win__world" style={{ zIndex: i }}>
+                  <div>{Math.abs(i - here) < 2 && <MediaSlot id={id} compact />}</div>
                 </div>
               ))}
-              {f > 0 && POLES.map((k) => <i key={k} className="win__pole" style={{ transform: `translate3d(${((k - f) * 620).toFixed(1)}cqw, 0, 0)` }} />)}
+              {POLES.map((k, i) => <i key={k} ref={(el) => { poles.current[i] = el }} className="win__pole" />)}
               <span className="win__glass" />
             </div>
             <div className="win__frame" aria-hidden="true"><MediaSlot id="G17.window" /></div>
