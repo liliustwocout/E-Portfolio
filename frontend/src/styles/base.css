@@ -247,7 +247,7 @@ body {
 /* S06 awards festival */
 .s06 { position: relative; overflow: clip; background: linear-gradient(180deg, #8fd3ff 0%, #d3efff 55%, #eaf8d9 80%); }
 .s06__flash { position: absolute; inset: 0 0 auto; height: 30vh; background: linear-gradient(#fff, transparent); pointer-events: none; }
-.s06__sky { position: absolute; inset: 0; } .s06__sky > * { width: 100%; height: 100%; }
+.s06__sky { position: absolute; inset: 0; will-change: transform; } .s06__sky > * { width: 100%; height: 100%; }
 .s06__head { position: relative; z-index: 2; text-align: center; }
 .s06__title { margin: 0; font-size: clamp(34px, 4.4vw, 64px); color: var(--ink); }
 .s06__hint { margin: .2rem 0 0; font: 500 .85rem var(--font-mono); color: #3d5165; }

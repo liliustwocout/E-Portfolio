@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { CUT, CUTS, cutClip, cutSpan, ease, trainAt } from '../lib/cuts.js'
+import { CUT, CUTS, cutClip, cutSpan, ease, trainAt, unseen } from '../lib/cuts.js'
 import { resolveMedia } from '../lib/media.js'
 import { ScrollTrigger, clamp01 } from '../lib/scroll.js'
 
@@ -15,15 +15,15 @@ export default function SceneCuts({ ids }) {
       const w = document.documentElement.clientWidth, h = window.innerHeight
       const els = ids.map((id) => document.getElementById(id))
       let rush = null
-      const open = els.map((el) => {
-        if (!el?.classList.contains('cut')) return 1
-        const len = cutSpan(el).in || CUT * h
-        return clamp01(-el.getBoundingClientRect().top / len)
-      })
+      // Every position is read before anything is written, or the browser works the layout out again for each scene.
+      const boxes = els.map((el) => el?.getBoundingClientRect())
+      const open = els.map((el, i) => (el?.classList.contains('cut') ? clamp01(-boxes[i].top / (cutSpan(el).in || CUT * h)) : 1))
+      // Looping animations of a scene stand still while nobody can see it (see [data-idle] in cuts.css).
+      unseen(boxes, open, h).forEach((idle, i) => els[i]?.toggleAttribute('data-idle', idle))
       els.forEach((el, i) => {
         const cut = CUTS[ids[i]]
         if (!el || !cut) return
-        const y = -el.getBoundingClientRect().top, o = open[i], key = `${o}|${o > 0 && o < 1 ? y : 0}|${w}|${h}`
+        const y = -boxes[i].top, o = open[i], key = `${o}|${o > 0 && o < 1 ? y : 0}|${w}|${h}`
         if (seen.get(el) === key) return
         seen.set(el, key)
         el.style.clipPath = cutClip(cut, o, y, w, h)

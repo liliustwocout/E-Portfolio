@@ -54,7 +54,7 @@
     "role": { "en": "Edge AI & embedded", "vi": "Edge AI & nhúng" },
     "period": "2026",
     "team": "TODO",
-    "badge": { "en": "University-level Scientific Research · Phenikaa", "vi": "Nghiên cứu khoa học cấp trường · Phenikaa" },
+    "badge": { "en": "Top 20 AIoT Developer · Innoworks 2026", "vi": "Top 20 AIoT Developer · Innoworks 2026" },
     "problem": { "en": "Low-cost gas sensors drift and spike; reading H₂S reliably in real time needs more than a threshold.", "vi": "Cảm biến khí giá rẻ bị trôi và nhiễu đột biến; đọc H₂S tin cậy theo thời gian thực cần hơn một ngưỡng cố định." },
     "approach": {
       "en": "ZE03-H2S, MQ136/MQ135 and DHT22 sensors → ESP32 node (12-bit ADC at 10 Hz, Modbus RTU over RS-485) → Raspberry Pi gateway (EMA filter, despike, Savitzky–Golay, temperature/humidity compensation, feature extraction) → dual-mode Random Forest (pulse classification + H₂S regression) → local dashboard and Firebase / WISE-IoT cloud.",

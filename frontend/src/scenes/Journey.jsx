@@ -10,10 +10,13 @@ import SoundToggle from '../components/SoundToggle.jsx'
 import LangToggle from '../components/LangToggle.jsx'
 import useReducedMotion from '../hooks/useReducedMotion.js'
 import { CUTS, cutSpan } from '../lib/cuts.js'
-import { initScroll, scrollToId, ScrollTrigger } from '../lib/scroll.js'
+import { initScroll, scrollToId, settleOn, ScrollTrigger } from '../lib/scroll.js'
+import { hasWebGL } from '../lib/webgl.js'
 import { SCENES, TUNNEL_SCENES } from './index.js'
 
 const SCENE_IDS = SCENES.map((s) => s.id)
+// The 3D award cards of S06 weigh about 3 MB of code: fetched one scene early, or the meadow stands empty on arrival.
+const warmCards = () => Promise.all([import('@react-three/fiber'), import('../three/LanyardCards.jsx')]).catch(() => {})
 
 function UnderConstruction({ scene }) {
   return (
@@ -55,6 +58,7 @@ export default function Journey() {
 
   useEffect(() => {
     const s = initScroll({ reducedMotion: reduced })
+    const unsettle = settleOn(SCENE_IDS)
     const fetched = new Set()
     const mobile = window.matchMedia?.('(max-width: 767px)').matches ?? false
     const triggers = SCENES.map((sc, i) =>
@@ -69,12 +73,14 @@ export default function Journey() {
           const next = SCENES[i + 1]
           if (!next || fetched.has(next.id) || self.progress < 0.5) return
           fetched.add(next.id)
+          if (next.id === 's05' && !mobile && !reduced && hasWebGL()) warmCards()
           assetsForScene(next.id, media.slots, { mobile }).forEach((u) => loadImage(u).catch(() => {}))
         },
       }),
     )
     return () => {
       triggers.forEach((tr) => tr.kill())
+      unsettle()
       s.destroy()
     }
   }, [reduced])

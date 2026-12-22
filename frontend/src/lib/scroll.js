@@ -2,6 +2,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from 'lenis'
 import { cutSpan } from './cuts.js'
+import { restPoint } from './settle.js'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -41,6 +42,48 @@ export function initScroll({ reducedMotion }) {
       lenis.destroy()
       if (current === lenis) current = null
     },
+  }
+}
+
+// Stretches of scroll where a picture is only half on screen, given by the scenes that have them: () => [[start, end], …]
+const rests = new Set()
+export function addRests(spans) {
+  rests.add(spans)
+  return () => rests.delete(spans)
+}
+
+// When the visitor stops halfway through an opening, the page glides on until one whole scene fills the screen.
+export function settleOn(ids) {
+  const lenis = current
+  if (!lenis) return () => {}
+  let timer = 0, way = 1, touching = false
+  const settle = () => {
+    if (touching || lenis.isStopped) return
+    const spans = ids.map((id) => {
+      const el = document.getElementById(id), top = el.getBoundingClientRect().top + window.scrollY
+      return [top, top + cutSpan(el).in]
+    })
+    for (const more of rests) spans.push(...more())
+    const y = lenis.isScrolling === 'smooth' ? lenis.targetScroll : window.scrollY
+    const to = restPoint(y, spans, way)
+    if (to === null) return
+    const far = Math.abs(to - window.scrollY) / window.innerHeight
+    lenis.scrollTo(to, { duration: 0.9 + Math.min(1, far) * 1.1, easing: (t) => 0.5 - Math.cos(Math.PI * t) / 2 })
+  }
+  const wait = (ms) => { clearTimeout(timer); timer = setTimeout(settle, ms) }
+  const wheel = (e) => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { way = Math.sign(e.deltaY); wait(220) } }
+  const native = () => { if (lenis.isScrolling === 'native') { way = lenis.direction || way; wait(180) } }
+  const down = (e) => { clearTimeout(timer); touching = e.pointerType === 'touch' }
+  const touchEnd = () => { touching = false; wait(180) }
+  window.addEventListener('wheel', wheel, { passive: true })
+  window.addEventListener('pointerdown', down, true)
+  window.addEventListener('touchend', touchEnd, { passive: true })
+  window.addEventListener('touchcancel', touchEnd, { passive: true })
+  const off = lenis.on('scroll', native)
+  return () => {
+    clearTimeout(timer); off?.()
+    window.removeEventListener('wheel', wheel); window.removeEventListener('pointerdown', down, true)
+    window.removeEventListener('touchend', touchEnd); window.removeEventListener('touchcancel', touchEnd)
   }
 }
 

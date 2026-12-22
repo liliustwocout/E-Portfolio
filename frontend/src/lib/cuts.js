@@ -17,11 +17,18 @@ export const CUTS = {
 export const ease = (t) => t * t * (3 - 2 * t)
 
 // Pixels of scroll a section spends opening, and being opened over. Read from its overlap (see .cut in cuts.css).
+// Asked for on every scroll frame, and the answer only changes with the window: measured once per window size.
+const spans = new WeakMap()
 export function cutSpan(section) {
   const px = (el) => {
     if (!el?.classList?.contains('cut')) return 0
+    const size = `${window.innerWidth}x${window.innerHeight}`, known = spans.get(el)
+    if (known?.size === size) return known.len
     const m = -parseFloat(getComputedStyle(el).marginTop)
-    return m > 0 ? (m * CUT) / (1 + CUT) : 0
+    if (!(m > 0)) return 0
+    const len = (m * CUT) / (1 + CUT)
+    spans.set(el, { size, len })
+    return len
   }
   return { in: px(section), out: px(section?.nextElementSibling) }
 }
@@ -44,6 +51,10 @@ export function trainAt(open, w, h) {
   const front = clamp01(open) * (w + width)
   return { left: front - width, width, height, edge: Math.min(w, Math.max(0, front - width * 0.42)) }
 }
+
+// Which scenes nobody can see: off the screen, still shut, or under a next scene that has fully opened.
+// `boxes` = [{ top, bottom }], `open` = how far each one has opened.
+export const unseen = (boxes, open, h) => boxes.map((b, i) => !b || b.bottom <= 0 || b.top >= h || open[i] <= 0 || (i + 1 < boxes.length && open[i + 1] >= 1 && boxes[i + 1]?.top <= 0))
 
 // CSS clip for the opening, `y` pixels into the section.
 export function cutClip(cut, open, y, w, h) {
