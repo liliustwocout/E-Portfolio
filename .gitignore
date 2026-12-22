@@ -23,3 +23,10 @@ pip-delete-this-directory.txt
 # OS
 .DS_Store
 Thumbs.db
+
+# Portfolio redesign
+.venv/
+raw-assets/
+*.blend1
+frontend/public/media/**/_tmp/
+.superpowers/
