@@ -1,0 +1,2 @@
+# Scripts that start with #! break when Windows turns their line endings into CRLF
+*.mjs text eol=lf
