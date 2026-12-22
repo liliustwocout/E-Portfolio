@@ -1,0 +1,17 @@
+:root {
+  --sky-1: #8fd3ff;
+  --sky-2: #e8f7ff;
+  --leaf: #4cb86b;
+  --leaf-soft: #c9efb5;
+  --paper: #fff9ee;
+  --ink: #1f2a37;
+  --accent: #ff8a4c;
+  --tunnel-bg: #0b1220;
+  --tunnel-hud: #5ef2d6;
+
+  --font-script: 'Great Vibes', 'Dancing Script', cursive;
+  --font-display: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-jp: 'Zen Maru Gothic', 'Noto Sans JP', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}

@@ -1,0 +1,50 @@
+/* Scene openings: a section with .cut overlaps the one before it by a screen plus the length of the opening.
+   --in / --out = scroll spent opening this scene, and the next one over it. SceneCuts.jsx drives the rest. */
+.journey > section { --in: 0vh; --out: 0vh; position: relative; }
+.journey > section.cut { --in: 85vh; margin-top: calc(-100vh - var(--in)); clip-path: inset(50%); min-height: calc(100vh + var(--in)); }
+.journey > section.cut-next { --out: 85vh; }
+.s01 { height: calc(220vh + var(--out, 0vh)); }
+.s02 { height: calc(250vh + var(--in, 0vh) + var(--out, 0vh)); }
+.s03:not(.s03--flow) { height: calc(330vh + var(--in, 0vh) + var(--out, 0vh)); }
+.s04:not(.s04--still) { height: calc(900vh + var(--in, 0vh) + var(--out, 0vh)); }
+
+/* The scene underneath reacts while it is being opened over; the new one settles into place. */
+[data-leaving] .stage { will-change: transform; transform-origin: var(--ox, 50%) var(--oy, 50%); }
+[data-leaving='circle'] .stage { transform: scale(calc(1 + var(--leave) * .35)); }
+[data-leaving='split'] .stage { transform: scale(calc(1 + var(--leave) * .14)); }
+[data-leaving='lids'] .stage { transform: scale(calc(1 + var(--leave) * .2)); }
+[data-leaving='train'] .stage { transform: translate3d(calc(var(--leave) * 9vw), 0, 0); }
+[data-opening] .stage { will-change: transform; transform-origin: var(--ox, 50%) var(--oy, 50%); }
+[data-opening='circle'] .stage { transform: scale(calc(1.28 - var(--open) * .28)); }
+[data-opening='split'] .stage { transform: scale(calc(1.16 - var(--open) * .16)); }
+[data-opening='lids'] .stage { transform: scale(calc(1.22 - var(--open) * .22)); }
+[data-opening='train'] .stage { transform: translate3d(calc((var(--open) - 1) * 12vw), 0, 0) scale(1.03); }
+
+.cut-train { position: fixed; left: 0; top: 0; z-index: 41; pointer-events: none; visibility: hidden; will-change: transform; }
+.cut-train img { display: block; width: 100%; height: 100%; }
+.cut-train::before { content: ''; position: absolute; inset: 84% -5% -16%; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 253 246 / .95), rgb(255 253 246 / .7) 50%, transparent); }
+
+/* S04: every skill of the group, spelled out under the niches */
+.s04__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.s04__chips li { padding: .32rem .8rem; border-radius: 999px; background: #eaf7e0; border: 1.5px solid #bfe3a8; color: #2f5a3a; font: 700 .9rem var(--font-body); animation: chipIn .45s cubic-bezier(.3,1.5,.5,1) both; animation-delay: calc(var(--i) * 60ms); }
+@keyframes chipIn { from { opacity: 0; transform: translateY(12px) scale(.8); } }
+.s04__card { width: min(540px, 90vw); }
+
+/* The label of the current stop shows itself for a moment, then makes room for the scene */
+.route-map__stop[aria-current='step'] .route-map__label { opacity: 0; animation: stopLabel 3.4s ease; }
+.route-map__stop[aria-current='step']:is(:hover, :focus-visible) .route-map__label { opacity: 1; animation: none; }
+@keyframes stopLabel { 0% { opacity: 0; transform: translateX(8px); } 10%, 82% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+/* Scenes that scroll instead of being staged still keep a pinned picture underneath */
+.s03--flow { padding-bottom: var(--out, 0vh); } .s03--flow .s03__inner { margin-top: calc(-100vh + var(--in, 0vh)); }
+.s06--grid { padding: 0 0 calc(var(--out, 0vh) + 6vh); } .s06--grid .s06__sky { position: sticky; top: 0; height: 100vh; } .s06--grid .s06__head { margin-top: calc(-100vh + var(--in, 0vh)); padding-top: 10vh; }
+
+/* S06 without WebGL: the same hanging cards, in plain HTML */
+.hangs { position: absolute; inset: 0; overflow: hidden; } .hangs__row { position: absolute; inset: 0; will-change: transform; }
+.hangs__row > img { position: absolute; max-width: none; pointer-events: none; }
+.hang { position: absolute; width: 0; height: 0; }
+.hang__cord { position: absolute; left: -1px; top: 0; width: 2px; background: #7a5434; transform-origin: 50% 0; }
+.hang__card { position: absolute; left: 0; top: 0; transform-origin: 50% 0; perspective: 1100px; cursor: grab; will-change: transform; touch-action: pan-y; } .hang__card:active { cursor: grabbing; }
+.hang__clip { position: absolute; left: 50%; top: -9px; width: 13%; height: 12px; translate: -50% 0; background: #55595d; border-radius: 2px; }
+.hang__turn { width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.3, .8, .4, 1); } .hang__turn.is-back { transform: rotateY(180deg); }
+.hang__face { position: absolute; inset: 0; width: 100%; height: 100%; backface-visibility: hidden; } .hang__face--back { transform: rotateY(180deg); }

@@ -1,0 +1,23 @@
+/* First paint. Linked from index.html, so the scene is there before any script has loaded;
+   S00Ticket then takes over the same markup. --p = how far the train has come (0–1). */
+.boarding { position: fixed; inset: 0; z-index: 200; overflow: hidden; background: linear-gradient(180deg, #57aee6, #bfe6ff 48%, #d9efb8 60%, #7fb95a); transition: opacity .7s ease-in .3s; }
+.boarding__strip { position: absolute; inset: 0; --tile: calc(100vh * 3763 / 974); background: 0 0 / var(--tile) 100% repeat-x; }
+.boarding__strip--sky { right: calc(var(--tile) * -1); background-image: url('/media/img/W1/sky.webp'); animation: drift 260s linear infinite; }
+.boarding__strip--mid { background-image: url('/media/img/W1/mid.webp'); background-position-x: -37vh; }
+.boarding__strip--near { background-image: url('/media/img/W1/near.webp'); }
+@keyframes drift { to { transform: translate3d(calc(var(--tile) * -1), 0, 0); } }
+/* The nose peeks in at 0 and the train stands mid-screen at 1, wheels behind the grass bank. */
+.boarding__train { position: absolute; left: 0; bottom: 15.8vh; --w: min(780px, max(52vw, min(90vw, 440px))); width: var(--w);
+  transform: translate3d(calc(var(--w) * -.72 + (50vw + var(--w) * .22) * var(--p, 0)), 0, 0); transition: transform 1.5s cubic-bezier(.5, 0, .8, .55); }
+.boarding--loading .boarding__train { transition: none; }
+.boarding__train img { display: block; width: 100%; height: auto; animation: rumble .42s ease-in-out infinite alternate; }
+@keyframes rumble { to { transform: translateY(1.5px); } }
+.boarding--leaving { opacity: 0; }
+/* Off it goes on the punch; the mist follows. */
+.boarding--punched .boarding__train, .boarding--leaving .boarding__train { transform: translate3d(112vw, 0, 0); }
+.boarding__mist { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; background: radial-gradient(ellipse 70% 60% at 50% 55%, #fff, rgb(255 255 255 / .75) 45%, rgb(255 255 255 / .35)); }
+.boarding--leaving .boarding__mist { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .boarding__strip--sky, .boarding__train img { animation: none; }
+  .boarding.boarding .boarding__train { transition: none; transform: translate3d(calc(50vw - var(--w) / 2), 0, 0); }
+}

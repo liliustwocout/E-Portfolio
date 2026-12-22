@@ -1,22 +1,39 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
-
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dat Le — Creative Full-Stack & 3D Interactive Engineer</title>
-  <meta name="description" content="Portfolio of Dat Le - Full-Stack Developer specializing in React, Django, Three.js, and interactive web experiences." />
-
-  <!-- Google Fonts: Space Grotesk, Outfit, JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-
-<body class="bg-[#05070f] text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200 overflow-x-hidden">
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
-</body>
-
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lê Phạm Thành Đạt — AI & Software Engineer. Computer vision, LLM agents and full-stack projects, told as a train journey." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lê Phạm Thành Đạt — AI & Software Engineer" />
+    <meta property="og:description" content="Computer vision · LLM agents · full stack. Board the train and ride through my projects, awards and travels." />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/og.jpg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Lê Phạm Thành Đạt","jobTitle":"AI & Software Engineer","alumniOf":{"@type":"CollegeOrUniversity","name":"Phenikaa University"},"sameAs":["https://www.linkedin.com/in/th%C3%A0nh-%C4%91%E1%BA%A1t-0ba998369/","https://github.com/liliustwocout"]}
+    </script>
+    <title>Lê Phạm Thành Đạt — AI & Software Engineer</title>
+    <meta name="description" content="Lê Phạm Thành Đạt — AI & Software Engineer: Computer Vision, LLM Agents, Full Stack. AI in Action (AI20K) @ VinUniversity · IT (Vietnam–Japan) @ Phenikaa University." />
+    <meta name="theme-color" content="#8FD3FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/media/img/L1/train-1400.webp" />
+    <link rel="stylesheet" href="/src/styles/boot.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=JetBrains+Mono:wght@400;600&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root">
+      <!-- Same scene as S00Ticket.jsx at 0%: shown until the scripts arrive -->
+      <div class="boarding boarding--loading">
+        <div class="boarding__strip boarding__strip--sky"></div>
+        <div class="boarding__strip boarding__strip--mid"></div>
+        <div class="boarding__train"><img src="/media/img/L1/train-1400.webp" width="1400" height="374" alt="" /></div>
+        <div class="boarding__strip boarding__strip--near"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

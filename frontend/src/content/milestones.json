@@ -1,0 +1,16 @@
+[
+  { "id": "phenikaa-2023", "date": "2023", "title": { "en": "Joined Phenikaa University", "vi": "Vào Đại học Phenikaa" }, "desc": { "en": "IT, Vietnam–Japan program.", "vi": "Ngành CNTT, chương trình Việt–Nhật." }, "image": "P6.phenikaa-2023" },
+  { "id": "ai-studio", "date": "Aug 2023 – Jul 2024", "title": { "en": "Intern · AI-Studio", "vi": "Thực tập · AI-Studio" }, "desc": { "en": "Preprocessed and labeled image data for model training.", "vi": "Tiền xử lý và gán nhãn dữ liệu ảnh để huấn luyện mô hình." }, "image": "P6.ai-studio" },
+  { "id": "scholarship-2024", "date": "2024", "title": { "en": "Academic Excellence Scholarship", "vi": "Học bổng Học tập xuất sắc" }, "desc": { "en": "Phenikaa University.", "vi": "Đại học Phenikaa." }, "image": "P6.scholarship-2024" },
+  { "id": "phenikaax", "date": "May – Jun 2025", "title": { "en": "Intern · PhenikaaX", "vi": "Thực tập · PhenikaaX" }, "desc": { "en": "Annotated image data for computer vision tasks.", "vi": "Gán nhãn dữ liệu ảnh cho các bài toán thị giác máy tính." }, "image": "P6.phenikaax" },
+  { "id": "jlpt-n3", "date": "Jul 2025", "title": { "en": "JLPT N3", "vi": "JLPT N3" }, "desc": { "en": "Japanese proficiency, level N3.", "vi": "Năng lực tiếng Nhật N3." }, "image": "P6.jlpt-n3" },
+  { "id": "aws", "date": "Sep 2025", "title": { "en": "AWS certifications", "vi": "Chứng chỉ AWS" }, "desc": { "en": "Cloud foundations and solution architecture.", "vi": "Nền tảng cloud và kiến trúc giải pháp." }, "image": "P6.aws" },
+  { "id": "scholarship-2025", "date": "2025", "title": { "en": "Academic Excellence Scholarship", "vi": "Học bổng Học tập xuất sắc" }, "desc": { "en": "Second year in a row.", "vi": "Năm thứ hai liên tiếp." }, "image": "P6.scholarship-2025" },
+  { "id": "nckh-2026", "date": "Jun 2026", "title": { "en": "University-level research", "vi": "NCKH cấp trường" }, "desc": { "en": "Electronic nose for H₂S detection.", "vi": "Mũi điện tử phát hiện khí H₂S." }, "image": "P6.nckh-2026" },
+  { "id": "toeic", "date": "Jul 2026", "title": { "en": "TOEIC 705", "vi": "TOEIC 705" }, "desc": { "en": "Professional working English.", "vi": "Tiếng Anh làm việc." }, "image": "P6.toeic" },
+  { "id": "mas-lab", "date": "Jul 2026", "title": { "en": "Started MAS-Diffusion-Lab", "vi": "Bắt đầu MAS-Diffusion-Lab" }, "desc": { "en": "Research on LLM multi-agent networks.", "vi": "Nghiên cứu mạng đa agent LLM." }, "image": "P6.mas-lab" },
+  { "id": "innoworks", "date": "Aug 2026", "title": { "en": "Top 20 AIoT Developer", "vi": "Top 20 AIoT Developer" }, "desc": { "en": "Innoworks 2026.", "vi": "Innoworks 2026." }, "image": "P6.innoworks" },
+  { "id": "ai20k", "date": "Nov – Dec 2026", "title": { "en": "AI20K Build Phase", "vi": "AI20K Build Phase" }, "desc": { "en": "Project Manager of EstateSmart at VinUniversity.", "vi": "Quản lý dự án EstateSmart tại VinUniversity." }, "image": "P6.ai20k" },
+  { "id": "psi-2026", "date": "Dec 2026", "title": { "en": "Top 4 · PSI 2026", "vi": "Top 4 · PSI 2026" }, "desc": { "en": "SmartBilliard.", "vi": "SmartBilliard." }, "image": "P6.psi-2026" },
+  { "id": "next", "date": "Next", "title": { "en": "Next station: AI / Robotics internship", "vi": "Ga kế tiếp: thực tập AI / Robotics" }, "desc": { "en": "Maybe at your company.", "vi": "Có thể là ở công ty của bạn." }, "image": null }
+]

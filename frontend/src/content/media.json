@@ -1,0 +1,4140 @@
+{
+  "slots": [
+    {
+      "id": "P1.portrait",
+      "kind": "image",
+      "group": "P1",
+      "scene": "S03",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Clear portrait, simple background, natural light",
+        "vi": "Ảnh chân dung rõ mặt, nền đơn giản, ánh sáng tự nhiên"
+      },
+      "need": {
+        "vi": "Ảnh chân dung rõ mặt, nền đơn giản, ánh sáng tự nhiên",
+        "en": "Clear portrait, simple background, natural light"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "01-chan-dung",
+      "fallback": null
+    },
+    {
+      "id": "P1.portrait-2",
+      "kind": "image",
+      "group": "P1",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Second portrait (backup, OG image)",
+        "vi": "Ảnh chân dung thứ hai (dự phòng, ảnh OG)"
+      },
+      "need": {
+        "vi": "Ảnh chân dung thứ hai (dự phòng, ảnh OG)",
+        "en": "Second portrait (backup, OG image)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "01-chan-dung",
+      "fallback": null
+    },
+    {
+      "id": "P1.ref-full",
+      "kind": "image",
+      "group": "P1",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Full-body photo (chibi reference only)",
+        "vi": "Ảnh toàn thân (chỉ làm tham chiếu chibi 3D)"
+      },
+      "need": {
+        "vi": "Ảnh toàn thân (chỉ làm tham chiếu chibi 3D)",
+        "en": "Full-body photo (chibi reference only)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "01-chan-dung",
+      "fallback": null
+    },
+    {
+      "id": "P1.ref-side",
+      "kind": "image",
+      "group": "P1",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Side photo (chibi reference)",
+        "vi": "Ảnh nghiêng (tham chiếu chibi)"
+      },
+      "need": {
+        "vi": "Ảnh nghiêng (tham chiếu chibi)",
+        "en": "Side photo (chibi reference)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "01-chan-dung",
+      "fallback": null
+    },
+    {
+      "id": "P1.ref-back",
+      "kind": "image",
+      "group": "P1",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Back photo (chibi reference)",
+        "vi": "Ảnh sau lưng (tham chiếu chibi)"
+      },
+      "need": {
+        "vi": "Ảnh sau lưng (tham chiếu chibi)",
+        "en": "Back photo (chibi reference)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "01-chan-dung",
+      "fallback": null
+    },
+    {
+      "id": "P2.psi-2026.photo",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Top 4 PSI 2026: award or event photo",
+        "vi": "Top 4 PSI 2026: ảnh nhận giải / sự kiện"
+      },
+      "need": {
+        "vi": "Top 4 PSI 2026: ảnh nhận giải / sự kiện",
+        "en": "Top 4 PSI 2026: award or event photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.psi-2026.cert",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Top 4 PSI 2026: certificate scan",
+        "vi": "Top 4 PSI 2026: scan giấy chứng nhận / quyết định"
+      },
+      "need": {
+        "vi": "Top 4 PSI 2026: scan giấy chứng nhận / quyết định",
+        "en": "Top 4 PSI 2026: certificate scan"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.innoworks-2026.photo",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Top 20 AIoT · Innoworks 2026: award or event photo",
+        "vi": "Top 20 AIoT · Innoworks 2026: ảnh nhận giải / sự kiện"
+      },
+      "need": {
+        "vi": "Top 20 AIoT · Innoworks 2026: ảnh nhận giải / sự kiện",
+        "en": "Top 20 AIoT · Innoworks 2026: award or event photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.innoworks-2026.cert",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Top 20 AIoT · Innoworks 2026: certificate scan",
+        "vi": "Top 20 AIoT · Innoworks 2026: scan giấy chứng nhận / quyết định"
+      },
+      "need": {
+        "vi": "Top 20 AIoT · Innoworks 2026: scan giấy chứng nhận / quyết định",
+        "en": "Top 20 AIoT · Innoworks 2026: certificate scan"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.nckh-2026.photo",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "NCKH cấp trường 2026: award or event photo",
+        "vi": "NCKH cấp trường 2026: ảnh nhận giải / sự kiện"
+      },
+      "need": {
+        "vi": "NCKH cấp trường 2026: ảnh nhận giải / sự kiện",
+        "en": "NCKH cấp trường 2026: award or event photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.nckh-2026.cert",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "NCKH cấp trường 2026: certificate scan",
+        "vi": "NCKH cấp trường 2026: scan giấy chứng nhận / quyết định"
+      },
+      "need": {
+        "vi": "NCKH cấp trường 2026: scan giấy chứng nhận / quyết định",
+        "en": "NCKH cấp trường 2026: certificate scan"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.scholarship-2024.photo",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Học bổng 2024: award or event photo",
+        "vi": "Học bổng 2024: ảnh nhận giải / sự kiện"
+      },
+      "need": {
+        "vi": "Học bổng 2024: ảnh nhận giải / sự kiện",
+        "en": "Học bổng 2024: award or event photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.scholarship-2024.cert",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Học bổng 2024: certificate scan",
+        "vi": "Học bổng 2024: scan giấy chứng nhận / quyết định"
+      },
+      "need": {
+        "vi": "Học bổng 2024: scan giấy chứng nhận / quyết định",
+        "en": "Học bổng 2024: certificate scan"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.scholarship-2025.photo",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Học bổng 2025: award or event photo",
+        "vi": "Học bổng 2025: ảnh nhận giải / sự kiện"
+      },
+      "need": {
+        "vi": "Học bổng 2025: ảnh nhận giải / sự kiện",
+        "en": "Học bổng 2025: award or event photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.scholarship-2025.cert",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Học bổng 2025: certificate scan",
+        "vi": "Học bổng 2025: scan giấy chứng nhận / quyết định"
+      },
+      "need": {
+        "vi": "Học bổng 2025: scan giấy chứng nhận / quyết định",
+        "en": "Học bổng 2025: certificate scan"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.psi-2026.team",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Top 4 PSI 2026: team photo",
+        "vi": "Top 4 PSI 2026: ảnh team"
+      },
+      "need": {
+        "vi": "Top 4 PSI 2026: ảnh team",
+        "en": "Top 4 PSI 2026: team photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.psi-2026.pitch",
+      "kind": "video",
+      "group": "P2",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Top 4 PSI 2026: pitching clip",
+        "vi": "Top 4 PSI 2026: clip lúc pitching"
+      },
+      "need": {
+        "vi": "Top 4 PSI 2026: clip lúc pitching",
+        "en": "Top 4 PSI 2026: pitching clip"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.innoworks-2026.booth",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Innoworks: demo booth / device",
+        "vi": "Innoworks: ảnh gian demo / thiết bị"
+      },
+      "need": {
+        "vi": "Innoworks: ảnh gian demo / thiết bị",
+        "en": "Innoworks: demo booth / device"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P2.nckh-2026.defense",
+      "kind": "image",
+      "group": "P2",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Research: defense / sensor rig",
+        "vi": "NCKH: ảnh bảo vệ / bộ thiết bị đo"
+      },
+      "need": {
+        "vi": "NCKH: ảnh bảo vệ / bộ thiết bị đo",
+        "en": "Research: defense / sensor rig"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "02-giai-thuong",
+      "fallback": null
+    },
+    {
+      "id": "P3.jlpt-n3",
+      "kind": "image",
+      "group": "P3",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/3",
+      "alt": {
+        "en": "JLPT N3: PDF/image or verification link",
+        "vi": "JLPT N3: file PDF/ảnh hoặc link xác thực (Credly…)"
+      },
+      "need": {
+        "vi": "JLPT N3: file PDF/ảnh hoặc link xác thực (Credly…)",
+        "en": "JLPT N3: PDF/image or verification link"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "03-chung-chi",
+      "fallback": null
+    },
+    {
+      "id": "P3.toeic-705",
+      "kind": "image",
+      "group": "P3",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/3",
+      "alt": {
+        "en": "TOEIC 705: PDF/image or verification link",
+        "vi": "TOEIC 705: file PDF/ảnh hoặc link xác thực (Credly…)"
+      },
+      "need": {
+        "vi": "TOEIC 705: file PDF/ảnh hoặc link xác thực (Credly…)",
+        "en": "TOEIC 705: PDF/image or verification link"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "03-chung-chi",
+      "fallback": null
+    },
+    {
+      "id": "P3.aws",
+      "kind": "image",
+      "group": "P3",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/3",
+      "alt": {
+        "en": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): PDF/image or verification link",
+        "vi": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): file PDF/ảnh hoặc link xác thực (Credly…)"
+      },
+      "need": {
+        "vi": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): file PDF/ảnh hoặc link xác thực (Credly…)",
+        "en": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): PDF/image or verification link"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "03-chung-chi",
+      "fallback": null
+    },
+    {
+      "id": "P3.google-networking",
+      "kind": "image",
+      "group": "P3",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/3",
+      "alt": {
+        "en": "Google · The Bits and Bytes of Computer Networking: PDF/image or verification link",
+        "vi": "Google · The Bits and Bytes of Computer Networking: file PDF/ảnh hoặc link xác thực (Credly…)"
+      },
+      "need": {
+        "vi": "Google · The Bits and Bytes of Computer Networking: file PDF/ảnh hoặc link xác thực (Credly…)",
+        "en": "Google · The Bits and Bytes of Computer Networking: PDF/image or verification link"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "03-chung-chi",
+      "fallback": null
+    },
+    {
+      "id": "P4.ai20k.class",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "AI20K VinUni: class photo",
+        "vi": "AI20K VinUni: ảnh lớp"
+      },
+      "need": {
+        "vi": "AI20K VinUni: ảnh lớp",
+        "en": "AI20K VinUni: class photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.class"
+    },
+    {
+      "id": "P4.ai20k.team",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "AI20K: P-020 team photo",
+        "vi": "AI20K: ảnh team P-020"
+      },
+      "need": {
+        "vi": "AI20K: ảnh team P-020",
+        "en": "AI20K: P-020 team photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.team"
+    },
+    {
+      "id": "P4.ai20k.demo-day",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "AI20K: Demo Day",
+        "vi": "AI20K: Demo Day"
+      },
+      "need": {
+        "vi": "AI20K: Demo Day",
+        "en": "AI20K: Demo Day"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.demo-day"
+    },
+    {
+      "id": "P4.internship.phenikaax",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "PhenikaaX internship (if allowed)",
+        "vi": "Thực tập PhenikaaX (nếu được phép đăng)"
+      },
+      "need": {
+        "vi": "Thực tập PhenikaaX (nếu được phép đăng)",
+        "en": "PhenikaaX internship (if allowed)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.phenikaax"
+    },
+    {
+      "id": "P4.internship.ai-studio",
+      "kind": "image",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "AI-Studio internship (if allowed)",
+        "vi": "Thực tập AI-Studio (nếu được phép đăng)"
+      },
+      "need": {
+        "vi": "Thực tập AI-Studio (nếu được phép đăng)",
+        "en": "AI-Studio internship (if allowed)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "04-su-kien",
+      "fallback": "G14.ai-studio"
+    },
+    {
+      "id": "P4.ai20k.demo-day-clip",
+      "kind": "video",
+      "group": "P4",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "AI20K Demo Day: 5–15 s clip",
+        "vi": "AI20K Demo Day: clip 5–15 s"
+      },
+      "need": {
+        "vi": "AI20K Demo Day: clip 5–15 s",
+        "en": "AI20K Demo Day: 5–15 s clip"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "04-su-kien",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.demo",
+      "kind": "video",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P5.smartbilliard.shot-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "smartbilliard: demo clip",
+        "vi": "smartbilliard: clip camera bàn bi-a có khung nhận diện vẽ đè"
+      },
+      "need": {
+        "vi": "smartbilliard: clip camera bàn bi-a có khung nhận diện vẽ đè",
+        "en": "smartbilliard: demo clip"
+      },
+      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "smartbilliard: screenshot 1",
+        "vi": "smartbilliard: ảnh chụp màn hình 1"
+      },
+      "need": {
+        "vi": "smartbilliard: ảnh chụp màn hình 1",
+        "en": "smartbilliard: screenshot 1"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": "G13.smartbilliard"
+    },
+    {
+      "id": "P5.smartbilliard.shot-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "smartbilliard: screenshot 2",
+        "vi": "smartbilliard: ảnh chụp màn hình 2"
+      },
+      "need": {
+        "vi": "smartbilliard: ảnh chụp màn hình 2",
+        "en": "smartbilliard: screenshot 2"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.shot-3",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "smartbilliard: screenshot 3",
+        "vi": "smartbilliard: ảnh chụp màn hình 3"
+      },
+      "need": {
+        "vi": "smartbilliard: ảnh chụp màn hình 3",
+        "en": "smartbilliard: screenshot 3"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.demo",
+      "kind": "video",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P5.estatesmart.shot-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "estatesmart: demo clip",
+        "vi": "estatesmart: clip chat với agent ra top 3 kèm bản đồ"
+      },
+      "need": {
+        "vi": "estatesmart: clip chat với agent ra top 3 kèm bản đồ",
+        "en": "estatesmart: demo clip"
+      },
+      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "estatesmart: screenshot 1",
+        "vi": "estatesmart: ảnh chụp màn hình 1"
+      },
+      "need": {
+        "vi": "estatesmart: ảnh chụp màn hình 1",
+        "en": "estatesmart: screenshot 1"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/estatesmart",
+      "fallback": "G13.estatesmart"
+    },
+    {
+      "id": "P5.estatesmart.shot-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "estatesmart: screenshot 2",
+        "vi": "estatesmart: ảnh chụp màn hình 2"
+      },
+      "need": {
+        "vi": "estatesmart: ảnh chụp màn hình 2",
+        "en": "estatesmart: screenshot 2"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.shot-3",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "estatesmart: screenshot 3",
+        "vi": "estatesmart: ảnh chụp màn hình 3"
+      },
+      "need": {
+        "vi": "estatesmart: ảnh chụp màn hình 3",
+        "en": "estatesmart: screenshot 3"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.demo",
+      "kind": "video",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P5.enose.shot-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "enose: demo clip",
+        "vi": "enose: clip thiết bị chạy + dashboard"
+      },
+      "need": {
+        "vi": "enose: clip thiết bị chạy + dashboard",
+        "en": "enose: demo clip"
+      },
+      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "enose: screenshot 1",
+        "vi": "enose: ảnh chụp màn hình 1"
+      },
+      "need": {
+        "vi": "enose: ảnh chụp màn hình 1",
+        "en": "enose: screenshot 1"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/enose",
+      "fallback": "G13.enose"
+    },
+    {
+      "id": "P5.enose.shot-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "enose: screenshot 2",
+        "vi": "enose: ảnh chụp màn hình 2"
+      },
+      "need": {
+        "vi": "enose: ảnh chụp màn hình 2",
+        "en": "enose: screenshot 2"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.shot-3",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "enose: screenshot 3",
+        "vi": "enose: ảnh chụp màn hình 3"
+      },
+      "need": {
+        "vi": "enose: ảnh chụp màn hình 3",
+        "en": "enose: screenshot 3"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.mas-lab.demo",
+      "kind": "video",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P5.mas-lab.shot-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "mas-lab: demo clip",
+        "vi": "mas-lab: clip đồ thị lan truyền"
+      },
+      "need": {
+        "vi": "mas-lab: clip đồ thị lan truyền",
+        "en": "mas-lab: demo clip"
+      },
+      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "folder": "05-du-an/mas-lab",
+      "fallback": null
+    },
+    {
+      "id": "P5.mas-lab.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "mas-lab: screenshot 1",
+        "vi": "mas-lab: ảnh chụp màn hình 1"
+      },
+      "need": {
+        "vi": "mas-lab: ảnh chụp màn hình 1",
+        "en": "mas-lab: screenshot 1"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/mas-lab",
+      "fallback": "G13.mas-lab"
+    },
+    {
+      "id": "P5.mas-lab.shot-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "mas-lab: screenshot 2",
+        "vi": "mas-lab: ảnh chụp màn hình 2"
+      },
+      "need": {
+        "vi": "mas-lab: ảnh chụp màn hình 2",
+        "en": "mas-lab: screenshot 2"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/mas-lab",
+      "fallback": null
+    },
+    {
+      "id": "P5.mas-lab.shot-3",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "mas-lab: screenshot 3",
+        "vi": "mas-lab: ảnh chụp màn hình 3"
+      },
+      "need": {
+        "vi": "mas-lab: ảnh chụp màn hình 3",
+        "en": "mas-lab: screenshot 3"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/mas-lab",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.device",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/3",
+      "alt": {
+        "en": "E-nose: real device on plain background",
+        "vi": "E-nose: ảnh thiết bị thật (bo ESP32, RPi, cảm biến) trên nền trơn"
+      },
+      "need": {
+        "vi": "E-nose: ảnh thiết bị thật (bo ESP32, RPi, cảm biến) trên nền trơn",
+        "en": "E-nose: real device on plain background"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "05-du-an/enose",
+      "fallback": "G13.enose"
+    },
+    {
+      "id": "P5.sign-language.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "sign-language: one screenshot",
+        "vi": "sign-language: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "sign-language: 1 ảnh chụp màn hình",
+        "en": "sign-language: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/sign-language",
+      "fallback": "G13.sign-language"
+    },
+    {
+      "id": "P5.devshare-lite.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "devshare-lite: one screenshot",
+        "vi": "devshare-lite: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "devshare-lite: 1 ảnh chụp màn hình",
+        "en": "devshare-lite: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/devshare-lite",
+      "fallback": "G13.devshare-lite"
+    },
+    {
+      "id": "P5.mojigoi.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "mojigoi: one screenshot",
+        "vi": "mojigoi: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "mojigoi: 1 ảnh chụp màn hình",
+        "en": "mojigoi: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/mojigoi",
+      "fallback": "G13.mojigoi"
+    },
+    {
+      "id": "P5.shop-guoc.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "shop-guoc: one screenshot",
+        "vi": "shop-guoc: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "shop-guoc: 1 ảnh chụp màn hình",
+        "en": "shop-guoc: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/shop-guoc",
+      "fallback": "G13.shop-guoc"
+    },
+    {
+      "id": "P5.diem-portfolio.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "diem-portfolio: one screenshot",
+        "vi": "diem-portfolio: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "diem-portfolio: 1 ảnh chụp màn hình",
+        "en": "diem-portfolio: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/diem-portfolio",
+      "fallback": "G13.diem-portfolio"
+    },
+    {
+      "id": "P5.taskhub.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "taskhub: one screenshot",
+        "vi": "taskhub: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "taskhub: 1 ảnh chụp màn hình",
+        "en": "taskhub: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/taskhub",
+      "fallback": null
+    },
+    {
+      "id": "P5.hotel-management.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "hotel-management: one screenshot",
+        "vi": "hotel-management: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "hotel-management: 1 ảnh chụp màn hình",
+        "en": "hotel-management: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/hotel-management",
+      "fallback": null
+    },
+    {
+      "id": "P5.kiotviet.shot-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "kiotviet: one screenshot",
+        "vi": "kiotviet: 1 ảnh chụp màn hình"
+      },
+      "need": {
+        "vi": "kiotviet: 1 ảnh chụp màn hình",
+        "en": "kiotviet: one screenshot"
+      },
+      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "folder": "05-du-an/kiotviet",
+      "fallback": null
+    },
+    {
+      "id": "P6.phenikaa-2023",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone phenikaa-2023: one small photo",
+        "vi": "Cột mốc phenikaa-2023: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc phenikaa-2023: một ảnh nhỏ",
+        "en": "Milestone phenikaa-2023: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.ai-studio",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone ai-studio: one small photo",
+        "vi": "Cột mốc ai-studio: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc ai-studio: một ảnh nhỏ",
+        "en": "Milestone ai-studio: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.scholarship-2024",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone scholarship-2024: one small photo",
+        "vi": "Cột mốc scholarship-2024: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc scholarship-2024: một ảnh nhỏ",
+        "en": "Milestone scholarship-2024: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.phenikaax",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone phenikaax: one small photo",
+        "vi": "Cột mốc phenikaax: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc phenikaax: một ảnh nhỏ",
+        "en": "Milestone phenikaax: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.jlpt-n3",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone jlpt-n3: one small photo",
+        "vi": "Cột mốc jlpt-n3: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc jlpt-n3: một ảnh nhỏ",
+        "en": "Milestone jlpt-n3: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.aws",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone aws: one small photo",
+        "vi": "Cột mốc aws: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc aws: một ảnh nhỏ",
+        "en": "Milestone aws: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.scholarship-2025",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone scholarship-2025: one small photo",
+        "vi": "Cột mốc scholarship-2025: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc scholarship-2025: một ảnh nhỏ",
+        "en": "Milestone scholarship-2025: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.nckh-2026",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone nckh-2026: one small photo",
+        "vi": "Cột mốc nckh-2026: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc nckh-2026: một ảnh nhỏ",
+        "en": "Milestone nckh-2026: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.toeic",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone toeic: one small photo",
+        "vi": "Cột mốc toeic: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc toeic: một ảnh nhỏ",
+        "en": "Milestone toeic: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.mas-lab",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone mas-lab: one small photo",
+        "vi": "Cột mốc mas-lab: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc mas-lab: một ảnh nhỏ",
+        "en": "Milestone mas-lab: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.innoworks",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone innoworks: one small photo",
+        "vi": "Cột mốc innoworks: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc innoworks: một ảnh nhỏ",
+        "en": "Milestone innoworks: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.ai20k",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone ai20k: one small photo",
+        "vi": "Cột mốc ai20k: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc ai20k: một ảnh nhỏ",
+        "en": "Milestone ai20k: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P6.psi-2026",
+      "kind": "image",
+      "group": "P6",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Milestone psi-2026: one small photo",
+        "vi": "Cột mốc psi-2026: một ảnh nhỏ"
+      },
+      "need": {
+        "vi": "Cột mốc psi-2026: một ảnh nhỏ",
+        "en": "Milestone psi-2026: one small photo"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "06-cot-moc",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.clouds",
+      "kind": "video",
+      "group": "P7",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa: sea-of-clouds clip, locked-off, 10–20 s (hero cloud layer)",
+        "vi": "Tà Xùa: clip biển mây quay ngang, máy đứng yên/lia rất chậm, 10–20 s (lớp mây ở hero)"
+      },
+      "need": {
+        "vi": "Tà Xùa: clip biển mây quay ngang, máy đứng yên/lia rất chậm, 10–20 s (lớp mây ở hero)",
+        "en": "Tà Xùa: sea-of-clouds clip, locked-off, 10–20 s (hero cloud layer)"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": "V4.clouds"
+    },
+    {
+      "id": "P7.ta-xua.ridge",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa: wide ridge / clouds photo (hero reference)",
+        "vi": "Tà Xùa: ảnh rộng sống lưng khủng long / biển mây (tham chiếu vẽ hero)"
+      },
+      "need": {
+        "vi": "Tà Xùa: ảnh rộng sống lưng khủng long / biển mây (tham chiếu vẽ hero)",
+        "en": "Tà Xùa: wide ridge / clouds photo (hero reference)"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.me-back",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Tà Xùa: you looking out, from behind",
+        "vi": "Tà Xùa: ảnh bạn đứng nhìn ra xa, chụp từ sau lưng"
+      },
+      "need": {
+        "vi": "Tà Xùa: ảnh bạn đứng nhìn ra xa, chụp từ sau lưng",
+        "en": "Tà Xùa: you looking out, from behind"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.clip",
+      "kind": "video",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P7.ta-xua.album-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "ta-xua: travel clip",
+        "vi": "Tà Xùa: clip khác cho ô cửa sổ (đường đi, cắm trại, bình minh)"
+      },
+      "need": {
+        "vi": "Tà Xùa: clip khác cho ô cửa sổ (đường đi, cắm trại, bình minh)",
+        "en": "ta-xua: travel clip"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": "G11.ta-xua"
+    },
+    {
+      "id": "P7.ta-xua.album-1",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ta-xua: album photo 1",
+        "vi": "ta-xua: ảnh album 1"
+      },
+      "need": {
+        "vi": "ta-xua: ảnh album 1",
+        "en": "ta-xua: album photo 1"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.album-2",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ta-xua: album photo 2",
+        "vi": "ta-xua: ảnh album 2"
+      },
+      "need": {
+        "vi": "ta-xua: ảnh album 2",
+        "en": "ta-xua: album photo 2"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.album-3",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ta-xua: album photo 3",
+        "vi": "ta-xua: ảnh album 3"
+      },
+      "need": {
+        "vi": "ta-xua: ảnh album 3",
+        "en": "ta-xua: album photo 3"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ha-giang.clip",
+      "kind": "video",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P7.ha-giang.album-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "ha-giang: travel clip",
+        "vi": "Hà Giang: clip đèo / sông Nho Quế / xe chạy đường đèo"
+      },
+      "need": {
+        "vi": "Hà Giang: clip đèo / sông Nho Quế / xe chạy đường đèo",
+        "en": "ha-giang: travel clip"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "07-du-lich/ha-giang",
+      "fallback": "G11.ha-giang"
+    },
+    {
+      "id": "P7.ha-giang.album-1",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ha-giang: album photo 1",
+        "vi": "ha-giang: ảnh album 1"
+      },
+      "need": {
+        "vi": "ha-giang: ảnh album 1",
+        "en": "ha-giang: album photo 1"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ha-giang",
+      "fallback": null
+    },
+    {
+      "id": "P7.ha-giang.album-2",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ha-giang: album photo 2",
+        "vi": "ha-giang: ảnh album 2"
+      },
+      "need": {
+        "vi": "ha-giang: ảnh album 2",
+        "en": "ha-giang: album photo 2"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ha-giang",
+      "fallback": null
+    },
+    {
+      "id": "P7.ha-giang.album-3",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "ha-giang: album photo 3",
+        "vi": "ha-giang: ảnh album 3"
+      },
+      "need": {
+        "vi": "ha-giang: ảnh album 3",
+        "en": "ha-giang: album photo 3"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ha-giang",
+      "fallback": null
+    },
+    {
+      "id": "P7.tam-dao.clip",
+      "kind": "video",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": "P7.tam-dao.album-1",
+      "aspect": "16/9",
+      "alt": {
+        "en": "tam-dao: travel clip",
+        "vi": "Tam Đảo: clip mây phủ thị trấn / nhà thờ đá / rừng thông"
+      },
+      "need": {
+        "vi": "Tam Đảo: clip mây phủ thị trấn / nhà thờ đá / rừng thông",
+        "en": "tam-dao: travel clip"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "07-du-lich/tam-dao",
+      "fallback": "G11.tam-dao"
+    },
+    {
+      "id": "P7.tam-dao.album-1",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "tam-dao: album photo 1",
+        "vi": "tam-dao: ảnh album 1"
+      },
+      "need": {
+        "vi": "tam-dao: ảnh album 1",
+        "en": "tam-dao: album photo 1"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/tam-dao",
+      "fallback": null
+    },
+    {
+      "id": "P7.tam-dao.album-2",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "tam-dao: album photo 2",
+        "vi": "tam-dao: ảnh album 2"
+      },
+      "need": {
+        "vi": "tam-dao: ảnh album 2",
+        "en": "tam-dao: album photo 2"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/tam-dao",
+      "fallback": null
+    },
+    {
+      "id": "P7.tam-dao.album-3",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "3/2",
+      "alt": {
+        "en": "tam-dao: album photo 3",
+        "vi": "tam-dao: ảnh album 3"
+      },
+      "need": {
+        "vi": "tam-dao: ảnh album 3",
+        "en": "tam-dao: album photo 3"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/tam-dao",
+      "fallback": null
+    },
+    {
+      "id": "P8.experience-1",
+      "kind": "video",
+      "group": "P8",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Experience 1: volunteering, clubs, Japanese… (photo or clip)",
+        "vi": "Trải nghiệm 1: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+      },
+      "need": {
+        "vi": "Trải nghiệm 1: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "en": "Experience 1: volunteering, clubs, Japanese… (photo or clip)"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "08-trai-nghiem",
+      "fallback": null
+    },
+    {
+      "id": "P8.experience-2",
+      "kind": "video",
+      "group": "P8",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Experience 2: volunteering, clubs, Japanese… (photo or clip)",
+        "vi": "Trải nghiệm 2: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+      },
+      "need": {
+        "vi": "Trải nghiệm 2: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "en": "Experience 2: volunteering, clubs, Japanese… (photo or clip)"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "08-trai-nghiem",
+      "fallback": null
+    },
+    {
+      "id": "P8.experience-3",
+      "kind": "video",
+      "group": "P8",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Experience 3: volunteering, clubs, Japanese… (photo or clip)",
+        "vi": "Trải nghiệm 3: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+      },
+      "need": {
+        "vi": "Trải nghiệm 3: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "en": "Experience 3: volunteering, clubs, Japanese… (photo or clip)"
+      },
+      "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
+      "folder": "08-trai-nghiem",
+      "fallback": null
+    },
+    {
+      "id": "P9.cv",
+      "kind": "pdf",
+      "group": "P9",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/5",
+      "alt": {
+        "en": "Latest CV PDF (English; Japanese if any)",
+        "vi": "File CV PDF mới nhất (tiếng Anh; tiếng Nhật nếu có)"
+      },
+      "need": {
+        "vi": "File CV PDF mới nhất (tiếng Anh; tiếng Nhật nếu có)",
+        "en": "Latest CV PDF (English; Japanese if any)"
+      },
+      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "folder": "09-cv",
+      "fallback": null
+    },
+    {
+      "id": "G1.interior",
+      "kind": "image",
+      "group": "G",
+      "scene": "S01",
+      "status": "generated",
+      "src": "/media/img/G1/interior-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Japanese train interior, 3 transparent windows",
+        "vi": "Toa tàu Nhật, 3 cửa sổ trong suốt"
+      },
+      "need": {
+        "vi": "Toa tàu Nhật, 3 cửa sổ trong suốt",
+        "en": "Japanese train interior, 3 transparent windows"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G1",
+      "fallback": null
+    },
+    {
+      "id": "G1b.corridor",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Long train corridor with windows",
+        "vi": "Hành lang toa dài nhiều cửa sổ"
+      },
+      "need": {
+        "vi": "Hành lang toa dài nhiều cửa sổ",
+        "en": "Long train corridor with windows"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G1b",
+      "fallback": null
+    },
+    {
+      "id": "G2.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "generated",
+      "src": "/media/img/G2/sky-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa hero: sky layer",
+        "vi": "Hero Tà Xùa: lớp sky"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa: lớp sky",
+        "en": "Tà Xùa hero: sky layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2",
+      "fallback": null
+    },
+    {
+      "id": "G2.far",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "generated",
+      "src": "/media/img/G2/far-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa hero: far layer",
+        "vi": "Hero Tà Xùa: lớp far"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa: lớp far",
+        "en": "Tà Xùa hero: far layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2",
+      "fallback": null
+    },
+    {
+      "id": "G2.mid",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "generated",
+      "src": "/media/img/G2/mid-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa hero: mid layer",
+        "vi": "Hero Tà Xùa: lớp mid"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa: lớp mid",
+        "en": "Tà Xùa hero: mid layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2",
+      "fallback": null
+    },
+    {
+      "id": "G2.fore",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "generated",
+      "src": "/media/img/G2/fore-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Tà Xùa hero: fore layer",
+        "vi": "Hero Tà Xùa: lớp fore"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa: lớp fore",
+        "en": "Tà Xùa hero: fore layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2",
+      "fallback": null
+    },
+    {
+      "id": "G2v.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Tà Xùa hero (vertical): sky layer",
+        "vi": "Hero Tà Xùa (dọc): lớp sky"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa (dọc): lớp sky",
+        "en": "Tà Xùa hero (vertical): sky layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2v",
+      "fallback": null
+    },
+    {
+      "id": "G2v.mid",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Tà Xùa hero (vertical): mid layer",
+        "vi": "Hero Tà Xùa (dọc): lớp mid"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa (dọc): lớp mid",
+        "en": "Tà Xùa hero (vertical): mid layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2v",
+      "fallback": null
+    },
+    {
+      "id": "G2v.fore",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Tà Xùa hero (vertical): fore layer",
+        "vi": "Hero Tà Xùa (dọc): lớp fore"
+      },
+      "need": {
+        "vi": "Hero Tà Xùa (dọc): lớp fore",
+        "en": "Tà Xùa hero (vertical): fore layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G2v",
+      "fallback": null
+    },
+    {
+      "id": "G3v.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S03",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Phenikaa station (vertical): sky layer",
+        "vi": "Ga Phenikaa (dọc): lớp sky"
+      },
+      "need": {
+        "vi": "Ga Phenikaa (dọc): lớp sky",
+        "en": "Phenikaa station (vertical): sky layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G3v",
+      "fallback": null
+    },
+    {
+      "id": "G3v.station",
+      "kind": "image",
+      "group": "G",
+      "scene": "S03",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Phenikaa station (vertical): station layer",
+        "vi": "Ga Phenikaa (dọc): lớp station"
+      },
+      "need": {
+        "vi": "Ga Phenikaa (dọc): lớp station",
+        "en": "Phenikaa station (vertical): station layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G3v",
+      "fallback": null
+    },
+    {
+      "id": "G3v.fore",
+      "kind": "image",
+      "group": "G",
+      "scene": "S03",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Phenikaa station (vertical): fore layer",
+        "vi": "Ga Phenikaa (dọc): lớp fore"
+      },
+      "need": {
+        "vi": "Ga Phenikaa (dọc): lớp fore",
+        "en": "Phenikaa station (vertical): fore layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G3v",
+      "fallback": null
+    },
+    {
+      "id": "G4.tunnel-mouth",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G4/tunnel-mouth-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Railway tunnel mouth in green hill",
+        "vi": "Miệng hầm đường sắt trong đồi xanh"
+      },
+      "need": {
+        "vi": "Miệng hầm đường sắt trong đồi xanh",
+        "en": "Railway tunnel mouth in green hill"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G4",
+      "fallback": null
+    },
+    {
+      "id": "G5.platform",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Modern Tokyo-style underground platform",
+        "vi": "Sân ga ngầm hiện đại kiểu Tokyo"
+      },
+      "need": {
+        "vi": "Sân ga ngầm hiện đại kiểu Tokyo",
+        "en": "Modern Tokyo-style underground platform"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G5",
+      "fallback": null
+    },
+    {
+      "id": "G6.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "generated",
+      "src": "/media/img/G6/sky-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Summer festival meadow: sky layer",
+        "vi": "Đồng cỏ lễ hội: lớp sky"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội: lớp sky",
+        "en": "Summer festival meadow: sky layer"
+      },
+      "spec": "Tranh Gemini (agy) nguyên tấm: trời + đồng cỏ · Gemini (agy) single plate: sky + meadow",
+      "folder": "gen/G6",
+      "fallback": null
+    },
+    {
+      "id": "G6.field",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Summer festival meadow: field layer",
+        "vi": "Đồng cỏ lễ hội: lớp field"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội: lớp field",
+        "en": "Summer festival meadow: field layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G6",
+      "fallback": null
+    },
+    {
+      "id": "G6.lanterns",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "generated",
+      "src": "/media/img/G6/lanterns-1920.webp",
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Summer festival meadow: lanterns layer",
+        "vi": "Đồng cỏ lễ hội: lớp lanterns"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội: lớp lanterns",
+        "en": "Summer festival meadow: lanterns layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G6L",
+      "fallback": null
+    },
+    {
+      "id": "G6v.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Festival meadow (vertical): sky layer",
+        "vi": "Đồng cỏ lễ hội (dọc): lớp sky"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội (dọc): lớp sky",
+        "en": "Festival meadow (vertical): sky layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G6v",
+      "fallback": null
+    },
+    {
+      "id": "G6v.field",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Festival meadow (vertical): field layer",
+        "vi": "Đồng cỏ lễ hội (dọc): lớp field"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội (dọc): lớp field",
+        "en": "Festival meadow (vertical): field layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G6v",
+      "fallback": null
+    },
+    {
+      "id": "G6v.lanterns",
+      "kind": "image",
+      "group": "G",
+      "scene": "S06",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Festival meadow (vertical): lanterns layer",
+        "vi": "Đồng cỏ lễ hội (dọc): lớp lanterns"
+      },
+      "need": {
+        "vi": "Đồng cỏ lễ hội (dọc): lớp lanterns",
+        "en": "Festival meadow (vertical): lanterns layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G6v",
+      "fallback": null
+    },
+    {
+      "id": "G7.sea",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G7/sea-1920.webp",
+      "poster": null,
+      "aspect": "4/1",
+      "alt": {
+        "en": "Coastal railway: sea layer",
+        "vi": "Đường ray ven biển: lớp sea"
+      },
+      "need": {
+        "vi": "Đường ray ven biển: lớp sea",
+        "en": "Coastal railway: sea layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G7",
+      "fallback": null
+    },
+    {
+      "id": "G7.hills",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/1",
+      "alt": {
+        "en": "Coastal railway: hills layer",
+        "vi": "Đường ray ven biển: lớp hills"
+      },
+      "need": {
+        "vi": "Đường ray ven biển: lớp hills",
+        "en": "Coastal railway: hills layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G7",
+      "fallback": null
+    },
+    {
+      "id": "G7.poles",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "4/1",
+      "alt": {
+        "en": "Coastal railway: poles layer",
+        "vi": "Đường ray ven biển: lớp poles"
+      },
+      "need": {
+        "vi": "Đường ray ven biển: lớp poles",
+        "en": "Coastal railway: poles layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G7",
+      "fallback": null
+    },
+    {
+      "id": "G8.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "generated",
+      "src": "/media/img/G8/sky-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Sunset terminal: sky layer",
+        "vi": "Ga cuối hoàng hôn: lớp sky"
+      },
+      "need": {
+        "vi": "Ga cuối hoàng hôn: lớp sky",
+        "en": "Sunset terminal: sky layer"
+      },
+      "spec": "Tranh Gemini (agy) nguyên tấm: trời, biển, hải đăng, tàu · Gemini (agy) single plate: sky, sea, lighthouse, train",
+      "folder": "gen/G8",
+      "fallback": null
+    },
+    {
+      "id": "G8.sea",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Sunset terminal: sea layer",
+        "vi": "Ga cuối hoàng hôn: lớp sea"
+      },
+      "need": {
+        "vi": "Ga cuối hoàng hôn: lớp sea",
+        "en": "Sunset terminal: sea layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8",
+      "fallback": null
+    },
+    {
+      "id": "G8.lighthouse",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Sunset terminal: lighthouse layer",
+        "vi": "Ga cuối hoàng hôn: lớp lighthouse"
+      },
+      "need": {
+        "vi": "Ga cuối hoàng hôn: lớp lighthouse",
+        "en": "Sunset terminal: lighthouse layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8",
+      "fallback": null
+    },
+    {
+      "id": "G8.fore",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Sunset terminal: fore layer",
+        "vi": "Ga cuối hoàng hôn: lớp fore"
+      },
+      "need": {
+        "vi": "Ga cuối hoàng hôn: lớp fore",
+        "en": "Sunset terminal: fore layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8",
+      "fallback": null
+    },
+    {
+      "id": "G8v.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Sunset terminal (vertical): sky layer",
+        "vi": "Ga cuối (dọc): lớp sky"
+      },
+      "need": {
+        "vi": "Ga cuối (dọc): lớp sky",
+        "en": "Sunset terminal (vertical): sky layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8v",
+      "fallback": null
+    },
+    {
+      "id": "G8v.lighthouse",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Sunset terminal (vertical): lighthouse layer",
+        "vi": "Ga cuối (dọc): lớp lighthouse"
+      },
+      "need": {
+        "vi": "Ga cuối (dọc): lớp lighthouse",
+        "en": "Sunset terminal (vertical): lighthouse layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8v",
+      "fallback": null
+    },
+    {
+      "id": "G8v.fore",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "9/16",
+      "alt": {
+        "en": "Sunset terminal (vertical): fore layer",
+        "vi": "Ga cuối (dọc): lớp fore"
+      },
+      "need": {
+        "vi": "Ga cuối (dọc): lớp fore",
+        "en": "Sunset terminal (vertical): fore layer"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G8v",
+      "fallback": null
+    },
+    {
+      "id": "G9.character-sheet",
+      "kind": "image",
+      "group": "G",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Chibi Đạt character sheet",
+        "vi": "Bảng thiết kế nhân vật chibi Đạt (trước/nghiêng/sau)"
+      },
+      "need": {
+        "vi": "Bảng thiết kế nhân vật chibi Đạt (trước/nghiêng/sau)",
+        "en": "Chibi Đạt character sheet"
+      },
+      "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
+      "folder": "gen/G9",
+      "fallback": null
+    },
+    {
+      "id": "G10.stamp-ha-giang",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G10/stamp-ha-giang-256.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Hà Giang station stamp",
+        "vi": "Con dấu ga Hà Giang"
+      },
+      "need": {
+        "vi": "Con dấu ga Hà Giang",
+        "en": "Hà Giang station stamp"
+      },
+      "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
+      "folder": "gen/G10",
+      "fallback": null
+    },
+    {
+      "id": "G10.stamp-tam-dao",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G10/stamp-tam-dao-256.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Tam Đảo station stamp",
+        "vi": "Con dấu ga Tam Đảo"
+      },
+      "need": {
+        "vi": "Con dấu ga Tam Đảo",
+        "en": "Tam Đảo station stamp"
+      },
+      "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
+      "folder": "gen/G10",
+      "fallback": null
+    },
+    {
+      "id": "G10.stamp-ta-xua",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G10/stamp-ta-xua-256.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Tà Xùa station stamp",
+        "vi": "Con dấu ga Tà Xùa"
+      },
+      "need": {
+        "vi": "Con dấu ga Tà Xùa",
+        "en": "Tà Xùa station stamp"
+      },
+      "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
+      "folder": "gen/G10",
+      "fallback": null
+    },
+    {
+      "id": "G11.ha-giang",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G11/ha-giang-864.webp",
+      "poster": null,
+      "aspect": "3/4",
+      "alt": {
+        "en": "Painting of Ma Pi Leng pass and the Nho Que river",
+        "vi": "Tranh vẽ đèo Mã Pì Lèng và sông Nho Quế"
+      },
+      "need": {
+        "vi": "Tranh vẽ đèo Mã Pì Lèng và sông Nho Quế",
+        "en": "Painting of Ma Pi Leng pass and the Nho Que river"
+      },
+      "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
+      "folder": "gen/T1",
+      "fallback": null
+    },
+    {
+      "id": "G11.tam-dao",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G11/tam-dao-864.webp",
+      "poster": null,
+      "aspect": "3/4",
+      "alt": {
+        "en": "Painting of the stone church of Tam Dao in the clouds",
+        "vi": "Tranh vẽ nhà thờ đá Tam Đảo trong mây"
+      },
+      "need": {
+        "vi": "Tranh vẽ nhà thờ đá Tam Đảo trong mây",
+        "en": "Painting of the stone church of Tam Dao in the clouds"
+      },
+      "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
+      "folder": "gen/T2",
+      "fallback": null
+    },
+    {
+      "id": "G11.ta-xua",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G11/ta-xua-864.webp",
+      "poster": null,
+      "aspect": "3/4",
+      "alt": {
+        "en": "Painting of the Ta Xua ridge above a sea of clouds",
+        "vi": "Tranh vẽ sống lưng khủng long Tà Xùa trên biển mây"
+      },
+      "need": {
+        "vi": "Tranh vẽ sống lưng khủng long Tà Xùa trên biển mây",
+        "en": "Painting of the Ta Xua ridge above a sea of clouds"
+      },
+      "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
+      "folder": "gen/T3",
+      "fallback": null
+    },
+    {
+      "id": "G12.pytorch",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/pytorch-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a lantern with a lively flame",
+        "vi": "đèn lồng có ngọn lửa"
+      },
+      "need": {
+        "vi": "đèn lồng có ngọn lửa",
+        "en": "a lantern with a lively flame"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.yolo",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/yolo-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a wooden camera",
+        "vi": "máy ảnh gỗ"
+      },
+      "need": {
+        "vi": "máy ảnh gỗ",
+        "en": "a wooden camera"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.opencv",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/opencv-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a magnifying glass with an eye",
+        "vi": "kính lúp có con mắt"
+      },
+      "need": {
+        "vi": "kính lúp có con mắt",
+        "en": "a magnifying glass with an eye"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.langgraph",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/langgraph-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a graph of wooden balls",
+        "vi": "đồ thị bi gỗ nối nhau"
+      },
+      "need": {
+        "vi": "đồ thị bi gỗ nối nhau",
+        "en": "a graph of wooden balls"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.ollama",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/ollama-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a llama with a green scarf",
+        "vi": "lạc đà quàng khăn xanh"
+      },
+      "need": {
+        "vi": "lạc đà quàng khăn xanh",
+        "en": "a llama with a green scarf"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.fastapi",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/fastapi-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a rocket with a lightning bolt",
+        "vi": "tên lửa có tia sét"
+      },
+      "need": {
+        "vi": "tên lửa có tia sét",
+        "en": "a rocket with a lightning bolt"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.django",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/django-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "an open toolbox",
+        "vi": "hộp đồ nghề mở"
+      },
+      "need": {
+        "vi": "hộp đồ nghề mở",
+        "en": "an open toolbox"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.postgresql",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/postgresql-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "an elephant carrying drawers",
+        "vi": "voi cõng tủ hồ sơ"
+      },
+      "need": {
+        "vi": "voi cõng tủ hồ sơ",
+        "en": "an elephant carrying drawers"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.react",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/react-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "an atom in a glass globe",
+        "vi": "nguyên tử trong cầu kính"
+      },
+      "need": {
+        "vi": "nguyên tử trong cầu kính",
+        "en": "an atom in a glass globe"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.next-js",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/next-js-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a black toy locomotive",
+        "vi": "đầu tàu đồ chơi đen"
+      },
+      "need": {
+        "vi": "đầu tàu đồ chơi đen",
+        "en": "a black toy locomotive"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.three-js",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/three-js-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "three stacked cubes",
+        "vi": "ba khối lập phương"
+      },
+      "need": {
+        "vi": "ba khối lập phương",
+        "en": "three stacked cubes"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.esp32",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/esp32-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a small circuit board",
+        "vi": "bo mạch nhỏ"
+      },
+      "need": {
+        "vi": "bo mạch nhỏ",
+        "en": "a small circuit board"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.raspberry-pi",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/raspberry-pi-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a raspberry on a board",
+        "vi": "quả mâm xôi trên bo mạch"
+      },
+      "need": {
+        "vi": "quả mâm xôi trên bo mạch",
+        "en": "a raspberry on a board"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.rs-485",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/rs-485-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a coiled cable",
+        "vi": "cuộn cáp hai dây"
+      },
+      "need": {
+        "vi": "cuộn cáp hai dây",
+        "en": "a coiled cable"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.docker",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/docker-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a whale carrying containers",
+        "vi": "cá voi chở container"
+      },
+      "need": {
+        "vi": "cá voi chở container",
+        "en": "a whale carrying containers"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.github-actions",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/github-actions-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "gears in a loop",
+        "vi": "bánh răng quay vòng"
+      },
+      "need": {
+        "vi": "bánh răng quay vòng",
+        "en": "gears in a loop"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "G12.vps",
+      "kind": "image",
+      "group": "G",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/img/G12/vps-512.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "a server cabinet with a padlock",
+        "vi": "tủ máy chủ có khoá"
+      },
+      "need": {
+        "vi": "tủ máy chủ có khoá",
+        "en": "a server cabinet with a padlock"
+      },
+      "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
+      "folder": "gen/G12",
+      "fallback": null
+    },
+    {
+      "id": "V1.sky",
+      "kind": "image",
+      "group": "V",
+      "scene": "S01",
+      "status": "generated",
+      "src": "/media/img/W1/sky.webp",
+      "poster": null,
+      "aspect": "3763/974",
+      "alt": {
+        "vi": "Cảnh ngoài cửa sổ tàu: trời mây",
+        "en": "Train window view: sky"
+      },
+      "need": {
+        "vi": "Cảnh ngoài cửa sổ tàu: trời mây",
+        "en": "Train window view: sky"
+      },
+      "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
+      "folder": "gen/W1",
+      "fallback": null
+    },
+    {
+      "id": "V1.mid",
+      "kind": "image",
+      "group": "V",
+      "scene": "S01",
+      "status": "generated",
+      "src": "/media/img/W1/mid.webp",
+      "poster": null,
+      "aspect": "3763/974",
+      "alt": {
+        "vi": "Cảnh ngoài cửa sổ tàu: làng và đồi",
+        "en": "Train window view: village and hills"
+      },
+      "need": {
+        "vi": "Cảnh ngoài cửa sổ tàu: làng và đồi",
+        "en": "Train window view: village and hills"
+      },
+      "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
+      "folder": "gen/W1",
+      "fallback": null
+    },
+    {
+      "id": "V1.near",
+      "kind": "image",
+      "group": "V",
+      "scene": "S01",
+      "status": "generated",
+      "src": "/media/img/W1/near.webp",
+      "poster": null,
+      "aspect": "3763/974",
+      "alt": {
+        "vi": "Cảnh ngoài cửa sổ tàu: ruộng lúa gần",
+        "en": "Train window view: near rice rows"
+      },
+      "need": {
+        "vi": "Cảnh ngoài cửa sổ tàu: ruộng lúa gần",
+        "en": "Train window view: near rice rows"
+      },
+      "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
+      "folder": "gen/W1",
+      "fallback": null
+    },
+    {
+      "id": "V2.arrive",
+      "kind": "sequence",
+      "group": "V",
+      "scene": "S03",
+      "status": "generated",
+      "src": "/media/seq/V2/f{0001}.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Train arriving at a rural station",
+        "vi": "Tàu tới ga quê"
+      },
+      "need": {
+        "vi": "Tàu tới ga quê",
+        "en": "Train arriving at a rural station"
+      },
+      "spec": "Clip Gemini web từ tranh G3, 720p, 12 fps × 120 khung, tua theo cuộn · Gemini web clip animated from G3, 720p, 12 fps × 120 frames, scroll-scrubbed",
+      "folder": "gen/video",
+      "fallback": null,
+      "count": 120
+    },
+    {
+      "id": "V3.tunnel",
+      "kind": "sequence",
+      "group": "V",
+      "scene": "S04",
+      "status": "generated",
+      "src": "/media/seq/V3/f{0001}.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Train in tunnel (scroll-scrubbed sequence)",
+        "vi": "Tàu chạy trong hầm (chuỗi ảnh cuộn tua)"
+      },
+      "need": {
+        "vi": "Tàu chạy trong hầm (chuỗi ảnh cuộn tua)",
+        "en": "Train in tunnel (scroll-scrubbed sequence)"
+      },
+      "spec": "Clip Gemini web từ tranh G4, 720p, 12 fps × 120 khung, không LUT · Gemini web clip animated from G4, 720p, 12 fps × 120 frames, no LUT",
+      "folder": "gen/video",
+      "fallback": null,
+      "count": 120,
+      "zoom": {
+        "at": [
+          0.5,
+          0.62
+        ],
+        "every": 5,
+        "scale": [
+          1.015,
+          1.017,
+          1.026,
+          1.045,
+          1.074,
+          1.107,
+          1.112,
+          1.048,
+          1.035,
+          1.039,
+          1.043,
+          1.044,
+          1.039,
+          1.037,
+          1.042,
+          1.047,
+          1.041,
+          1.035,
+          1.038,
+          1.044,
+          1.049,
+          1.041,
+          1.034,
+          1.035
+        ]
+      }
+    },
+    {
+      "id": "V4.clouds",
+      "kind": "video",
+      "group": "V",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "21/9",
+      "alt": {
+        "en": "Sea of clouds (fallback for Tà Xùa clip)",
+        "vi": "Biển mây (dự phòng cho clip Tà Xùa)"
+      },
+      "need": {
+        "vi": "Biển mây (dự phòng cho clip Tà Xùa)",
+        "en": "Sea of clouds (fallback for Tà Xùa clip)"
+      },
+      "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "V5.subway",
+      "kind": "sequence",
+      "group": "V",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/seq/V5/f{0001}.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "vi": "Sân ga ngầm ấm áp, đèn khẽ đung đưa",
+        "en": "Cozy underground platform with softly swaying lamps"
+      },
+      "need": {
+        "vi": "Sân ga ngầm ấm áp (tranh động)",
+        "en": "Cozy underground platform (animated painting)"
+      },
+      "spec": "Clip Gemini web tiến dọc sân ga, khung cách đều theo chuyển động (even_seq.py), tua theo cuộn · Gemini web dolly clip, evenly spaced frames, scroll-scrubbed",
+      "folder": "gen/video",
+      "fallback": null,
+      "count": 84,
+      "zoom": {
+        "at": [
+          0.25,
+          0.51
+        ],
+        "every": 5,
+        "scale": [
+          1.0193,
+          1.0191,
+          1.0194,
+          1.0187,
+          1.0191,
+          1.0194,
+          1.0194,
+          1.0199,
+          1.0183,
+          1.0275,
+          1.0444,
+          1.0608,
+          1.0588,
+          1.0445,
+          1.036,
+          1.0308,
+          1.027
+        ]
+      }
+    },
+    {
+      "id": "V5.subway-poster",
+      "kind": "image",
+      "group": "V",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/video/V5-poster.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Subway platform (poster)",
+        "vi": "Sân ga ngầm (ảnh poster)"
+      },
+      "need": {
+        "en": "Poster frame of V5",
+        "vi": "Khung poster của V5"
+      },
+      "spec": "Generated by media:loop",
+      "folder": "gen/video",
+      "fallback": null
+    },
+    {
+      "id": "V6.coast",
+      "kind": "video",
+      "group": "V",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Train along the coast",
+        "vi": "Tàu chạy ven biển"
+      },
+      "need": {
+        "vi": "Tàu chạy ven biển",
+        "en": "Train along the coast"
+      },
+      "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "V6.fields",
+      "kind": "video",
+      "group": "V",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Green Vietnamese rice fields (drone)",
+        "vi": "Ruộng lúa xanh Việt Nam (flycam)"
+      },
+      "need": {
+        "vi": "Ruộng lúa xanh Việt Nam (flycam)",
+        "en": "Green Vietnamese rice fields (drone)"
+      },
+      "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "B1.chibi",
+      "kind": "model",
+      "group": "B",
+      "scene": "S02",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Chibi Đạt 3D",
+        "vi": "Chibi Đạt 3D (idle / look / wave)"
+      },
+      "need": {
+        "vi": "Chibi Đạt 3D (idle / look / wave)",
+        "en": "Chibi Đạt 3D"
+      },
+      "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "B2.enose",
+      "kind": "model",
+      "group": "B",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Exploded E-nose board",
+        "vi": "Bo E-nose tách lớp"
+      },
+      "need": {
+        "vi": "Bo E-nose tách lớp",
+        "en": "Exploded E-nose board"
+      },
+      "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "B3.billiard",
+      "kind": "model",
+      "group": "B",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Billiard table + ceiling camera",
+        "vi": "Bàn bi-a + camera trần"
+      },
+      "need": {
+        "vi": "Bàn bi-a + camera trần",
+        "en": "Billiard table + ceiling camera"
+      },
+      "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "B4.house",
+      "kind": "model",
+      "group": "B",
+      "scene": "S05",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "EstateSmart tube house",
+        "vi": "Nhà ống EstateSmart"
+      },
+      "need": {
+        "vi": "Nhà ống EstateSmart",
+        "en": "EstateSmart tube house"
+      },
+      "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "B6.train",
+      "kind": "model",
+      "group": "B",
+      "scene": "S07",
+      "status": "placeholder",
+      "src": null,
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Small low-poly train",
+        "vi": "Đoàn tàu nhỏ low-poly"
+      },
+      "need": {
+        "vi": "Đoàn tàu nhỏ low-poly",
+        "en": "Small low-poly train"
+      },
+      "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
+      "folder": null,
+      "fallback": null
+    },
+    {
+      "id": "G13.smartbilliard",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/smartbilliard-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Billiard hall watched by an AI camera",
+        "vi": "Tranh: Quán bi-a có camera AI"
+      },
+      "need": {
+        "vi": "Tranh: Quán bi-a có camera AI",
+        "en": "Painting: Billiard hall watched by an AI camera"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.estatesmart",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/estatesmart-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Hanoi street corner with a map pin",
+        "vi": "Tranh: Góc phố Hà Nội có ghim bản đồ"
+      },
+      "need": {
+        "vi": "Tranh: Góc phố Hà Nội có ghim bản đồ",
+        "en": "Painting: Hanoi street corner with a map pin"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.enose",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/enose-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Electronic nose on a workbench",
+        "vi": "Tranh: Mũi điện tử trên bàn thợ"
+      },
+      "need": {
+        "vi": "Tranh: Mũi điện tử trên bàn thợ",
+        "en": "Painting: Electronic nose on a workbench"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.mas-lab",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/mas-lab-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Lanterns joined into a network",
+        "vi": "Tranh: Đèn trời nối nhau thành mạng"
+      },
+      "need": {
+        "vi": "Tranh: Đèn trời nối nhau thành mạng",
+        "en": "Painting: Lanterns joined into a network"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.sign-language",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/sign-language-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Laptop tracing the bones of a hand",
+        "vi": "Tranh: Laptop vẽ khung xương bàn tay"
+      },
+      "need": {
+        "vi": "Tranh: Laptop vẽ khung xương bàn tay",
+        "en": "Painting: Laptop tracing the bones of a hand"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.devshare-lite",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/devshare-lite-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Laptop with speech bubbles",
+        "vi": "Tranh: Laptop và bong bóng trò chuyện"
+      },
+      "need": {
+        "vi": "Tranh: Laptop và bong bóng trò chuyện",
+        "en": "Painting: Laptop with speech bubbles"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.mojigoi",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/mojigoi-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Floating island with a torii gate",
+        "vi": "Tranh: Đảo bay có cổng torii"
+      },
+      "need": {
+        "vi": "Tranh: Đảo bay có cổng torii",
+        "en": "Painting: Floating island with a torii gate"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.shop-guoc",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/shop-guoc-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Wooden clog shop",
+        "vi": "Tranh: Cửa hàng guốc gỗ"
+      },
+      "need": {
+        "vi": "Tranh: Cửa hàng guốc gỗ",
+        "en": "Painting: Wooden clog shop"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G13.diem-portfolio",
+      "kind": "image",
+      "group": "G",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/G13/diem-portfolio-900.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting: Watercolour desk",
+        "vi": "Tranh: Bàn vẽ màu nước"
+      },
+      "need": {
+        "vi": "Tranh: Bàn vẽ màu nước",
+        "en": "Painting: Watercolour desk"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G14.class",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/class-900.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: AI classroom",
+        "vi": "Tranh: Lớp học AI"
+      },
+      "need": {
+        "vi": "Tranh: Lớp học AI",
+        "en": "Painting: AI classroom"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G14.team",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/team-900.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: Team table",
+        "vi": "Tranh: Bàn làm việc nhóm"
+      },
+      "need": {
+        "vi": "Tranh: Bàn làm việc nhóm",
+        "en": "Painting: Team table"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G14.demo-day",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/demo-day-900.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: Demo day stage",
+        "vi": "Tranh: Sân khấu demo day"
+      },
+      "need": {
+        "vi": "Tranh: Sân khấu demo day",
+        "en": "Painting: Demo day stage"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G14.phenikaax",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/phenikaax-900.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: Self-driving car workshop",
+        "vi": "Tranh: Xưởng xe tự lái"
+      },
+      "need": {
+        "vi": "Tranh: Xưởng xe tự lái",
+        "en": "Painting: Self-driving car workshop"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G14.ai-studio",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G14/ai-studio-900.webp",
+      "poster": null,
+      "aspect": "6/5",
+      "alt": {
+        "en": "Painting: Image labelling studio",
+        "vi": "Tranh: Phòng gán nhãn ảnh"
+      },
+      "need": {
+        "vi": "Tranh: Phòng gán nhãn ảnh",
+        "en": "Painting: Image labelling studio"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.phenikaa-2023",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/phenikaa-2023-408.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Graduation cap on books",
+        "vi": "Mũ cử nhân trên chồng sách"
+      },
+      "need": {
+        "vi": "Mũ cử nhân trên chồng sách",
+        "en": "Graduation cap on books"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.ai-studio",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/ai-studio-442.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Framed cat with a selection box",
+        "vi": "Khung ảnh mèo được khoanh vùng"
+      },
+      "need": {
+        "vi": "Khung ảnh mèo được khoanh vùng",
+        "en": "Framed cat with a selection box"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.scholarship-2024",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/scholarship-2024-220.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Medal",
+        "vi": "Huy chương"
+      },
+      "need": {
+        "vi": "Huy chương",
+        "en": "Medal"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.phenikaax",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/phenikaax-428.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Robot car with a camera",
+        "vi": "Xe robot gắn camera"
+      },
+      "need": {
+        "vi": "Xe robot gắn camera",
+        "en": "Robot car with a camera"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.jlpt-n3",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/jlpt-n3-378.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Daruma and brush",
+        "vi": "Búp bê daruma và bút lông"
+      },
+      "need": {
+        "vi": "Búp bê daruma và bút lông",
+        "en": "Daruma and brush"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.aws",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/aws-432.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Cloud with a ladder",
+        "vi": "Đám mây có thang"
+      },
+      "need": {
+        "vi": "Đám mây có thang",
+        "en": "Cloud with a ladder"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.scholarship-2025",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/scholarship-2025-401.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Two medals",
+        "vi": "Hai huy chương"
+      },
+      "need": {
+        "vi": "Hai huy chương",
+        "en": "Two medals"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.nckh-2026",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/nckh-2026-310.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Flask and sensor board",
+        "vi": "Bình thí nghiệm và cảm biến"
+      },
+      "need": {
+        "vi": "Bình thí nghiệm và cảm biến",
+        "en": "Flask and sensor board"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.toeic",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/toeic-326.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Globe with headphones",
+        "vi": "Quả địa cầu đeo tai nghe"
+      },
+      "need": {
+        "vi": "Quả địa cầu đeo tai nghe",
+        "en": "Globe with headphones"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.mas-lab",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/mas-lab-389.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Network of bright balls",
+        "vi": "Mạng các quả cầu sáng"
+      },
+      "need": {
+        "vi": "Mạng các quả cầu sáng",
+        "en": "Network of bright balls"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.innoworks",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/innoworks-360.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Silver cup with a gear",
+        "vi": "Cúp bạc có bánh răng"
+      },
+      "need": {
+        "vi": "Cúp bạc có bánh răng",
+        "en": "Silver cup with a gear"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.ai20k",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/ai20k-649.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Wooden house on a map",
+        "vi": "Nhà gỗ trên bản đồ"
+      },
+      "need": {
+        "vi": "Nhà gỗ trên bản đồ",
+        "en": "Wooden house on a map"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.psi-2026",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/psi-2026-432.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Gold cup with a ball",
+        "vi": "Cúp vàng và bi"
+      },
+      "need": {
+        "vi": "Cúp vàng và bi",
+        "en": "Gold cup with a ball"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G15.next",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G15/next-529.webp",
+      "poster": null,
+      "aspect": "1/1",
+      "alt": {
+        "en": "Suitcase and ticket",
+        "vi": "Va li và vé tàu"
+      },
+      "need": {
+        "vi": "Va li và vé tàu",
+        "en": "Suitcase and ticket"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G16.sky",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G16/sky-4032.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Coastal line: sky",
+        "vi": "Tuyến ven biển: trời"
+      },
+      "need": {
+        "vi": "Tuyến ven biển: trời",
+        "en": "Coastal line: sky"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G16.sea",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G16/sea-4032.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Coastal line: sea and islands",
+        "vi": "Tuyến ven biển: biển và đảo"
+      },
+      "need": {
+        "vi": "Tuyến ven biển: biển và đảo",
+        "en": "Coastal line: sea and islands"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G16.track",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/G16/track-4032.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Coastal line: track",
+        "vi": "Tuyến ven biển: đường ray"
+      },
+      "need": {
+        "vi": "Tuyến ven biển: đường ray",
+        "en": "Coastal line: track"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G17.window",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G17/window-2560.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Train window",
+        "vi": "Ô cửa sổ toa tàu"
+      },
+      "need": {
+        "vi": "Ô cửa sổ toa tàu",
+        "en": "Train window"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G17.table",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G17/table-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Wooden table",
+        "vi": "Mặt bàn gỗ"
+      },
+      "need": {
+        "vi": "Mặt bàn gỗ",
+        "en": "Wooden table"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G17.ha-giang",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G17/ha-giang-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting of Ma Pi Leng pass",
+        "vi": "Tranh đèo Mã Pì Lèng"
+      },
+      "need": {
+        "vi": "Tranh đèo Mã Pì Lèng",
+        "en": "Painting of Ma Pi Leng pass"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G17.tam-dao",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G17/tam-dao-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting of Tam Dao",
+        "vi": "Tranh Tam Đảo"
+      },
+      "need": {
+        "vi": "Tranh Tam Đảo",
+        "en": "Painting of Tam Dao"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G17.ta-xua",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G17/ta-xua-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Painting of Ta Xua",
+        "vi": "Tranh Tà Xùa"
+      },
+      "need": {
+        "vi": "Tranh Tà Xùa",
+        "en": "Painting of Ta Xua"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "G8.night",
+      "kind": "image",
+      "group": "G",
+      "scene": "S09",
+      "status": "generated",
+      "src": "/media/img/G8/night-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "The terminal at night",
+        "vi": "Ga cuối về đêm"
+      },
+      "need": {
+        "vi": "Ga cuối về đêm",
+        "en": "The terminal at night"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    },
+    {
+      "id": "L1.train-wide",
+      "kind": "image",
+      "group": "G",
+      "scene": "S07",
+      "status": "generated",
+      "src": "/media/img/L1/train-wide-2461.webp",
+      "poster": null,
+      "aspect": "15/4",
+      "alt": {
+        "en": "Painted cream and green train, side view",
+        "vi": "Tàu kem xanh nhìn ngang"
+      },
+      "need": {
+        "en": "Painted cream and green train, side view",
+        "vi": "Tàu kem xanh nhìn ngang"
+      },
+      "spec": "Tranh Gemini đã tách nền · Gemini painting, keyed",
+      "folder": "gen/L1",
+      "fallback": null
+    },
+    {
+      "id": "G16.whole",
+      "kind": "image",
+      "group": "G",
+      "scene": "S08",
+      "status": "generated",
+      "src": "/media/img/G16/whole-1920.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "The coast from the window",
+        "vi": "Tuyến ven biển nhìn từ cửa sổ"
+      },
+      "need": {
+        "vi": "Tuyến ven biển nhìn từ cửa sổ",
+        "en": "The coast from the window"
+      },
+      "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
+      "folder": "gen/N",
+      "fallback": null
+    }
+  ]
+}
