@@ -27,15 +27,36 @@ describe('S08Travel', () => {
     fireEvent.mouseEnter(screen.getByTestId('stamp-ha-giang'))
     expect(screen.getAllByTestId('travel-window')[0]).toHaveAttribute('data-active', 'true')
   })
-  it('opens an album with only the photos that are there', () => {
+  const linesOf = () => screen.getAllByTestId('photo-line')
+  const printsOf = (line) => within(line).getAllByRole('button', { hidden: true })
+
+  it('hangs the photos that are there on the line, place by place', () => {
     renderVi()
-    const count = { 'ha-giang': 3, 'tam-dao': 2, 'ta-xua': 4 }
-    for (const w of screen.getAllByTestId('travel-window')) {
-      fireEvent.click(within(w).getByRole('button', { name: /xem album/i, hidden: true }))
-      const box = screen.getByRole('dialog')
-      expect(within(box).getByText(`1 / ${count[w.dataset.id]}`)).toBeInTheDocument()
-      fireEvent.click(within(box).getByRole('button', { name: /đóng/i }))
-    }
+    expect(linesOf().map((l) => [l.dataset.id, printsOf(l).length])).toEqual([['ha-giang', 3], ['tam-dao', 2], ['ta-xua', 4]])
+    expect(printsOf(linesOf()[0]).map((b) => b.textContent)).toEqual(['Bữa trưa trên sông Nho Quế', 'Lô Lô Chải', 'Dốc Thẩm Mã'])
+    expect(printsOf(linesOf()[2]).map((b) => b.textContent)).toEqual(['Sống lưng khủng long', 'Trạm mây', 'Thảo nguyên Tà Xùa', 'Ngắm Milky Way'])
+  })
+  it('opens the very photo that was pressed, among those of its place', () => {
+    renderVi()
+    fireEvent.click(printsOf(linesOf()[2])[2])
+    const box = screen.getByRole('dialog')
+    expect(within(box).getByText('3 / 4')).toBeInTheDocument()
+    expect(within(box).getByText(/dang tay giữa hoàng hôn/i)).toBeInTheDocument()
+  })
+  it('keeps the photos of other places out of reach', () => {
+    renderVi()
+    for (const l of linesOf()) expect(l).toHaveAttribute('inert')
+  })
+  it('shows every photo at once when motion is reduced', () => {
+    const real = window.matchMedia
+    window.matchMedia = (q) => ({ matches: q.includes('reduced-motion'), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} })
+    try {
+      renderVi()
+      const lines = linesOf()
+      expect(lines.flatMap(printsOf)).toHaveLength(9)
+      for (const l of lines) expect(l).not.toHaveAttribute('inert')
+      expect(lines.flatMap((l) => [...l.querySelectorAll('img')])).toHaveLength(9)
+    } finally { window.matchMedia = real }
   })
   it('renders the experiences strip after the windows', () => {
     renderVi()

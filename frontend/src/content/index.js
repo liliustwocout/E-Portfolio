@@ -23,7 +23,7 @@ function slotRefs(c) {
   for (const m of c.milestones) refs.push([`milestone ${m.id}.image`, m.image])
   for (const t of c.travels) {
     refs.push([`travel ${t.id}.clip`, t.clip], [`travel ${t.id}.poster`, t.poster], [`travel ${t.id}.stamp`, t.stamp])
-    for (const a of t.album || []) refs.push([`travel ${t.id}.album`, a])
+    for (const p of t.photos || []) refs.push([`travel ${t.id}.photos`, p.id])
   }
   return refs.filter(([, id]) => id != null)
 }

@@ -8,6 +8,7 @@ function shape(slot, overrides) {
     kind: slot.kind,
     status: slot.status,
     src: slot.src,
+    small: slot.small,
     poster: slot.poster,
     aspect: slot.aspect,
     alt: slot.alt,
@@ -39,7 +40,7 @@ export function resolveMedia(id, slots = DEFAULT_SLOTS) {
   if (slot.src) return shape(slot)
   const fb = slot.fallback ? findSlot(slot.fallback, slots) : null
   if (fb?.src) {
-    return shape(slot, { src: fb.src, alt: fb.alt, poster: slot.poster || fb.poster, kind: fb.kind, count: fb.count, status: 'stock' })
+    return shape(slot, { src: fb.src, small: fb.small, alt: fb.alt, poster: slot.poster || fb.poster, kind: fb.kind, count: fb.count, status: 'stock' })
   }
   return shape(slot, { src: null, isPlaceholder: true })
 }

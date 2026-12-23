@@ -7,7 +7,11 @@
     "caption": { "en": "Mã Pì Lèng pass, the jade-green Nho Quế river.", "vi": "Đèo Mã Pì Lèng, sông Nho Quế xanh ngọc.", "ja": "マピレン峠と、翡翠色のニョクエ川。" },
     "clip": "P7.ha-giang.clip",
     "poster": "P7.ha-giang.album-1",
-    "album": ["P7.ha-giang.album-1", "P7.ha-giang.album-2", "P7.ha-giang.album-3"],
+    "photos": [
+      { "id": "P7.ha-giang.album-1", "name": { "en": "Lunch on the Nho Quế river", "vi": "Bữa trưa trên sông Nho Quế", "ja": "ニョクエ川で昼ごはん" }, "focus": "50% 62%" },
+      { "id": "P7.ha-giang.album-2", "name": { "en": "Lô Lô Chải", "vi": "Lô Lô Chải", "ja": "ロロチャイ村" }, "focus": "50% 50%" },
+      { "id": "P7.ha-giang.album-3", "name": { "en": "Thẩm Mã slope", "vi": "Dốc Thẩm Mã", "ja": "タムマー坂" }, "focus": "50% 75%" }
+    ],
     "stamp": "G10.stamp-ha-giang",
     "lat": 23.08, "lon": 105.0
   },
@@ -19,7 +23,11 @@
     "caption": { "en": "A little town inside the clouds.", "vi": "Thị trấn nằm trong mây.", "ja": "雲の中にある小さな町。" },
     "clip": "P7.tam-dao.clip",
     "poster": "P7.tam-dao.album-1",
-    "album": ["P7.tam-dao.album-1", "P7.tam-dao.album-2", "P7.tam-dao.album-3"],
+    "photos": [
+      { "id": "P7.tam-dao.album-1", "name": { "en": "A town in the clouds", "vi": "Thị trấn trong mây", "ja": "雲の中の町" }, "focus": "50% 85%" },
+      { "id": "P7.tam-dao.album-2", "name": { "en": "The castle", "vi": "Lâu đài", "ja": "お城" }, "focus": "50% 45%" },
+      { "id": "P7.tam-dao.album-3", "name": { "en": "Tam Đảo", "vi": "Tam Đảo", "ja": "タムダオ" }, "focus": "50% 50%" }
+    ],
     "stamp": "G10.stamp-tam-dao",
     "lat": 21.46, "lon": 105.64
   },
@@ -32,7 +40,12 @@
     "caption": { "en": "Where the journey begins: the dinosaur-spine ridge above a sea of clouds.", "vi": "Nơi hành trình bắt đầu: sống lưng khủng long trên biển mây.", "ja": "旅の始まりの場所。雲海の上に続く「恐竜の背骨」の尾根。" },
     "clip": "P7.ta-xua.clip",
     "poster": "P7.ta-xua.album-1",
-    "album": ["P7.ta-xua.album-1", "P7.ta-xua.album-2", "P7.ta-xua.album-3", "P7.ta-xua.album-4"],
+    "photos": [
+      { "id": "P7.ta-xua.album-1", "name": { "en": "Dinosaur Spine", "vi": "Sống lưng khủng long", "ja": "恐竜の背骨" }, "focus": "50% 60%" },
+      { "id": "P7.ta-xua.album-2", "name": { "en": "Cloud Station", "vi": "Trạm mây", "ja": "雲の駅" }, "focus": "50% 60%" },
+      { "id": "P7.ta-xua.album-3", "name": { "en": "Tà Xùa grassland", "vi": "Thảo nguyên Tà Xùa", "ja": "タースア草原" }, "focus": "50% 85%" },
+      { "id": "P7.ta-xua.album-4", "name": { "en": "Under the Milky Way", "vi": "Ngắm Milky Way", "ja": "天の川を見上げて" }, "focus": "50% 85%" }
+    ],
     "stamp": "G10.stamp-ta-xua",
     "lat": 21.31, "lon": 104.47
   }

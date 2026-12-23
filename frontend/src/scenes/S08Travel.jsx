@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import Lightbox from '../components/Lightbox.jsx'
 import MediaSlot from '../components/MediaSlot.jsx'
+import PhotoLine, { Prints } from '../components/PhotoLine.jsx'
 import PhotoTable, { OPEN } from '../components/PhotoTable.jsx'
 import StampMap from '../components/StampMap.jsx'
 import useReducedMotion from '../hooks/useReducedMotion.js'
@@ -16,12 +17,12 @@ const C = {
   intro: { en: 'Three places I keep going back to in my head', vi: 'Ba nơi mình cứ nhớ mãi', ja: '今も心に残る3つの場所' },
   origin: { en: 'where the journey began', vi: 'nơi hành trình bắt đầu', ja: '旅の始まりの場所' },
   back: { en: 'Back to the start', vi: 'Về đầu hành trình', ja: '旅の始めに戻る' },
-  album: { en: 'Open album', vi: 'Xem album', ja: 'アルバムを見る' },
 }
 const POLES = [0.24, 0.5, 0.77] // when, between two places, a pole whips past
 
-// Only the photos that are there: an empty slot never shows in the album.
-const photosOf = (tr) => tr.album.filter((id) => !resolveMedia(id).isPlaceholder)
+// Only the photos that are there: an empty slot never hangs on the line.
+const setOf = (tr) => ({ id: tr.id, photos: tr.photos.filter((p) => !resolveMedia(p.id).isPlaceholder) })
+const SETS = content.travels.map(setOf)
 // Own clip once there is one, else the painting of the place.
 const viewOf = (tr) => {
   const own = resolveMedia(tr.clip)
@@ -37,7 +38,7 @@ export default function S08Travel() {
   const travels = content.travels
   const count = travels.length + 1 // the coast we come from, then the places
   const views = ['G16.whole', ...travels.map(viewOf)]
-  const worlds = useRef([]), poles = useRef([])
+  const worlds = useRef([]), poles = useRef([]), line = useRef(null)
   // Only transforms and visibility change while the train moves.
   const draw = (at) => {
     worlds.current.forEach((el, i) => {
@@ -48,6 +49,7 @@ export default function S08Travel() {
       el.style.transform = `translate3d(${(d * 100).toFixed(2)}%, 0, 0)`
       el.firstChild.style.transform = `translate3d(${(-d * 11).toFixed(2)}%, 0, 0) scale(${(1.02 + 0.05 * Math.abs(d)).toFixed(3)})`
     })
+    line.current?.(at)
     const f = at % 1
     poles.current.forEach((el, k) => {
       if (!el) return
@@ -69,21 +71,26 @@ export default function S08Travel() {
         {(t(tr.province, lang) !== t(tr.place, lang) || (tr.date && tr.date !== 'TODO')) && (
           <p className="pass__meta">{[t(tr.province, lang) !== t(tr.place, lang) && t(tr.province, lang), tr.date !== 'TODO' && tr.date].filter(Boolean).join(', ')}</p>
         )}
-        <p className="pass__cap">{t(tr.caption, lang)}</p>
-        {tr.isOrigin && <p className="pass__origin">★ {t(C.origin, lang)}</p>}
+        {/* The ticket stays low, clear of the photos: where the journey began says it all in one line. */}
+        {tr.isOrigin ? <p className="pass__origin">★ {t(C.origin, lang)}</p> : <p className="pass__cap">{t(tr.caption, lang)}</p>}
         {tr.isOrigin && <button type="button" className="btn btn--primary pass__btn" onClick={() => scrollToId('s02', { reducedMotion: reduced })}>↺ {t(C.back, lang)}</button>}
-        {photosOf(tr).length > 0 && <button type="button" className="btn btn--primary pass__btn" onClick={() => setAlbum(tr)}>{t(C.album, lang)}</button>}
       </div>
       <span className="pass__stamp" aria-hidden="true">{!resolveMedia(tr.stamp).isPlaceholder && <MediaSlot id={tr.stamp} compact />}</span>
     </article>
   )
-  const box = album && <Lightbox items={photosOf(album)} index={0} onClose={() => setAlbum(null)} />
+  const openPhoto = (set, index) => setAlbum({ items: set.photos.map((p) => p.id), index })
+  const box = album && <Lightbox items={album.items} index={album.index} onClose={() => setAlbum(null)} />
 
   if (reduced) {
     return (
       <div className="s08 s08--still">
         <h2 className="title-display s08__title">{t(C.title, lang)}</h2>
-        {travels.map((tr) => <div key={tr.id} className="s08__still"><MediaSlot id={viewOf(tr)} />{ticket(tr)}</div>)}
+        {travels.map((tr, i) => (
+          <div key={tr.id} className="s08__still">
+            <MediaSlot id={viewOf(tr)} />{ticket(tr)}
+            <Prints className="prints--still" photos={SETS[i].photos} data-id={tr.id} onOpen={(k) => openPhoto(SETS[i], k)} />
+          </div>
+        ))}
         <StampMap travels={travels} activeId={active} onHover={setHover} />
         <PhotoTable />
         {box}
@@ -106,6 +113,8 @@ export default function S08Travel() {
             </div>
             <div className="win__frame" aria-hidden="true"><MediaSlot id="G17.window" /></div>
           </div>
+
+          <PhotoLine ref={line} sets={SETS} here={here} activeId={travels[here - 1]?.id} onOpen={openPhoto} />
 
           <header className="s08__head">
             <h2 className="title-display s08__title">{t(C.title, lang)}</h2>

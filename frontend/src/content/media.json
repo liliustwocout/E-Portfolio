@@ -2342,18 +2342,19 @@
       "poster": null,
       "aspect": "864/1184",
       "alt": {
-        "en": "Holding the flag above a sea of clouds",
-        "vi": "Cầm lá cờ trên biển mây",
-        "ja": "雲海の上で国旗を手に"
+        "en": "Holding the flag on the Dinosaur Spine, above a sea of clouds",
+        "vi": "Cầm lá cờ trên sống lưng khủng long, giữa biển mây",
+        "ja": "雲海に浮かぶ「恐竜の背骨」で国旗を手に"
       },
       "need": {
-        "en": "Holding the flag above a sea of clouds",
-        "vi": "Cầm lá cờ trên biển mây",
-        "ja": "雲海の上で国旗を手に"
+        "en": "Holding the flag on the Dinosaur Spine, above a sea of clouds",
+        "vi": "Cầm lá cờ trên sống lưng khủng long, giữa biển mây",
+        "ja": "雲海に浮かぶ「恐竜の背骨」で国旗を手に"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ta-xua-la-co-720.webp"
     },
     {
       "id": "P7.ta-xua.album-2",
@@ -2365,18 +2366,19 @@
       "poster": null,
       "aspect": "1200/1600",
       "alt": {
-        "en": "Watching the sea of clouds from a wooden deck",
-        "vi": "Ngắm biển mây từ sàn gỗ",
-        "ja": "木のデッキから雲海を眺めて"
+        "en": "Watching the sea of clouds from Trạm Mây",
+        "vi": "Ngắm biển mây ở trạm mây",
+        "ja": "チャムマイ（雲の駅）から雲海を眺めて"
       },
       "need": {
-        "en": "Watching the sea of clouds from a wooden deck",
-        "vi": "Ngắm biển mây từ sàn gỗ",
-        "ja": "木のデッキから雲海を眺めて"
+        "en": "Watching the sea of clouds from Trạm Mây",
+        "vi": "Ngắm biển mây ở trạm mây",
+        "ja": "チャムマイ（雲の駅）から雲海を眺めて"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ta-xua-bien-may-720.webp"
     },
     {
       "id": "P7.ta-xua.album-3",
@@ -2388,18 +2390,19 @@
       "poster": null,
       "aspect": "1200/1600",
       "alt": {
-        "en": "Arms wide open at sunset",
-        "vi": "Dang tay giữa hoàng hôn",
-        "ja": "夕焼けの中で両手を広げて"
+        "en": "Arms wide open at sunset on the Tà Xùa grassland",
+        "vi": "Dang tay giữa hoàng hôn trên thảo nguyên Tà Xùa",
+        "ja": "夕焼けのタースア草原で両手を広げて"
       },
       "need": {
-        "en": "Arms wide open at sunset",
-        "vi": "Dang tay giữa hoàng hôn",
-        "ja": "夕焼けの中で両手を広げて"
+        "en": "Arms wide open at sunset on the Tà Xùa grassland",
+        "vi": "Dang tay giữa hoàng hôn trên thảo nguyên Tà Xùa",
+        "ja": "夕焼けのタースア草原で両手を広げて"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ta-xua-hoang-hon-720.webp"
     },
     {
       "id": "P7.ta-xua.album-4",
@@ -2411,18 +2414,19 @@
       "poster": null,
       "aspect": "1200/1600",
       "alt": {
-        "en": "Pointing at a sky full of stars",
-        "vi": "Chỉ tay lên trời sao",
-        "ja": "満天の星を指さして"
+        "en": "Pointing at the Milky Way",
+        "vi": "Chỉ tay lên trời, ngắm Milky Way",
+        "ja": "天の川を指さして"
       },
       "need": {
-        "en": "Pointing at a sky full of stars",
-        "vi": "Chỉ tay lên trời sao",
-        "ja": "満天の星を指さして"
+        "en": "Pointing at the Milky Way",
+        "vi": "Chỉ tay lên trời, ngắm Milky Way",
+        "ja": "天の川を指さして"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ta-xua-troi-sao-720.webp"
     },
     {
       "id": "P7.ha-giang.clip",
@@ -2468,7 +2472,8 @@
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ha-giang-song-nho-que-720.webp"
     },
     {
       "id": "P7.ha-giang.album-2",
@@ -2480,18 +2485,19 @@
       "poster": null,
       "aspect": "1200/1600",
       "alt": {
-        "en": "Looking over a village of earthen houses",
-        "vi": "Ngắm ngôi làng nhà tường đất",
-        "ja": "土壁の家が並ぶ村を眺めて"
+        "en": "Looking over Lô Lô Chải village",
+        "vi": "Ngắm làng Lô Lô Chải",
+        "ja": "ロロチャイ村を眺めて"
       },
       "need": {
-        "en": "Looking over a village of earthen houses",
-        "vi": "Ngắm ngôi làng nhà tường đất",
-        "ja": "土壁の家が並ぶ村を眺めて"
+        "en": "Looking over Lô Lô Chải village",
+        "vi": "Ngắm làng Lô Lô Chải",
+        "ja": "ロロチャイ村を眺めて"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ha-giang-lang-nha-dat-720.webp"
     },
     {
       "id": "P7.ha-giang.album-3",
@@ -2503,18 +2509,19 @@
       "poster": null,
       "aspect": "1125/2000",
       "alt": {
-        "en": "A drink above the winding pass road",
-        "vi": "Ly nước bên khúc cua đường đèo",
-        "ja": "曲がりくねった峠道を見下ろしてひと休み"
+        "en": "A drink above the bends of Thẩm Mã slope",
+        "vi": "Ly nước bên khúc cua dốc Thẩm Mã",
+        "ja": "タムマー坂のカーブを見下ろしてひと休み"
       },
       "need": {
-        "en": "A drink above the winding pass road",
-        "vi": "Ly nước bên khúc cua đường đèo",
-        "ja": "曲がりくねった峠道を見下ろしてひと休み"
+        "en": "A drink above the bends of Thẩm Mã slope",
+        "vi": "Ly nước bên khúc cua dốc Thẩm Mã",
+        "ja": "タムマー坂のカーブを見下ろしてひと休み"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/ha-giang-khuc-cua-720.webp"
     },
     {
       "id": "P7.tam-dao.clip",
@@ -2560,7 +2567,8 @@
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/tam-dao",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/tam-dao-thi-tran-trong-may-720.webp"
     },
     {
       "id": "P7.tam-dao.album-2",
@@ -2583,7 +2591,8 @@
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/tam-dao",
-      "fallback": null
+      "fallback": null,
+      "small": "/media/img/P7/tam-dao-lau-dai-720.webp"
     },
     {
       "id": "P7.tam-dao.album-3",
