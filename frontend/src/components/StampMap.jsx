@@ -18,10 +18,10 @@ export default function StampMap({ travels, activeId, onHover, onPick }) {
   const hanoi = xy(105.85, 21.03)
   return (
     <figure className="stampmap">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={lang === 'vi' ? 'Bản đồ miền Bắc với ba điểm đã đi' : 'Map of northern Vietnam with three places visited'}>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t({ en: 'Map of northern Vietnam with three places visited', vi: 'Bản đồ miền Bắc với ba điểm đã đi', ja: '訪れた3か所を示すベトナム北部の地図' }, lang)}>
         <polygon points={OUTLINE} className="stampmap__land" />
         <circle cx={hanoi[0]} cy={hanoi[1]} r="3" className="stampmap__hanoi" />
-        <text x={hanoi[0] + 6} y={hanoi[1] + 4} className="stampmap__label">Hà Nội</text>
+        <text x={hanoi[0] + 6} y={hanoi[1] + 4} className="stampmap__label">{t({ en: 'Hà Nội', ja: 'ハノイ' }, lang)}</text>
         {travels.map((tr) => {
           const [x, y] = xy(tr.lon, tr.lat)
           return <line key={tr.id} x1={hanoi[0]} y1={hanoi[1]} x2={x} y2={y} className={`stampmap__route ${activeId === tr.id ? 'is-on' : ''}`} />

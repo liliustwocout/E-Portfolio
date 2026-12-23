@@ -1,4 +1,4 @@
-export const LANGS = ['en', 'vi']
+export const LANGS = ['en', 'vi', 'ja']
 
 export function t(field, lang) {
   if (field == null) return ''

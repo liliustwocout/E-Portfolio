@@ -10,10 +10,10 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const C = {
-  title: { en: 'The coastal line', vi: 'Tuyến ven biển' },
-  sub: { en: 'Milestones, one station at a time', vi: 'Từng cột mốc, từng nhà ga' },
-  prev: { en: 'Previous milestone', vi: 'Mốc trước' },
-  next: { en: 'Next milestone', vi: 'Mốc sau' },
+  title: { en: 'The coastal line', vi: 'Tuyến ven biển', ja: '海沿いの路線' },
+  sub: { en: 'Milestones, one station at a time', vi: 'Từng cột mốc, từng nhà ga', ja: 'これまでのあゆみを、一駅ずつ' },
+  prev: { en: 'Previous milestone', vi: 'Mốc trước', ja: '前のあゆみ' },
+  next: { en: 'Next milestone', vi: 'Mốc sau', ja: '次のあゆみ' },
 }
 const TILE = 2688 / 756 // width of a looping strip (painting + its mirror), in screen heights
 const SPEED = { sky: 0.06, sea: 0.22, track: 1 } // share of the train's speed

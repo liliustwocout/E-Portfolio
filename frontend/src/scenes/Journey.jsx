@@ -21,7 +21,7 @@ const warmCards = () => Promise.all([import('@react-three/fiber'), import('../th
 function UnderConstruction({ scene }) {
   return (
     <div className="scene-wip">
-      <Placeholder slot={{ id: scene.id, aspect: '16/9', alt: scene.label, need: { en: `Scene ${scene.id} — under construction`, vi: `Cảnh ${scene.id} — đang dựng` } }} />
+      <Placeholder slot={{ id: scene.id, aspect: '16/9', alt: scene.label, need: { en: `Scene ${scene.id} — under construction`, vi: `Cảnh ${scene.id} — đang dựng`, ja: `シーン ${scene.id}：準備中` } }} />
     </div>
   )
 }

@@ -45,6 +45,17 @@ describe('skill props', () => {
       }))
     }
   })
+  it.each(['wide', 'tall'])('lines the niches up in rows, left wall first (%s)', (k) => {
+    const items = mountSkills(groups, WALLS[k])
+    groups.forEach((g, n) => {
+      const mine = items.filter((it) => it.group === n)
+      mine.forEach((it, i) => {
+        expect(it.side, it.skill).toBe(i % 2 ? 1 : -1)
+        if (i % 2) expect(it.y, it.skill).toBe(mine[i - 1].y)
+        else if (i) expect(it.y, it.skill).toBeGreaterThan(mine[i - 1].y)
+      })
+    })
+  })
   it('runs from the first frame to the last and through every group', () => {
     expect([frameAt(0), frameAt(1)]).toEqual([0, 119])
     const items = mountSkills(groups, WALLS.wide)

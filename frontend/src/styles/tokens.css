@@ -10,8 +10,8 @@
   --tunnel-hud: #5ef2d6;
 
   --font-script: 'Great Vibes', 'Dancing Script', cursive;
-  --font-display: 'Fraunces', 'Playfair Display', Georgia, serif;
-  --font-body: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Fraunces', 'Playfair Display', Georgia, 'Zen Maru Gothic', serif;
+  --font-body: 'Be Vietnam Pro', 'Zen Maru Gothic', system-ui, sans-serif;
   --font-jp: 'Zen Maru Gothic', 'Noto Sans JP', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-mono: 'JetBrains Mono', 'Zen Maru Gothic', ui-monospace, monospace;
 }

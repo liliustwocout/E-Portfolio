@@ -11,17 +11,17 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const C = {
-  title: { en: 'Last stop', vi: 'Ga cuối' },
-  next: { en: 'Your company could be the next station.', vi: 'Ga kế tiếp có thể là công ty của bạn.' },
-  ticket: { en: 'Return ticket', vi: 'Vé khứ hồi' },
-  from: { en: 'From', vi: 'Từ' }, to: { en: 'To', vi: 'Đến' }, you: { en: 'YOUR TEAM', vi: 'ĐỘI CỦA BẠN' },
-  copy: { en: 'Copy email', vi: 'Copy email' },
-  copied: { en: 'Copied', vi: 'Đã copy' },
-  cv: { en: 'Download CV', vi: 'Tải CV' },
-  cvSoon: { en: 'CV coming soon', vi: 'CV sắp có' },
-  write: { en: 'Write to me', vi: 'Viết cho mình' },
-  sky: { en: 'Tap the sky for a shooting star', vi: 'Chạm vào bầu trời để thả sao băng' },
-  thanks: { en: 'Thanks for riding along.', vi: 'Cảm ơn bạn đã đi cùng chuyến tàu.' },
+  title: { en: 'Last stop', vi: 'Ga cuối', ja: '終点' },
+  next: { en: 'Your company could be the next station.', vi: 'Ga kế tiếp có thể là công ty của bạn.', ja: '次の駅は、御社かもしれません。' },
+  ticket: { en: 'Return ticket', vi: 'Vé khứ hồi', ja: '往復乗車券' },
+  from: { en: 'From', vi: 'Từ', ja: '発' }, to: { en: 'To', vi: 'Đến', ja: '着' }, you: { en: 'YOUR TEAM', vi: 'ĐỘI CỦA BẠN', ja: 'あなたのチーム' },
+  copy: { en: 'Copy email', vi: 'Copy email', ja: 'メールをコピー' },
+  copied: { en: 'Copied', vi: 'Đã copy', ja: 'コピーしました' },
+  cv: { en: 'Download CV', vi: 'Tải CV', ja: '履歴書をダウンロード' },
+  cvSoon: { en: 'CV coming soon', vi: 'CV sắp có', ja: '近日公開' },
+  write: { en: 'Write to me', vi: 'Viết cho mình', ja: 'メールを送る' },
+  sky: { en: 'Tap the sky for a shooting star', vi: 'Chạm vào bầu trời để thả sao băng', ja: '空をタップすると流れ星が見られます' },
+  thanks: { en: 'Thanks for riding along.', vi: 'Cảm ơn bạn đã đi cùng chuyến tàu.', ja: 'ご乗車ありがとうございました。' },
 }
 
 // The day ends as you scroll: dusk turns to night, lamps come on, stars fall, and the ticket is handed over.
@@ -65,7 +65,7 @@ export default function S09Terminal() {
         <p className="s09__next">{t(C.next, lang)}</p>
 
         <article className="rticket" aria-label={t(C.ticket, lang)}>
-          <header className="rticket__head"><span>{t(C.ticket, lang)}</span><span lang="ja">往復乗車券</span></header>
+          <header className="rticket__head"><span>{t(C.ticket, lang)}</span>{lang === 'ja' ? <span lang="en">Return ticket</span> : <span lang="ja">往復乗車券</span>}</header>
           <div className="rticket__route">
             <div><small>{t(C.from, lang)}</small><b>{t(profile.name, lang).toUpperCase()}</b></div>
             <span className="rticket__arrow" aria-hidden="true">⇄</span>
@@ -78,7 +78,7 @@ export default function S09Terminal() {
             <li><a href={github} target="_blank" rel="noreferrer">⌥ GitHub ↗</a></li>
           </ul>
           <div className="rticket__actions">
-            <a className="btn btn--primary" href={`mailto:${email}?subject=${encodeURIComponent(lang === 'vi' ? 'Chào Đạt' : 'Hi Đạt')}`}>{t(C.write, lang)}</a>
+            <a className="btn btn--primary" href={`mailto:${email}?subject=${encodeURIComponent(t({ en: 'Hi Đạt', vi: 'Chào Đạt', ja: 'Đạtさん、はじめまして' }, lang))}`}>{t(C.write, lang)}</a>
             {cv.isPlaceholder
               ? <a className="btn btn--ghost is-disabled" aria-disabled="true" role="link" title={t(C.cvSoon, lang)}>{t(C.cv, lang)} · {t(C.cvSoon, lang)}</a>
               : <a className="btn btn--ghost" href={cv.src} download>{t(C.cv, lang)}</a>}

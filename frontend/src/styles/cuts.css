@@ -50,3 +50,7 @@
 .award__face { position: absolute; inset: 0; width: 100%; height: 100%; backface-visibility: hidden; } .award__face--back { transform: rotateY(180deg); }
 /* A scene nobody can see does not animate: its loops would still cost work on every frame. */
 [data-idle] :is(*, *::before, *::after) { animation-play-state: paused !important; }
+
+/* Japanese: square letters need air between lines, no tightening, and breaks between phrases */
+:lang(ja) { line-break: strict; } :lang(ja) :is(h2, h3, p, li, b, span, small) { word-break: auto-phrase; }
+:lang(ja) .title-display { letter-spacing: 0; line-height: 1.25; }

@@ -1,4 +1,5 @@
 import { Suspense, lazy, memo, useCallback, useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import MediaSlot from '../components/MediaSlot.jsx'
 import SplitFlapBoard from '../components/SplitFlapBoard.jsx'
 import useStops from '../hooks/useStops.js'
@@ -13,14 +14,17 @@ import { useLang } from '../lib/LangContext.jsx'
 const ProjectDetail = lazy(() => import('./ProjectDetail.jsx'))
 
 const C = {
-  title: { en: 'Platform · Projects', vi: 'Sân ga · Dự án' },
-  board: { en: 'Departures', vi: 'Giờ tàu chạy' },
-  local: { en: 'Local trains', vi: 'Tàu địa phương' },
-  localSub: { en: 'Smaller builds, each with its own stop', vi: 'Những dự án nhỏ hơn, mỗi cái một bến' },
-  more: { en: 'Open project', vi: 'Xem dự án' },
-  platform: { en: 'Platform', vi: 'Sân ga' },
-  prev: { en: 'Previous stop', vi: 'Điểm trước' },
-  next: { en: 'Next stop', vi: 'Điểm sau' },
+  title: { en: 'Platform · Projects', vi: 'Sân ga · Dự án', ja: 'ホーム · プロジェクト' },
+  board: { en: 'Departures', vi: 'Giờ tàu chạy', ja: '発車時刻' },
+  train: { en: 'Train', vi: 'Tàu', ja: '列車' },
+  pl: { en: 'Pl.', vi: 'Ga', ja: '番線' },
+  status: { en: 'Status', vi: 'Trạng thái', ja: '状況' },
+  local: { en: 'Local trains', vi: 'Tàu địa phương', ja: '各駅停車' },
+  localSub: { en: 'Smaller builds, each with its own stop', vi: 'Những dự án nhỏ hơn, mỗi cái một bến', ja: '小さな作品たち。それぞれに停まる駅があります' },
+  more: { en: 'Open project', vi: 'Xem dự án', ja: 'プロジェクトを見る' },
+  platform: { en: 'Platform', vi: 'Sân ga', ja: 'ホーム' },
+  prev: { en: 'Previous stop', vi: 'Điểm trước', ja: '前の駅' },
+  next: { en: 'Next stop', vi: 'Điểm sau', ja: '次の駅' },
 }
 const startOf = (period) => (period && period !== 'TODO' ? period.split('–')[0].trim() : '—')
 
@@ -69,7 +73,7 @@ const Board = memo(function Board({ projects, lang, onOpen }) {
     <div className="s05__board">
       <h2 className="title-display s05__title">{t(C.title, lang)}</h2>
       <SplitFlapBoard
-        heading={[t(C.board, lang), lang === 'vi' ? 'Tàu' : 'Train', lang === 'vi' ? 'Ga' : 'Pl.', lang === 'vi' ? 'Trạng thái' : 'Status']}
+        heading={[C.board, C.train, C.pl, C.status].map((h) => t(h, lang))}
         rows={projects.map((x, i) => ({
           id: x.id, time: startOf(x.period), title: t(x.title, 'en'), label: t(x.title, lang),
           platform: String(i + 1).padStart(2, '0'), status: /present/i.test(x.period || '') ? 'ON TIME' : 'ARRIVED',
@@ -150,7 +154,8 @@ export default function S05Platform() {
     ...FEATURED.map((x, i) => ({ id: x.id, node: <ProjectCard project={x} index={i} lang={lang} onOpen={open} /> })),
     { id: 'local', wide: true, node: <LocalFan projects={LOCAL} lang={lang} onOpen={open} /> },
   ]
-  const detail = openProject && <Suspense fallback={null}><ProjectDetail project={openProject} onClose={close} /></Suspense>
+  // On the body: a scene is clipped to its own stretch of the page, so a link straight to a project would open unseen.
+  const detail = openProject && createPortal(<Suspense fallback={null}><ProjectDetail project={openProject} onClose={close} /></Suspense>, document.body)
 
   if (reduced) {
     return (

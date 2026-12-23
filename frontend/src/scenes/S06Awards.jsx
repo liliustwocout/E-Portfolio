@@ -17,11 +17,11 @@ const Canvas = lazy(() => import('@react-three/fiber').then((m) => ({ default: m
 const LanyardCards = lazy(() => import('../three/LanyardCards.jsx'))
 
 const C = {
-  title: { en: 'Festival of awards', vi: 'Lễ hội giải thưởng' },
-  hint: { en: 'Pull a card to swing it, click to flip it. Swipe sideways for more', vi: 'Kéo thẻ để đung đưa, bấm để lật. Lướt ngang để xem tiếp' },
-  prev: { en: 'Previous card', vi: 'Thẻ trước' },
-  next: { en: 'Next card', vi: 'Thẻ sau' },
-  hint2: { en: 'Tap a card to flip it', vi: 'Chạm vào thẻ để lật' },
+  title: { en: 'Festival of awards', vi: 'Lễ hội giải thưởng', ja: '受賞のお祭り' },
+  hint: { en: 'Pull a card to swing it, click to flip it. Swipe sideways for more', vi: 'Kéo thẻ để đung đưa, bấm để lật. Lướt ngang để xem tiếp', ja: 'カードは引くと揺れ、クリックで裏返ります。横にスワイプで続きへ' },
+  prev: { en: 'Previous card', vi: 'Thẻ trước', ja: '前のカード' },
+  next: { en: 'Next card', vi: 'Thẻ sau', ja: '次のカード' },
+  hint2: { en: 'Tap a card to flip it', vi: 'Chạm vào thẻ để lật', ja: 'カードをタップすると裏返ります' },
 }
 
 function useWide() {

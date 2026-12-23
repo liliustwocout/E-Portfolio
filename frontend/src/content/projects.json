@@ -3,93 +3,109 @@
     "id": "smartbilliard",
     "featured": true,
     "show": true,
-    "title": { "en": "SmartBilliard", "vi": "SmartBilliard" },
-    "tagline": { "en": "AI camera system for billiard halls", "vi": "Hệ thống camera AI cho quán bi-a" },
-    "role": { "en": "Vision pipeline & real-time backend", "vi": "Pipeline thị giác & backend thời gian thực" },
+    "title": { "en": "SmartBilliard", "vi": "SmartBilliard", "ja": "SmartBilliard" },
+    "tagline": { "en": "AI camera system for billiard halls", "vi": "Hệ thống camera AI cho quán bi-a", "ja": "ビリヤード場向けAIカメラシステム" },
+    "role": { "en": "Vision pipeline & real-time backend", "vi": "Pipeline thị giác & backend thời gian thực", "ja": "画像認識パイプライン・リアルタイムバックエンド" },
     "period": "Nov 2026 – Present",
     "team": "TODO",
-    "badge": { "en": "Top 4 · PSI 2026 Innovation & Startup", "vi": "Top 4 · PSI 2026 Đổi mới & Khởi nghiệp" },
-    "problem": { "en": "Billiard halls open and bill table sessions by hand, which is slow and error-prone.", "vi": "Quán bi-a mở bàn và tính tiền thủ công, chậm và dễ sai." },
+    "badge": { "en": "Top 4 · PSI 2026 Innovation & Startup", "vi": "Top 4 · PSI 2026 Đổi mới & Khởi nghiệp", "ja": "トップ4 · PSI 2026 イノベーション&スタートアップ" },
+    "problem": { "en": "Billiard halls open and bill table sessions by hand, which is slow and error-prone.", "vi": "Quán bi-a mở bàn và tính tiền thủ công, chậm và dễ sai.", "ja": "ビリヤード場では台の利用開始や会計を手作業で行っており、時間がかかるうえにミスも起きやすい状況です。" },
     "approach": {
       "en": "Camera/video input → person & cue detection with YOLO (ONNX via OpenCV DNN, CUDA FP16) → object tracking → pose-based activity analysis → a temporal FSM decision engine that prevents false session openings → FastAPI + WebSocket backend and a React dashboard. Automatic ROI proposals and camera calibration cover multiple tables; an offline labeling pipeline exports skeleton datasets for training.",
-      "vi": "Camera/video → nhận diện người và gậy bằng YOLO (ONNX qua OpenCV DNN, CUDA FP16) → theo vết đối tượng → phân tích hành động theo khung xương → bộ quyết định FSM theo thời gian chống mở bàn nhầm → backend FastAPI + WebSocket và dashboard React. Tự đề xuất ROI và hiệu chỉnh camera cho nhiều bàn; pipeline gán nhãn offline xuất dataset khung xương để huấn luyện."
+      "vi": "Camera/video → nhận diện người và gậy bằng YOLO (ONNX qua OpenCV DNN, CUDA FP16) → theo vết đối tượng → phân tích hành động theo khung xương → bộ quyết định FSM theo thời gian chống mở bàn nhầm → backend FastAPI + WebSocket và dashboard React. Tự đề xuất ROI và hiệu chỉnh camera cho nhiều bàn; pipeline gán nhãn offline xuất dataset khung xương để huấn luyện.",
+      "ja": "カメラ/動画入力 → YOLOによる人物とキューの検出（OpenCV DNN経由のONNX、CUDA FP16）→ 物体追跡 → 骨格に基づく動作分析 → 誤った利用開始を防ぐ時系列FSMの判定エンジン → FastAPI + WebSocketのバックエンドとReactのダッシュボード。ROIの自動提案とカメラキャリブレーションで複数の台に対応し、オフラインのラベリングパイプラインから学習用の骨格データセットを出力します。"
     },
     "results": [
-      { "en": "Top 4 – PSI 2026 Innovation & Startup", "vi": "Top 4 – PSI 2026 Đổi mới & Khởi nghiệp" },
-      { "en": "Parallel CI tests and VPS deployment", "vi": "CI chạy test song song và deploy lên VPS" }
+      { "en": "Top 4 – PSI 2026 Innovation & Startup", "vi": "Top 4 – PSI 2026 Đổi mới & Khởi nghiệp", "ja": "PSI 2026 イノベーション&スタートアップ トップ4" },
+      { "en": "Parallel CI tests and VPS deployment", "vi": "CI chạy test song song và deploy lên VPS", "ja": "CIでの並列テストとVPSへのデプロイ" }
     ],
     "stack": ["YOLO", "ONNX", "OpenCV", "FastAPI", "WebSocket", "React"],
     "links": { "github": "https://github.com/liliustwocout/SmartBilliard", "demo": "https://smartbilliard.io.vn" },
-    "media": { "video": "P5.smartbilliard.demo", "poster": "P5.smartbilliard.shot-1", "images": ["P5.smartbilliard.shot-1", "P5.smartbilliard.shot-2", "P5.smartbilliard.shot-3"], "model": "B3.billiard" }
+    "media": { "video": "P5.smartbilliard.demo", "poster": "G13.smartbilliard", "model": "B3.billiard",
+      "images": ["P5.smartbilliard.event-1", "P5.smartbilliard.event-2", "P5.smartbilliard.shot-1", "P5.smartbilliard.shot-2", "P5.smartbilliard.shot-3", "P5.smartbilliard.shot-4", "P5.smartbilliard.shot-5", "P5.smartbilliard.standee-1", "P5.smartbilliard.standee-2", "P5.smartbilliard.catalogue-1", "P5.smartbilliard.catalogue-2", "P5.smartbilliard.catalogue-3", "P5.smartbilliard.catalogue-4", "P5.smartbilliard.catalogue-5", "P5.smartbilliard.catalogue-6"],
+      "table": {
+        "image": "P5.smartbilliard.table",
+        "spots": [
+          { "open": "P5.smartbilliard.standee-1", "box": [4.9, 17.7, 17.0, 65.1] },
+          { "open": "P5.smartbilliard.standee-2", "box": [78.1, 17.7, 17.1, 65.1] },
+          { "open": "P5.smartbilliard.demo", "box": [36.5, 42.3, 26.0, 35.4] },
+          { "open": "P5.smartbilliard.event-1", "box": [15.3, 56.9, 12.9, 26.5] },
+          { "open": "P5.smartbilliard.event-2", "box": [72.8, 56.9, 12.9, 26.5] },
+          { "open": "P5.smartbilliard.catalogue-1", "box": [56.2, 67.7, 18.9, 19.8] }
+        ]
+      } }
   },
   {
     "id": "estatesmart",
     "featured": true,
     "show": true,
-    "title": { "en": "EstateSmart", "vi": "EstateSmart" },
-    "tagline": { "en": "AI assistant for choosing a retail location in Hanoi", "vi": "Trợ lý AI chọn mặt bằng kinh doanh ở Hà Nội" },
-    "role": { "en": "Project Manager & Full Stack", "vi": "Quản lý dự án & Full Stack" },
+    "title": { "en": "EstateSmart", "vi": "EstateSmart", "ja": "EstateSmart" },
+    "tagline": { "en": "AI assistant for choosing a retail location in Hanoi", "vi": "Trợ lý AI chọn mặt bằng kinh doanh ở Hà Nội", "ja": "ハノイでの出店場所選びを助けるAIアシスタント" },
+    "role": { "en": "Project Manager & Full Stack", "vi": "Quản lý dự án & Full Stack", "ja": "プロジェクトマネージャー・フルスタック" },
     "period": "Nov 2026 – Dec 2026",
-    "team": { "en": "Team of 4 · AI20K Build Phase (P-020)", "vi": "Nhóm 4 người · AI20K Build Phase (P-020)" },
-    "badge": { "en": "AI20K Build Phase · VinUniversity", "vi": "AI20K Build Phase · VinUniversity" },
-    "problem": { "en": "Small business owners pick retail locations by gut feeling and lose money on the wrong street.", "vi": "Chủ kinh doanh nhỏ chọn mặt bằng theo cảm tính và mất tiền vì chọn sai phố." },
+    "team": { "en": "Team of 4 · AI20K Build Phase (P-020)", "vi": "Nhóm 4 người · AI20K Build Phase (P-020)", "ja": "4人チーム · AI20K Build Phase（P-020）" },
+    "badge": { "en": "AI20K Build Phase · VinUniversity", "vi": "AI20K Build Phase · VinUniversity", "ja": "AI20K Build Phase · VinUniversity" },
+    "problem": { "en": "Small business owners pick retail locations by gut feeling and lose money on the wrong street.", "vi": "Chủ kinh doanh nhỏ chọn mặt bằng theo cảm tính và mất tiền vì chọn sai phố.", "ja": "小規模事業者は勘で出店場所を決めがちで、通り選びを誤って損をしてしまいます。" },
     "approach": {
       "en": "A LangGraph workflow agent: prompt-injection guard → router → filtering → scoring → ranking → LLM (Gemini Flash) explanations. It recommends the top 3 locations with scores, risks, competitor maps and revenue forecasts. I built the agent chat UI with context-aware follow-ups, MapLibre maps with route highlighting, detailed reports with scenario & sensitivity forecasts, a 3D site model from Blender, and CI/CD to a VPS.",
-      "vi": "Agent dạng workflow trên LangGraph: chặn prompt-injection → router → lọc → chấm điểm → xếp hạng → LLM (Gemini Flash) giải thích. Gợi ý top 3 mặt bằng kèm điểm, rủi ro, bản đồ đối thủ và dự báo doanh thu. Mình làm giao diện chat với agent có gợi ý hỏi tiếp theo ngữ cảnh, bản đồ MapLibre tô tuyến đường, báo cáo chi tiết có dự báo theo kịch bản và độ nhạy, mô hình 3D mặt bằng từ Blender, và CI/CD lên VPS."
+      "vi": "Agent dạng workflow trên LangGraph: chặn prompt-injection → router → lọc → chấm điểm → xếp hạng → LLM (Gemini Flash) giải thích. Gợi ý top 3 mặt bằng kèm điểm, rủi ro, bản đồ đối thủ và dự báo doanh thu. Mình làm giao diện chat với agent có gợi ý hỏi tiếp theo ngữ cảnh, bản đồ MapLibre tô tuyến đường, báo cáo chi tiết có dự báo theo kịch bản và độ nhạy, mô hình 3D mặt bằng từ Blender, và CI/CD lên VPS.",
+      "ja": "LangGraphによるワークフロー型エージェント：プロンプトインジェクション対策 → ルーター → 絞り込み → スコアリング → ランキング → LLM（Gemini Flash）による説明。おすすめの3か所を、スコア、リスク、競合マップ、売上予測とともに提案します。担当したのは、文脈に合った次の質問を提案するチャットUI、ルートを強調表示するMapLibreの地図、シナリオ・感度分析つきの詳細レポート、Blenderで作った物件の3Dモデル、VPSへのCI/CDです。"
     },
     "results": [
-      { "en": "Shipped at estatesmart.online", "vi": "Đã chạy thật tại estatesmart.online" },
-      { "en": "GitHub Actions → VPS (Docker, Caddy)", "vi": "GitHub Actions → VPS (Docker, Caddy)" }
+      { "en": "Shipped at estatesmart.online", "vi": "Đã chạy thật tại estatesmart.online", "ja": "estatesmart.online で公開中" },
+      { "en": "GitHub Actions → VPS (Docker, Caddy)", "vi": "GitHub Actions → VPS (Docker, Caddy)", "ja": "GitHub Actions → VPS（Docker、Caddy）" }
     ],
     "stack": ["LangGraph", "Gemini Flash", "Next.js", "FastAPI", "PostgreSQL", "MapLibre", "Blender"],
     "links": { "github": "", "demo": "https://estatesmart.online" },
-    "media": { "video": "P5.estatesmart.demo", "poster": "P5.estatesmart.shot-1", "images": ["P5.estatesmart.shot-1", "P5.estatesmart.shot-2", "P5.estatesmart.shot-3"], "model": "B4.house" }
+    "media": { "video": "P5.estatesmart.demo", "poster": "G13.estatesmart", "images": ["P5.estatesmart.shot-1", "P5.estatesmart.shot-2", "P5.estatesmart.shot-3", "P5.estatesmart.shot-4", "P5.estatesmart.shot-5", "P5.estatesmart.daily-1", "P5.estatesmart.daily-2"], "model": "B4.house" }
   },
   {
     "id": "enose",
     "featured": true,
     "show": true,
-    "title": { "en": "Electronic Nose · H₂S", "vi": "Mũi điện tử · H₂S" },
-    "tagline": { "en": "Industrial edge AI for H₂S gas detection", "vi": "Edge AI công nghiệp phát hiện khí H₂S" },
-    "role": { "en": "Edge AI & embedded", "vi": "Edge AI & nhúng" },
+    "title": { "en": "Electronic Nose · H₂S", "vi": "Mũi điện tử · H₂S", "ja": "電子鼻 · H₂S" },
+    "tagline": { "en": "Industrial edge AI for H₂S gas detection", "vi": "Edge AI công nghiệp phát hiện khí H₂S", "ja": "H₂Sガスを検知する産業用エッジAI" },
+    "role": { "en": "Edge AI & embedded", "vi": "Edge AI & nhúng", "ja": "エッジAI・組み込み" },
     "period": "2026",
     "team": "TODO",
-    "badge": { "en": "Top 20 AIoT Developer · Innoworks 2026", "vi": "Top 20 AIoT Developer · Innoworks 2026" },
-    "problem": { "en": "Low-cost gas sensors drift and spike; reading H₂S reliably in real time needs more than a threshold.", "vi": "Cảm biến khí giá rẻ bị trôi và nhiễu đột biến; đọc H₂S tin cậy theo thời gian thực cần hơn một ngưỡng cố định." },
+    "badge": { "en": "Top 20 AIoT Developer · Innoworks 2026", "vi": "Top 20 AIoT Developer · Innoworks 2026", "ja": "AIoT Developer トップ20 · Innoworks 2026" },
+    "problem": { "en": "Low-cost gas sensors drift and spike; reading H₂S reliably in real time needs more than a threshold.", "vi": "Cảm biến khí giá rẻ bị trôi và nhiễu đột biến; đọc H₂S tin cậy theo thời gian thực cần hơn một ngưỡng cố định.", "ja": "安価なガスセンサーは値がずれたり急に跳ねたりします。H₂Sをリアルタイムで正確に読み取るには、固定のしきい値だけでは足りません。" },
     "approach": {
       "en": "ZE03-H2S, MQ136/MQ135 and DHT22 sensors → ESP32 node (12-bit ADC at 10 Hz, Modbus RTU over RS-485) → Raspberry Pi gateway (EMA filter, despike, Savitzky–Golay, temperature/humidity compensation, feature extraction) → dual-mode Random Forest (pulse classification + H₂S regression) → local dashboard and Firebase / WISE-IoT cloud.",
-      "vi": "Cảm biến ZE03-H2S, MQ136/MQ135, DHT22 → nút ESP32 (ADC 12-bit 10 Hz, Modbus RTU qua RS-485) → gateway Raspberry Pi (lọc EMA, khử đột biến, Savitzky–Golay, bù nhiệt độ/độ ẩm, trích đặc trưng) → Random Forest hai chế độ (phân loại xung + hồi quy H₂S) → dashboard cục bộ và cloud Firebase / WISE-IoT."
+      "vi": "Cảm biến ZE03-H2S, MQ136/MQ135, DHT22 → nút ESP32 (ADC 12-bit 10 Hz, Modbus RTU qua RS-485) → gateway Raspberry Pi (lọc EMA, khử đột biến, Savitzky–Golay, bù nhiệt độ/độ ẩm, trích đặc trưng) → Random Forest hai chế độ (phân loại xung + hồi quy H₂S) → dashboard cục bộ và cloud Firebase / WISE-IoT.",
+      "ja": "ZE03-H2S、MQ136/MQ135、DHT22センサー → ESP32ノード（12ビットADC、10 Hz、RS-485経由のModbus RTU）→ Raspberry Piゲートウェイ（EMAフィルター、スパイク除去、Savitzky–Golay、温湿度補正、特徴抽出）→ 2モードのRandom Forest（パルス分類 + H₂S回帰）→ ローカルダッシュボードとFirebase / WISE-IoTクラウド。"
     },
     "results": [
-      { "en": "94.18% pulse classification accuracy", "vi": "Độ chính xác phân loại xung 94.18%" },
-      { "en": "H₂S regression R² = 0.8534, MAE 3.93 ppm", "vi": "Hồi quy H₂S R² = 0.8534, MAE 3.93 ppm" }
+      { "en": "94.18% pulse classification accuracy", "vi": "Độ chính xác phân loại xung 94.18%", "ja": "パルス分類の正解率 94.18%" },
+      { "en": "H₂S regression R² = 0.8534, MAE 3.93 ppm", "vi": "Hồi quy H₂S R² = 0.8534, MAE 3.93 ppm", "ja": "H₂S回帰 R² = 0.8534、MAE 3.93 ppm" }
     ],
     "metrics": [
-      { "value": 94.18, "decimals": 2, "suffix": "%", "label": { "en": "Pulse accuracy", "vi": "Độ chính xác xung" } },
-      { "value": 0.8534, "decimals": 4, "suffix": "", "label": { "en": "Regression R²", "vi": "R² hồi quy" } },
-      { "value": 3.93, "decimals": 2, "suffix": " ppm", "label": { "en": "MAE", "vi": "MAE" } }
+      { "value": 94.18, "decimals": 2, "suffix": "%", "label": { "en": "Pulse accuracy", "vi": "Độ chính xác xung", "ja": "パルス正解率" } },
+      { "value": 0.8534, "decimals": 4, "suffix": "", "label": { "en": "Regression R²", "vi": "R² hồi quy", "ja": "回帰 R²" } },
+      { "value": 3.93, "decimals": 2, "suffix": " ppm", "label": { "en": "MAE", "vi": "MAE", "ja": "MAE" } }
     ],
     "stack": ["ESP32", "Raspberry Pi", "RS-485", "Modbus RTU", "Random Forest", "Firebase"],
     "links": { "github": "", "demo": "" },
-    "media": { "video": "P5.enose.demo", "poster": "P5.enose.device", "images": ["P5.enose.device", "P5.enose.shot-1", "P5.enose.shot-2"], "model": "B2.enose" }
+    "media": { "video": "P5.enose.demo", "poster": "G13.enose", "images": ["P5.enose.event-poster", "P5.enose.event-desk", "P5.enose.lab", "P2.innoworks-2026.cert", "P5.enose.response", "P5.enose.layers"], "model": "B2.enose" }
   },
   {
     "id": "mas-lab",
     "featured": true,
     "show": true,
-    "title": { "en": "MAS-Diffusion-Lab", "vi": "MAS-Diffusion-Lab" },
-    "tagline": { "en": "How information spreads and distorts across LLM agent networks", "vi": "Thông tin lan truyền và méo đi thế nào trong mạng LLM agent" },
-    "role": { "en": "Research & full stack", "vi": "Nghiên cứu & full stack" },
+    "title": { "en": "MAS-Diffusion-Lab", "vi": "MAS-Diffusion-Lab", "ja": "MAS-Diffusion-Lab" },
+    "tagline": { "en": "How information spreads and distorts across LLM agent networks", "vi": "Thông tin lan truyền và méo đi thế nào trong mạng LLM agent", "ja": "LLMエージェントのネットワークで、情報はどう広がり、どう歪むのか" },
+    "role": { "en": "Research & full stack", "vi": "Nghiên cứu & full stack", "ja": "研究・フルスタック" },
     "period": "Jul 2026 – Present",
     "team": "TODO",
-    "problem": { "en": "When LLM agents pass a message hop by hop, how much does its meaning drift, and does the network shape matter?", "vi": "Khi các LLM agent chuyển tin cho nhau qua từng bước, ý nghĩa bị trôi bao nhiêu, và hình dạng mạng có ảnh hưởng không?" },
+    "problem": { "en": "When LLM agents pass a message hop by hop, how much does its meaning drift, and does the network shape matter?", "vi": "Khi các LLM agent chuyển tin cho nhau qua từng bước, ý nghĩa bị trôi bao nhiêu, và hình dạng mạng có ảnh hưởng không?", "ja": "LLMエージェントが伝言のようにメッセージを渡していくと、意味はどれだけずれるのか。ネットワークの形は影響するのか。" },
     "approach": {
       "en": "A network simulation core (scale-free, small-world) with hop-by-hop message passing between BDI agent groups running on local LLMs (Ollama, Qwen 2.5) and cloud APIs; a semantic-drift and polarization measurement pipeline with CSV/JSON reports; a FastAPI backend with a real-time interactive graph dashboard.",
-      "vi": "Lõi mô phỏng mạng (scale-free, small-world) truyền tin từng bước giữa các nhóm agent BDI chạy LLM cục bộ (Ollama, Qwen 2.5) và API cloud; pipeline đo trôi ngữ nghĩa và phân cực, xuất báo cáo CSV/JSON; backend FastAPI với dashboard đồ thị tương tác thời gian thực."
+      "vi": "Lõi mô phỏng mạng (scale-free, small-world) truyền tin từng bước giữa các nhóm agent BDI chạy LLM cục bộ (Ollama, Qwen 2.5) và API cloud; pipeline đo trôi ngữ nghĩa và phân cực, xuất báo cáo CSV/JSON; backend FastAPI với dashboard đồ thị tương tác thời gian thực.",
+      "ja": "ローカルLLM（Ollama、Qwen 2.5）とクラウドAPIで動くBDIエージェント群が、ホップごとにメッセージを受け渡すネットワークシミュレーション（スケールフリー、スモールワールド）。意味のずれと分極化を測定し、CSV/JSONでレポートを出力するパイプライン。FastAPIのバックエンドと、リアルタイムで操作できるグラフのダッシュボード。"
     },
     "results": [
-      { "en": "2100+ tok/s prompt processing", "vi": "Xử lý prompt 2100+ tok/s" },
-      { "en": "58–65 tok/s Qwen generation", "vi": "Sinh 58–65 tok/s với Qwen" }
+      { "en": "2100+ tok/s prompt processing", "vi": "Xử lý prompt 2100+ tok/s", "ja": "プロンプト処理 2100+ tok/s" },
+      { "en": "58–65 tok/s Qwen generation", "vi": "Sinh 58–65 tok/s với Qwen", "ja": "Qwenの生成速度 58–65 tok/s" }
     ],
     "stack": ["Ollama", "Qwen 2.5", "NetworkX", "FastAPI", "Multi-Agent"],
     "links": { "github": "https://github.com/liliustwocout/llm-information-propagation", "demo": "" },
@@ -97,8 +113,8 @@
   },
   {
     "id": "sign-language", "featured": false, "show": true,
-    "title": { "en": "Sign Language Recognition", "vi": "Nhận diện ngôn ngữ ký hiệu" },
-    "tagline": { "en": "Real-time sign language inference in the browser", "vi": "Nhận diện ngôn ngữ ký hiệu thời gian thực trên trình duyệt" },
+    "title": { "en": "Sign Language Recognition", "vi": "Nhận diện ngôn ngữ ký hiệu", "ja": "手話認識" },
+    "tagline": { "en": "Real-time sign language inference in the browser", "vi": "Nhận diện ngôn ngữ ký hiệu thời gian thực trên trình duyệt", "ja": "ブラウザ上でリアルタイムに手話を認識" },
     "period": "TODO",
     "stack": ["TensorFlow.js", "CNN", "Transfer Learning"],
     "links": { "github": "https://github.com/liliustwocout/Sign-Language-Recognition", "demo": "" },
@@ -106,8 +122,8 @@
   },
   {
     "id": "devshare-lite", "featured": false, "show": true,
-    "title": { "en": "DevShare Lite", "vi": "DevShare Lite" },
-    "tagline": { "en": "Knowledge-sharing platform for developers", "vi": "Nền tảng chia sẻ kiến thức cho lập trình viên" },
+    "title": { "en": "DevShare Lite", "vi": "DevShare Lite", "ja": "DevShare Lite" },
+    "tagline": { "en": "Knowledge-sharing platform for developers", "vi": "Nền tảng chia sẻ kiến thức cho lập trình viên", "ja": "開発者のための知識共有プラットフォーム" },
     "period": "TODO",
     "stack": ["Django", "React", "JWT", "SQLite"],
     "links": { "github": "https://github.com/liliustwocout/DevShare-Lite", "demo": "" },
@@ -115,17 +131,17 @@
   },
   {
     "id": "mojigoi", "featured": false, "show": true,
-    "title": { "en": "語彙 QUEST · JLPT N2", "vi": "語彙 QUEST · JLPT N2" },
-    "tagline": { "en": "A game-like trainer for JLPT N2 vocabulary & kanji", "vi": "Web luyện từ vựng – chữ Hán JLPT N2 kiểu game" },
+    "title": { "en": "語彙 QUEST · JLPT N2", "vi": "語彙 QUEST · JLPT N2", "ja": "語彙 QUEST · JLPT N2" },
+    "tagline": { "en": "A game-like trainer for JLPT N2 vocabulary & kanji", "vi": "Web luyện từ vựng – chữ Hán JLPT N2 kiểu game", "ja": "ゲーム感覚で学ぶJLPT N2の語彙・漢字トレーニング" },
     "period": "Dec 2026",
     "stack": ["three.js", "anime.js", "Vanilla JS"],
     "links": { "github": "", "demo": "" },
-    "media": { "poster": "P5.mojigoi.shot-1", "images": ["P5.mojigoi.shot-1"] }
+    "media": { "poster": "G13.mojigoi", "screen": "P5.mojigoi.shot-1", "images": ["P5.mojigoi.play", "P5.mojigoi.answer", "P5.mojigoi.result", "P5.mojigoi.phone"] }
   },
   {
     "id": "shop-guoc", "featured": false, "show": true,
-    "title": { "en": "Shop Guốc", "vi": "Shop Guốc" },
-    "tagline": { "en": "Showcase site with image-transition effects", "vi": "Website giới thiệu sản phẩm với hiệu ứng chuyển ảnh" },
+    "title": { "en": "Shop Guốc", "vi": "Shop Guốc", "ja": "Shop Guốc" },
+    "tagline": { "en": "Showcase site with image-transition effects", "vi": "Website giới thiệu sản phẩm với hiệu ứng chuyển ảnh", "ja": "画像の切り替え演出を取り入れた商品紹介サイト" },
     "period": "Dec 2026",
     "stack": ["HTML", "CSS", "JavaScript"],
     "links": { "github": "", "demo": "" },
@@ -133,8 +149,8 @@
   },
   {
     "id": "diem-portfolio", "featured": false, "show": true,
-    "title": { "en": "Art Portfolio for a Graphic Designer", "vi": "Portfolio nghệ thuật cho bạn thiết kế đồ hoạ" },
-    "tagline": { "en": "Soft editorial portfolio with GSAP + Lenis", "vi": "Portfolio phong cách editorial nhẹ nhàng với GSAP + Lenis" },
+    "title": { "en": "Art Portfolio for a Graphic Designer", "vi": "Portfolio nghệ thuật cho bạn thiết kế đồ hoạ", "ja": "グラフィックデザイナーのアートポートフォリオ" },
+    "tagline": { "en": "Soft editorial portfolio with GSAP + Lenis", "vi": "Portfolio phong cách editorial nhẹ nhàng với GSAP + Lenis", "ja": "GSAP + Lenisで作った、やわらかな雑誌風ポートフォリオ" },
     "period": "2026",
     "stack": ["Vite", "GSAP", "Lenis"],
     "links": { "github": "https://github.com/liliustwocout/Diem-Portfolio", "demo": "" },
@@ -142,8 +158,8 @@
   },
   {
     "id": "taskhub", "featured": false, "show": false,
-    "title": { "en": "TaskHub", "vi": "TaskHub" },
-    "tagline": { "en": "Task management API with workspaces and RBAC", "vi": "API quản lý công việc có workspace và phân quyền RBAC" },
+    "title": { "en": "TaskHub", "vi": "TaskHub", "ja": "TaskHub" },
+    "tagline": { "en": "Task management API with workspaces and RBAC", "vi": "API quản lý công việc có workspace và phân quyền RBAC", "ja": "ワークスペースとRBACを備えたタスク管理API" },
     "period": "TODO",
     "stack": ["FastAPI", "Redis"],
     "links": { "github": "https://github.com/liliustwocout/TaskHub", "demo": "" },
@@ -151,8 +167,8 @@
   },
   {
     "id": "hotel-management", "featured": false, "show": false,
-    "title": { "en": "Hotel Management", "vi": "Quản lý khách sạn" },
-    "tagline": { "en": "Hotel management system (training project)", "vi": "Hệ thống quản lý khách sạn (dự án đào tạo)" },
+    "title": { "en": "Hotel Management", "vi": "Quản lý khách sạn", "ja": "ホテル管理" },
+    "tagline": { "en": "Hotel management system (training project)", "vi": "Hệ thống quản lý khách sạn (dự án đào tạo)", "ja": "ホテル管理システム（研修プロジェクト）" },
     "period": "TODO",
     "stack": ["Python", "Django"],
     "links": { "github": "", "demo": "" },
@@ -160,8 +176,8 @@
   },
   {
     "id": "kiotviet", "featured": false, "show": false,
-    "title": { "en": "KiotViet Agent", "vi": "KiotViet Agent" },
-    "tagline": { "en": "TODO", "vi": "TODO" },
+    "title": { "en": "KiotViet Agent", "vi": "KiotViet Agent", "ja": "KiotViet Agent" },
+    "tagline": { "en": "TODO", "vi": "TODO", "ja": "TODO" },
     "period": "TODO",
     "stack": [],
     "links": { "github": "", "demo": "" },

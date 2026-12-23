@@ -62,7 +62,7 @@ export default function Passengers({ lang, reduced, active, picked, onPick }) {
 
   const pick = (id) => { greet(id); onPick(id) }
   return (
-    <ul ref={root} className="riders" aria-label={lang === 'vi' ? 'Các bạn đồng hành, chạm vào để nghe kể' : 'Fellow passengers, touch one to hear more'}
+    <ul ref={root} className="riders" aria-label={t({ en: 'Fellow passengers, touch one to hear more', vi: 'Các bạn đồng hành, chạm vào để nghe kể', ja: '同じ車両の仲間たち。タップすると話が聞けます' }, lang)}
       onPointerEnter={() => { held.current = true }} onPointerLeave={() => { held.current = false }}>
       {PASSENGERS.map((p) => {
         const m = meta[p.id], z = narrow ? SMALL : BIG

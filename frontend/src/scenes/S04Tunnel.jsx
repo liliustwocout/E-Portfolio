@@ -27,8 +27,8 @@ function CssTunnel({ p }) {
 }
 
 const C = {
-  badge: { en: 'Tunnel · Skills', vi: 'Đoạn hầm · Kỹ năng' },
-  label: { en: 'Skill luggage', vi: 'Hành lý kỹ năng' },
+  badge: { en: 'Tunnel · Skills', vi: 'Đoạn hầm · Kỹ năng', ja: 'トンネル · スキル' },
+  label: { en: 'Skill luggage', vi: 'Hành lý kỹ năng', ja: 'スキルの荷物' },
 }
 
 // Short project names under a prop: "SmartBilliard +1".

@@ -15,7 +15,8 @@ function slotRefs(c) {
   ]
   for (const p of c.projects) {
     const m = p.media || {}
-    refs.push([`project ${p.id}.video`, m.video], [`project ${p.id}.poster`, m.poster], [`project ${p.id}.model`, m.model])
+    refs.push([`project ${p.id}.video`, m.video], [`project ${p.id}.poster`, m.poster], [`project ${p.id}.model`, m.model], [`project ${p.id}.screen`, m.screen])
+    if (m.table) refs.push([`project ${p.id}.table`, m.table.image], ...m.table.spots.map((s) => [`project ${p.id}.table`, s.open]))
     for (const img of m.images || []) refs.push([`project ${p.id}.images`, img])
   }
   for (const a of c.awards) refs.push([`award ${a.id}.image`, a.image], [`award ${a.id}.proof`, a.proof])

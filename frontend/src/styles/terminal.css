@@ -32,5 +32,5 @@
   .s09.is-night :is(.s09__next, .s09__thanks, .s09__foot) { background: rgb(18 26 66 / .78); }
 }
 .s09 .rticket :is(small, header, button, span) { font-family: var(--font-body); letter-spacing: 0; text-transform: none; }
-.s09 .rticket__head span { font-size: 1.02rem; font-weight: 700; } .s09 .rticket__head span[lang='ja'] { font-family: var(--font-jp); margin-right: 1.9rem; }
+.s09 .rticket__head span { font-size: 1.02rem; font-weight: 700; } .s09 .rticket__head span[lang='ja'] { font-family: var(--font-jp); } .s09 .rticket__head span:last-child { margin-right: 1.9rem; }
 .s09 .rticket small { font-size: .92rem; } .s09 .rticket__links a { font-size: 1.05rem; }

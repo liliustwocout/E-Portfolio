@@ -1,9 +1,9 @@
 {
   "groups": [
-    { "id": "ai-cv", "label": { "en": "AI / Computer Vision", "vi": "AI / Thị giác máy tính" }, "does": { "en": "Teaching machines to see, understand and answer", "vi": "Dạy máy nhìn, hiểu và trả lời" }, "items": ["PyTorch", "YOLO", "OpenCV", "LangGraph", "Ollama"] },
-    { "id": "backend", "label": { "en": "Backend", "vi": "Backend" }, "does": { "en": "Takes the data in, works on it, keeps it safe", "vi": "Nhận dữ liệu, xử lý rồi cất giữ" }, "items": ["FastAPI", "Django", "PostgreSQL"] },
-    { "id": "frontend", "label": { "en": "Frontend", "vi": "Frontend" }, "does": { "en": "What people see and touch", "vi": "Phần người dùng nhìn thấy và chạm vào" }, "items": ["React", "Next.js", "Three.js"] },
-    { "id": "hardware", "label": { "en": "Hardware", "vi": "Phần cứng" }, "does": { "en": "Measures the real world and sends it home", "vi": "Đo thế giới thật rồi gửi số liệu về" }, "items": ["ESP32", "Raspberry Pi", "RS-485 / Modbus"] },
-    { "id": "devops", "label": { "en": "DevOps", "vi": "DevOps" }, "does": { "en": "Packs it, tests it, ships it to a server", "vi": "Đóng gói, kiểm tra rồi đưa lên máy chủ" }, "items": ["Docker", "GitHub Actions", "VPS / Caddy"] }
+    { "id": "ai-cv", "label": { "en": "AI / Computer Vision", "vi": "AI / Thị giác máy tính", "ja": "AI / コンピュータビジョン" }, "does": { "en": "Teaching machines to see, understand and answer", "vi": "Dạy máy nhìn, hiểu và trả lời", "ja": "機械に「見る・理解する・答える」を教える" }, "items": ["PyTorch", "YOLO", "OpenCV", "LangGraph", "Ollama"] },
+    { "id": "backend", "label": { "en": "Backend", "vi": "Backend", "ja": "バックエンド" }, "does": { "en": "Takes the data in, works on it, keeps it safe", "vi": "Nhận dữ liệu, xử lý rồi cất giữ", "ja": "データを受け取り、処理し、安全に保管する" }, "items": ["FastAPI", "Django", "PostgreSQL"] },
+    { "id": "frontend", "label": { "en": "Frontend", "vi": "Frontend", "ja": "フロントエンド" }, "does": { "en": "What people see and touch", "vi": "Phần người dùng nhìn thấy và chạm vào", "ja": "人が見て、触れるところ" }, "items": ["React", "Next.js", "Three.js"] },
+    { "id": "hardware", "label": { "en": "Hardware", "vi": "Phần cứng", "ja": "ハードウェア" }, "does": { "en": "Measures the real world and sends it home", "vi": "Đo thế giới thật rồi gửi số liệu về", "ja": "現実の世界を測り、データを届ける" }, "items": ["ESP32", "Raspberry Pi", "RS-485 / Modbus"] },
+    { "id": "devops", "label": { "en": "DevOps", "vi": "DevOps", "ja": "DevOps" }, "does": { "en": "Packs it, tests it, ships it to a server", "vi": "Đóng gói, kiểm tra rồi đưa lên máy chủ", "ja": "まとめて、テストして、サーバーへ届ける" }, "items": ["Docker", "GitHub Actions", "VPS / Caddy"] }
   ]
 }

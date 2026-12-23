@@ -3,7 +3,7 @@ import { bubbleShift } from '../lib/passengers.js'
 import { scrollToId } from '../lib/scroll.js'
 import { t } from '../lib/i18n.js'
 
-const GO = { en: 'Go to this stop', vi: 'Tới ga này' }
+const GO = { en: 'Go to this stop', vi: 'Tới ga này', ja: 'この駅へ行く' }
 
 // What a passenger says, over its own head. Slides sideways when it would leave the screen; the tail stays on the speaker.
 export default function SpeechBubble({ who, lang, reduced, mid, top }) {

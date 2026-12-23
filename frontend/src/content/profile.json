@@ -1,22 +1,24 @@
 {
-  "name": { "en": "Lê Phạm Thành Đạt", "vi": "Lê Phạm Thành Đạt" },
+  "name": { "en": "Lê Phạm Thành Đạt", "vi": "Lê Phạm Thành Đạt", "ja": "Lê Phạm Thành Đạt" },
   "heroTitle": "Thành Đạt",
-  "role": { "en": "AI & Software Engineer", "vi": "Kỹ sư AI & Phần mềm" },
+  "role": { "en": "AI & Software Engineer", "vi": "Kỹ sư AI & Phần mềm", "ja": "AI・ソフトウェアエンジニア" },
   "headline": {
     "en": "Computer Vision · LLM Agents · Full Stack",
-    "vi": "Thị giác máy tính · LLM Agent · Full Stack"
+    "vi": "Thị giác máy tính · LLM Agent · Full Stack",
+    "ja": "コンピュータビジョン · LLMエージェント · フルスタック"
   },
   "about": {
     "en": "Final-year IT (Vietnam–Japan) student at Phenikaa University and a trainee in AI in Action – Vingroup Applied AI Talent Program (AI20K, Cohort 5) at VinUniversity. I love building complete systems: from data and models, through the backend, all the way to the interface people touch. Most interested in computer vision, LLM agents and AI for robotics.",
-    "vi": "Sinh viên năm cuối ngành CNTT (Việt–Nhật) tại Đại học Phenikaa, học viên chương trình AI in Action – Vingroup Applied AI Talent Program (AI20K, khoá 5) tại VinUniversity. Mình thích làm trọn một hệ thống: từ dữ liệu, mô hình, backend tới giao diện người dùng chạm vào. Quan tâm nhất tới thị giác máy tính, LLM agent và AI cho robotics."
+    "vi": "Sinh viên năm cuối ngành CNTT (Việt–Nhật) tại Đại học Phenikaa, học viên chương trình AI in Action – Vingroup Applied AI Talent Program (AI20K, khoá 5) tại VinUniversity. Mình thích làm trọn một hệ thống: từ dữ liệu, mô hình, backend tới giao diện người dùng chạm vào. Quan tâm nhất tới thị giác máy tính, LLM agent và AI cho robotics.",
+    "ja": "フェニカア大学 IT専攻（越日プログラム）の最終学年で、VinUniversityの「AI in Action – Vingroup Applied AI Talent Program」（AI20K 第5期）でも学んでいます。データやモデルからバックエンド、そして人が触れる画面まで、システムをまるごと作るのが好きです。特に関心があるのは、コンピュータビジョン、LLMエージェント、ロボティクス向けのAIです。"
   },
   "stats": [
-    { "value": "N3", "label": { "en": "JLPT", "vi": "JLPT" } },
-    { "value": 705, "decimals": 0, "suffix": "", "label": { "en": "TOEIC", "vi": "TOEIC" } },
-    { "value": 4, "decimals": 0, "prefix": "Top ", "suffix": "", "label": { "en": "PSI 2026 Innovation & Startup", "vi": "PSI 2026 Đổi mới & Khởi nghiệp" } },
-    { "value": 20, "decimals": 0, "prefix": "Top ", "suffix": "", "label": { "en": "AIoT Developer · Innoworks 2026", "vi": "AIoT Developer · Innoworks 2026" } }
+    { "value": "N3", "label": { "en": "JLPT", "vi": "JLPT", "ja": "JLPT" } },
+    { "value": 705, "decimals": 0, "suffix": "", "label": { "en": "TOEIC", "vi": "TOEIC", "ja": "TOEIC" } },
+    { "value": 4, "decimals": 0, "prefix": "Top ", "suffix": "", "label": { "en": "PSI 2026 Innovation & Startup", "vi": "PSI 2026 Đổi mới & Khởi nghiệp", "ja": "PSI 2026 イノベーション&スタートアップ" } },
+    { "value": 20, "decimals": 0, "prefix": "Top ", "suffix": "", "label": { "en": "AIoT Developer · Innoworks 2026", "vi": "AIoT Developer · Innoworks 2026", "ja": "AIoT Developer · Innoworks 2026" } }
   ],
-  "location": { "en": "Hanoi, Vietnam", "vi": "Hà Nội, Việt Nam" },
+  "location": { "en": "Hanoi, Vietnam", "vi": "Hà Nội, Việt Nam", "ja": "ベトナム・ハノイ" },
   "coords": "20°58'N 105°45'E",
   "links": {
     "email": "datpltn205@gmail.com",

@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import useReducedMotion from '../hooks/useReducedMotion.js'
 import { audio } from '../lib/audio.js'
+import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
-const ROUTE = { en: 'HANOI → FUTURE', vi: 'HÀ NỘI → TƯƠNG LAI' }
+const ROUTE = { en: 'HANOI → FUTURE', vi: 'HÀ NỘI → TƯƠNG LAI', ja: 'ハノイ → 未来' }
 const STATUS = {
   en: ['Your train is on its way…', 'Pulling in…', 'All aboard!'],
   vi: ['Tàu đang tới…', 'Tàu đang vào ga…', 'Mời bạn lên tàu!'],
+  ja: ['まもなく電車がまいります…', '電車が到着します…', 'ご乗車ください！'],
 }
 const HOLES = 24
 const RIDE = 2000 // ms the train needs to arrive when everything is already cached
@@ -66,11 +68,11 @@ export default function S00Ticket({ progress, onDone }) {
           <span className="ticket__jp" lang="ja">切符</span>
           <span className="ticket__no">No. {new Date().getFullYear()}-1217</span>
         </div>
-        <p className="ticket__route">{ROUTE[lang] || ROUTE.en}</p>
+        <p className="ticket__route">{t(ROUTE, lang)}</p>
         <p className="ticket__name">LÊ PHẠM THÀNH ĐẠT</p>
         <p className="ticket__date">{new Date().toLocaleDateString(lang)}</p>
         <div className="ticket__perf" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}
-          aria-label={lang === 'vi' ? 'Đang tải' : 'Loading'}>
+          aria-label={t({ en: 'Loading', vi: 'Đang tải', ja: '読み込み中' }, lang)}>
           {Array.from({ length: HOLES }, (_, i) => <span key={i} className={i < lit ? 'on' : ''} />)}
         </div>
         <p className="ticket__status"><span aria-live="polite">{status}</span><b aria-hidden="true">{Math.round(shown * 100)}%</b></p>

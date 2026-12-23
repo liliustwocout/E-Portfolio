@@ -1,36 +1,38 @@
 import DeviceFrame from './DeviceFrame.jsx'
+import DisplayTable from './DisplayTable.jsx'
+import IntroVideo from './IntroVideo.jsx'
 import MediaSlot from './MediaSlot.jsx'
 import PipelineDiagram from './PipelineDiagram.jsx'
 import StatTag from './StatTag.jsx'
+import StreetModel from './StreetModel.jsx'
 import ThreeGate from './ThreeGate.jsx'
 import NetworkStars from '../three/NetworkStars.jsx'
 import ENoseExploded from '../three/ENoseExploded.jsx'
-import HouseModel from '../three/HouseModel.jsx'
 import { t } from '../lib/i18n.js'
 
 // The hands-on part of a project page: its 3D model, pipeline or demo clip.
-export default function ProjectVisual({ project, reduced, lang }) {
+export default function ProjectVisual({ project, reduced, lang, film, onOpen }) {
   const m = project.media || {}
   switch (project.id) {
     case 'smartbilliard':
       return (
         <div className="plat__visual plat__visual--stack">
-          <DeviceFrame kind="laptop"><MediaSlot id={m.video} compact /></DeviceFrame>
+          {m.table && <DisplayTable table={m.table} lang={lang} onOpen={onOpen} />}
+          <DeviceFrame kind="laptop"><IntroVideo id={m.video} ref={film} /></DeviceFrame>
           <PipelineDiagram steps={['Camera', 'YOLO · ONNX', 'Tracking', 'Pose', 'FSM', 'FastAPI · WS', 'Dashboard']} />
         </div>
       )
     case 'estatesmart':
       return (
-        <div className="plat__visual plat__visual--duo">
-          <ThreeGate fallbackSlot="B4.house" className="plat__three" camera={{ position: [6, 5, 8], fov: 40 }}>
-            <HouseModel reduced={reduced} />
-          </ThreeGate>
-          <DeviceFrame kind="phone"><MediaSlot id={m.video} compact /></DeviceFrame>
+        <div className="plat__visual plat__visual--stack">
+          <DeviceFrame kind="laptop"><IntroVideo id={m.video} ref={film} /></DeviceFrame>
+          <StreetModel reduced={reduced} lang={lang} />
         </div>
       )
     case 'enose':
       return (
         <div className="plat__visual plat__visual--stack">
+          <DeviceFrame kind="laptop"><IntroVideo id={m.video} ref={film} /></DeviceFrame>
           <ThreeGate fallbackSlot={m.model || 'B2.enose'} className="plat__three" camera={{ position: [0, 1.6, 5.6], fov: 42 }}>
             <ENoseExploded reduced={reduced} />
           </ThreeGate>

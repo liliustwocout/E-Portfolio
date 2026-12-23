@@ -11,11 +11,11 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const COPY = {
-  board: { en: 'About me', vi: 'Về mình' },
-  next: { en: 'Next stop: the tunnel', vi: 'Ga tiếp theo: đường hầm' },
-  hint: { en: 'Pull it, or tap to turn it over', vi: 'Kéo thử, hoặc bấm để lật' },
-  back: { en: 'Computer vision, LLM agents and robots. Say hi, I reply fast.', vi: 'Mê thị giác máy tính, LLM agent và robot. Cứ nhắn, mình trả lời nhanh.' },
-  title: { en: 'Phenikaa Station', vi: 'Ga Phenikaa' },
+  board: { en: 'About me', vi: 'Về mình', ja: '自己紹介' },
+  next: { en: 'Next stop: the tunnel', vi: 'Ga tiếp theo: đường hầm', ja: '次は、トンネル' },
+  hint: { en: 'Pull it, or tap to turn it over', vi: 'Kéo thử, hoặc bấm để lật', ja: '引っぱる、またはタップで裏返す' },
+  back: { en: 'Computer vision, LLM agents and robots.', vi: 'Mê thị giác máy tính, LLM agent và robot.', ja: 'コンピュータビジョン、LLMエージェント、ロボットに夢中です。' },
+  title: { en: 'Phenikaa Station', vi: 'Ga Phenikaa', ja: 'フェニカア駅' },
 }
 
 // Fades and slides a block in as `p` runs through its range.
@@ -51,7 +51,7 @@ export default function S03Station() {
           <div className="station-sign" role="img" aria-label="フェニカア駅 · PHENIKAA">
             <span className="station-sign__jp" lang="ja">フェニカア駅</span>
             <span className="station-sign__en">PHENIKAA</span>
-            <span className="station-sign__arrows"><span>← {lang === 'vi' ? 'Tà Xùa' : 'Ta Xua'}</span><span>{lang === 'vi' ? 'Đường hầm' : 'Tunnel'} →</span></span>
+            <span className="station-sign__arrows"><span>← {t({ en: 'Ta Xua', vi: 'Tà Xùa', ja: 'タースア' }, lang)}</span><span>{t({ en: 'Tunnel', vi: 'Đường hầm', ja: 'トンネル' }, lang)} →</span></span>
           </div>
         </header>
         <article className="board" style={show(0.1, 0.24, [0, 70], 0.84, [-56, 8, -9])}>

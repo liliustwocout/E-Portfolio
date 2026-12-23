@@ -11,6 +11,9 @@ describe('t', () => {
   it('falls back to en when vi is empty', () => {
     expect(t({ en: 'Hi', vi: '' }, 'vi')).toBe('Hi')
   })
+  it('speaks Japanese', () => {
+    expect(t({ en: 'Hi', vi: 'Chào', ja: 'やあ' }, 'ja')).toBe('やあ')
+  })
   it('passes plain strings through', () => {
     expect(t('plain', 'vi')).toBe('plain')
   })

@@ -4,7 +4,7 @@ import { useLang } from '../lib/LangContext.jsx'
 export default function RouteMapNav({ stations, activeId, onSelect, theme = 'day' }) {
   const { lang } = useLang()
   return (
-    <nav className="route-map" data-theme={theme} aria-label={lang === 'vi' ? 'Bản đồ tuyến' : 'Route map'}>
+    <nav className="route-map" data-theme={theme} aria-label={t({ en: 'Route map', vi: 'Bản đồ tuyến', ja: '路線図' }, lang)}>
       <ol>
         {stations.map((s) => {
           const active = s.id === activeId

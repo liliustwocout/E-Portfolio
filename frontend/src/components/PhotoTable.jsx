@@ -10,15 +10,15 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const C = {
-  title: { en: 'Events & experiences', vi: 'Sự kiện & trải nghiệm' },
-  hint: { en: 'Slide the photos around, tap one to look closer', vi: 'Kéo ảnh đi chỗ khác, bấm để xem gần' },
+  title: { en: 'Events & experiences', vi: 'Sự kiện & trải nghiệm', ja: 'イベントと経験' },
+  hint: { en: 'Slide the photos around, tap one to look closer', vi: 'Kéo ảnh đi chỗ khác, bấm để xem gần', ja: '写真は動かせます。タップすると大きく見られます' },
 }
 const PHOTOS = [
-  { id: 'P4.ai20k.class', name: { en: 'AI20K class', vi: 'Lớp học AI20K' }, note: { en: 'VinUniversity, 2026', vi: 'VinUniversity, 2026' } },
-  { id: 'P4.ai20k.team', name: { en: 'Building with the team', vi: 'Làm sản phẩm cùng nhóm' }, note: { en: 'AI20K Build Phase', vi: 'AI20K Build Phase' } },
-  { id: 'P4.internship.vinrobotics', name: { en: 'Intern VinRobotics', vi: 'Intern VinRobotics' }, note: { en: 'Robotics, Vingroup', vi: 'Robotics, Vingroup' } },
-  { id: 'P4.internship.phenikaax', name: { en: 'Intern at PhenikaaX', vi: 'Thực tập ở PhenikaaX' }, note: { en: 'May – Jun 2025', vi: '05 – 06/2025' } },
-  { id: 'P4.internship.ai-studio', name: { en: 'Intern at AI-Studio', vi: 'Thực tập ở AI-Studio' }, note: { en: 'Aug 2023 – Jul 2024', vi: '08/2023 – 07/2024' } },
+  { id: 'P4.ai20k.class', name: { en: 'AI20K class', vi: 'Lớp học AI20K', ja: 'AI20Kの授業' }, note: { en: 'VinUniversity, 2026', vi: 'VinUniversity, 2026', ja: 'VinUniversity、2026年' } },
+  { id: 'P4.ai20k.team', name: { en: 'Building with the team', vi: 'Làm sản phẩm cùng nhóm', ja: 'チームで開発' }, note: { en: 'AI20K Build Phase', vi: 'AI20K Build Phase', ja: 'AI20K Build Phase' } },
+  { id: 'P4.internship.vinrobotics', name: { en: 'Intern VinRobotics', vi: 'Intern VinRobotics', ja: 'VinRoboticsでインターン' }, note: { en: 'Robotics, Vingroup', vi: 'Robotics, Vingroup', ja: 'ロボティクス、Vingroup' } },
+  { id: 'P4.internship.phenikaax', name: { en: 'Intern at PhenikaaX', vi: 'Thực tập ở PhenikaaX', ja: 'PhenikaaXでインターン' }, note: { en: 'May – Jun 2025', vi: '05 – 06/2025', ja: '2025年5月〜6月' } },
+  { id: 'P4.internship.ai-studio', name: { en: 'Intern at AI-Studio', vi: 'Thực tập ở AI-Studio', ja: 'AI-Studioでインターン' }, note: { en: 'Aug 2023 – Jul 2024', vi: '08/2023 – 07/2024', ja: '2023年8月〜2024年7月' } },
   { id: 'P8.experience-1' }, { id: 'P8.experience-2' }, { id: 'P8.experience-3' },
 ]
 // Where each photo comes to rest: [x %, y %, tilt].

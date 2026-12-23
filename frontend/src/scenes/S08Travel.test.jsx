@@ -27,6 +27,16 @@ describe('S08Travel', () => {
     fireEvent.mouseEnter(screen.getByTestId('stamp-ha-giang'))
     expect(screen.getAllByTestId('travel-window')[0]).toHaveAttribute('data-active', 'true')
   })
+  it('opens an album with only the photos that are there', () => {
+    renderVi()
+    const count = { 'ha-giang': 3, 'tam-dao': 2, 'ta-xua': 4 }
+    for (const w of screen.getAllByTestId('travel-window')) {
+      fireEvent.click(within(w).getByRole('button', { name: /xem album/i, hidden: true }))
+      const box = screen.getByRole('dialog')
+      expect(within(box).getByText(`1 / ${count[w.dataset.id]}`)).toBeInTheDocument()
+      fireEvent.click(within(box).getByRole('button', { name: /đóng/i }))
+    }
+  })
   it('renders the experiences strip after the windows', () => {
     renderVi()
     const strip = screen.getByTestId('experiences')

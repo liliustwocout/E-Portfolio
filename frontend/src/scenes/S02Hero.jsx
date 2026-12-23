@@ -12,9 +12,9 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const COPY = {
-  start: { en: 'Start the journey', vi: 'Bắt đầu hành trình' },
-  cv: { en: 'Download CV', vi: 'Tải CV' },
-  cvSoon: { en: 'CV is being updated', vi: 'CV đang cập nhật' },
+  start: { en: 'Start the journey', vi: 'Bắt đầu hành trình', ja: '旅を始める' },
+  cv: { en: 'Download CV', vi: 'Tải CV', ja: '履歴書をダウンロード' },
+  cvSoon: { en: 'CV is being updated', vi: 'CV đang cập nhật', ja: '履歴書は更新中です' },
 }
 
 export default function S02Hero() {

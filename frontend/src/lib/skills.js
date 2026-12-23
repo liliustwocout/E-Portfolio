@@ -15,11 +15,11 @@ export const tunnelProgress = (frame) => frame / LAST
 export const insideAt = (frame) => rangeProgress(frame, INSIDE - 3, INSIDE + 2)
 
 // `read` = depth at which a niche is best seen, `size` = its width, `turn` = how far it faces the rails.
-// `trio` / `pair` / `lone` = heights of the niches when three, two or one share a wall (three are a bit smaller). Upright screens only see
-// the middle of the tunnel, so there everything sits closer to the rails and is read from further away.
+// `rows` = heights of the niches when a group fills one, two or three rows (three are a bit smaller); both walls share them.
+// Upright screens only see the middle of the tunnel, so there everything sits closer to the rails and is read from further away.
 export const WALLS = {
-  wide: { x: 0.86, trio: [-0.88, -0.44, 0], pair: [-0.66, -0.06], lone: [-0.36], size: 0.36, turn: 26, read: 3.4, fade: 0.9 },
-  tall: { x: 0.4, trio: [-1.44, -0.83, -0.22], pair: [-1.2, -0.34], lone: [-0.78], size: 0.48, turn: 16, read: 6, fade: 1.4 },
+  wide: { x: 0.86, rows: [[-0.36], [-0.66, -0.06], [-0.88, -0.44, 0]], size: 0.36, turn: 26, read: 3.4, fade: 0.9 },
+  tall: { x: 0.4, rows: [[-0.78], [-1.2, -0.34], [-1.44, -0.83, -0.22]], size: 0.48, turn: 16, read: 6, fade: 1.4 },
 }
 const BEST = 0.6 // share of a group's stretch at which its niches are best seen
 const EDGE = 3 // frames a whole group takes to come out of the dark, or to go
@@ -32,15 +32,14 @@ export function groupSpans(groups) {
   return weight.map((w) => { const from = at; at += w * unit; return { from, to: at } })
 }
 
-// Half the group on one wall, the rest opposite; the fuller side swaps with every group.
+// Rows across the tunnel, read like a page: left wall, right wall, then the row below.
 export function mountSkills(groups, wall) {
   const spans = groupSpans(groups)
   return groups.flatMap((g, group) => {
-    const { from, to } = spans[group], near = group % 2 ? 1 : -1, first = Math.ceil(g.items.length / 2)
+    const { from, to } = spans[group], heights = wall.rows[Math.ceil(g.items.length / 2) - 1]
     return g.items.map((skill, i) => {
-      const side = i < first ? near : -near, count = i < first ? first : g.items.length - first
-      const heights = [wall.lone, wall.pair, wall.trio][count - 1]
-      return { skill, group, side, x: side * wall.x, y: heights[i < first ? i : i - first], scale: first > 2 ? 0.84 : 1, from, to, frame: from + (to - from) * BEST }
+      const side = i % 2 ? 1 : -1
+      return { skill, group, side, x: side * wall.x, y: heights[i >> 1], scale: heights.length > 2 ? 0.84 : 1, from, to, frame: from + (to - from) * BEST }
     })
   })
 }

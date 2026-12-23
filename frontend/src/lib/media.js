@@ -16,6 +16,7 @@ function shape(slot, overrides) {
     folder: slot.folder,
     count: slot.count,
     zoom: slot.zoom,
+    scroll: slot.scroll,
     isPlaceholder: false,
     ...overrides,
   }
@@ -31,7 +32,7 @@ export function resolveMedia(id, slots = DEFAULT_SLOTS) {
     return {
       id, kind: 'image', status: 'placeholder', src: null, poster: null, aspect: '16/9',
       alt: { en: id, vi: id },
-      need: { en: `Unknown media slot "${id}"`, vi: `Không có ô media "${id}"` },
+      need: { en: `Unknown media slot "${id}"`, vi: `Không có ô media "${id}"`, ja: `メディア枠「${id}」が見つかりません` },
       spec: '', folder: null, isPlaceholder: true,
     }
   }

@@ -5,17 +5,19 @@
       "kind": "image",
       "group": "P1",
       "scene": "S03",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P1/portrait-592.webp",
       "poster": null,
       "aspect": "4/5",
       "alt": {
-        "en": "Clear portrait, simple background, natural light",
-        "vi": "Ảnh chân dung rõ mặt, nền đơn giản, ánh sáng tự nhiên"
+        "en": "Thành Đạt taking a mirror selfie, in glasses and a beige shirt",
+        "vi": "Thành Đạt đeo kính, mặc sơ mi be, chụp ảnh qua gương",
+        "ja": "眼鏡にベージュのシャツ姿で、鏡越しに自撮りするThành Đạt"
       },
       "need": {
         "vi": "Ảnh chân dung rõ mặt, nền đơn giản, ánh sáng tự nhiên",
-        "en": "Clear portrait, simple background, natural light"
+        "en": "Clear portrait, simple background, natural light",
+        "ja": "顔がはっきり写ったポートレート、シンプルな背景、自然光"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "01-chan-dung",
@@ -32,11 +34,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Second portrait (backup, OG image)",
-        "vi": "Ảnh chân dung thứ hai (dự phòng, ảnh OG)"
+        "vi": "Ảnh chân dung thứ hai (dự phòng, ảnh OG)",
+        "ja": "2枚目のポートレート（予備、OG画像）"
       },
       "need": {
         "vi": "Ảnh chân dung thứ hai (dự phòng, ảnh OG)",
-        "en": "Second portrait (backup, OG image)"
+        "en": "Second portrait (backup, OG image)",
+        "ja": "2枚目のポートレート（予備、OG画像）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "01-chan-dung",
@@ -53,11 +57,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Full-body photo (chibi reference only)",
-        "vi": "Ảnh toàn thân (chỉ làm tham chiếu chibi 3D)"
+        "vi": "Ảnh toàn thân (chỉ làm tham chiếu chibi 3D)",
+        "ja": "全身写真（ちびキャラの参考用）"
       },
       "need": {
         "vi": "Ảnh toàn thân (chỉ làm tham chiếu chibi 3D)",
-        "en": "Full-body photo (chibi reference only)"
+        "en": "Full-body photo (chibi reference only)",
+        "ja": "全身写真（ちびキャラの参考用）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "01-chan-dung",
@@ -74,11 +80,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Side photo (chibi reference)",
-        "vi": "Ảnh nghiêng (tham chiếu chibi)"
+        "vi": "Ảnh nghiêng (tham chiếu chibi)",
+        "ja": "横向きの写真（ちびキャラの参考用）"
       },
       "need": {
         "vi": "Ảnh nghiêng (tham chiếu chibi)",
-        "en": "Side photo (chibi reference)"
+        "en": "Side photo (chibi reference)",
+        "ja": "横向きの写真（ちびキャラの参考用）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "01-chan-dung",
@@ -95,11 +103,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Back photo (chibi reference)",
-        "vi": "Ảnh sau lưng (tham chiếu chibi)"
+        "vi": "Ảnh sau lưng (tham chiếu chibi)",
+        "ja": "後ろ姿の写真（ちびキャラの参考用）"
       },
       "need": {
         "vi": "Ảnh sau lưng (tham chiếu chibi)",
-        "en": "Back photo (chibi reference)"
+        "en": "Back photo (chibi reference)",
+        "ja": "後ろ姿の写真（ちびキャラの参考用）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "01-chan-dung",
@@ -116,11 +126,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Top 4 PSI 2026: award or event photo",
-        "vi": "Top 4 PSI 2026: ảnh nhận giải / sự kiện"
+        "vi": "Top 4 PSI 2026: ảnh nhận giải / sự kiện",
+        "ja": "トップ4 PSI 2026：受賞・イベントの写真"
       },
       "need": {
         "vi": "Top 4 PSI 2026: ảnh nhận giải / sự kiện",
-        "en": "Top 4 PSI 2026: award or event photo"
+        "en": "Top 4 PSI 2026: award or event photo",
+        "ja": "トップ4 PSI 2026：受賞・イベントの写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -137,11 +149,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Top 4 PSI 2026: certificate scan",
-        "vi": "Top 4 PSI 2026: scan giấy chứng nhận / quyết định"
+        "vi": "Top 4 PSI 2026: scan giấy chứng nhận / quyết định",
+        "ja": "トップ4 PSI 2026：賞状のスキャン"
       },
       "need": {
         "vi": "Top 4 PSI 2026: scan giấy chứng nhận / quyết định",
-        "en": "Top 4 PSI 2026: certificate scan"
+        "en": "Top 4 PSI 2026: certificate scan",
+        "ja": "トップ4 PSI 2026：賞状のスキャン"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "02-giai-thuong",
@@ -158,11 +172,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Top 20 AIoT · Innoworks 2026: award or event photo",
-        "vi": "Top 20 AIoT · Innoworks 2026: ảnh nhận giải / sự kiện"
+        "vi": "Top 20 AIoT · Innoworks 2026: ảnh nhận giải / sự kiện",
+        "ja": "トップ20 AIoT · Innoworks 2026：受賞・イベントの写真"
       },
       "need": {
         "vi": "Top 20 AIoT · Innoworks 2026: ảnh nhận giải / sự kiện",
-        "en": "Top 20 AIoT · Innoworks 2026: award or event photo"
+        "en": "Top 20 AIoT · Innoworks 2026: award or event photo",
+        "ja": "トップ20 AIoT · Innoworks 2026：受賞・イベントの写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -173,19 +189,21 @@
       "kind": "image",
       "group": "P2",
       "scene": "S06",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P2/innoworks-2026-cert-1400.webp",
       "poster": null,
-      "aspect": "4/5",
+      "aspect": "1400/990",
       "alt": {
-        "en": "Top 20 AIoT · Innoworks 2026: certificate scan",
-        "vi": "Top 20 AIoT · Innoworks 2026: scan giấy chứng nhận / quyết định"
+        "en": "Certificate: Top 20 Finalist, AIoT Developer InnoWorks 2026, team TaskForce141",
+        "vi": "Giấy chứng nhận Top 20 AIoT Developer InnoWorks 2026, đội TaskForce141",
+        "ja": "AIoT Developer InnoWorks 2026 トップ20の賞状、チームTaskForce141"
       },
       "need": {
-        "vi": "Top 20 AIoT · Innoworks 2026: scan giấy chứng nhận / quyết định",
-        "en": "Top 20 AIoT · Innoworks 2026: certificate scan"
+        "en": "Certificate: Top 20 Finalist, AIoT Developer InnoWorks 2026, team TaskForce141",
+        "vi": "Giấy chứng nhận Top 20 AIoT Developer InnoWorks 2026, đội TaskForce141",
+        "ja": "AIoT Developer InnoWorks 2026 トップ20の賞状、チームTaskForce141"
       },
-      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "02-giai-thuong",
       "fallback": null
     },
@@ -200,11 +218,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "NCKH cấp trường 2026: award or event photo",
-        "vi": "NCKH cấp trường 2026: ảnh nhận giải / sự kiện"
+        "vi": "NCKH cấp trường 2026: ảnh nhận giải / sự kiện",
+        "ja": "学生研究 2026：受賞・イベントの写真"
       },
       "need": {
         "vi": "NCKH cấp trường 2026: ảnh nhận giải / sự kiện",
-        "en": "NCKH cấp trường 2026: award or event photo"
+        "en": "NCKH cấp trường 2026: award or event photo",
+        "ja": "学生研究 2026：受賞・イベントの写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -221,11 +241,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "NCKH cấp trường 2026: certificate scan",
-        "vi": "NCKH cấp trường 2026: scan giấy chứng nhận / quyết định"
+        "vi": "NCKH cấp trường 2026: scan giấy chứng nhận / quyết định",
+        "ja": "学生研究 2026：賞状のスキャン"
       },
       "need": {
         "vi": "NCKH cấp trường 2026: scan giấy chứng nhận / quyết định",
-        "en": "NCKH cấp trường 2026: certificate scan"
+        "en": "NCKH cấp trường 2026: certificate scan",
+        "ja": "学生研究 2026：賞状のスキャン"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "02-giai-thuong",
@@ -242,11 +264,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Học bổng 2024: award or event photo",
-        "vi": "Học bổng 2024: ảnh nhận giải / sự kiện"
+        "vi": "Học bổng 2024: ảnh nhận giải / sự kiện",
+        "ja": "奨学金 2024：受賞・イベントの写真"
       },
       "need": {
         "vi": "Học bổng 2024: ảnh nhận giải / sự kiện",
-        "en": "Học bổng 2024: award or event photo"
+        "en": "Học bổng 2024: award or event photo",
+        "ja": "奨学金 2024：受賞・イベントの写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -263,11 +287,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Học bổng 2024: certificate scan",
-        "vi": "Học bổng 2024: scan giấy chứng nhận / quyết định"
+        "vi": "Học bổng 2024: scan giấy chứng nhận / quyết định",
+        "ja": "奨学金 2024：賞状のスキャン"
       },
       "need": {
         "vi": "Học bổng 2024: scan giấy chứng nhận / quyết định",
-        "en": "Học bổng 2024: certificate scan"
+        "en": "Học bổng 2024: certificate scan",
+        "ja": "奨学金 2024：賞状のスキャン"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "02-giai-thuong",
@@ -284,11 +310,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Học bổng 2025: award or event photo",
-        "vi": "Học bổng 2025: ảnh nhận giải / sự kiện"
+        "vi": "Học bổng 2025: ảnh nhận giải / sự kiện",
+        "ja": "奨学金 2025：受賞・イベントの写真"
       },
       "need": {
         "vi": "Học bổng 2025: ảnh nhận giải / sự kiện",
-        "en": "Học bổng 2025: award or event photo"
+        "en": "Học bổng 2025: award or event photo",
+        "ja": "奨学金 2025：受賞・イベントの写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -305,11 +333,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Học bổng 2025: certificate scan",
-        "vi": "Học bổng 2025: scan giấy chứng nhận / quyết định"
+        "vi": "Học bổng 2025: scan giấy chứng nhận / quyết định",
+        "ja": "奨学金 2025：賞状のスキャン"
       },
       "need": {
         "vi": "Học bổng 2025: scan giấy chứng nhận / quyết định",
-        "en": "Học bổng 2025: certificate scan"
+        "en": "Học bổng 2025: certificate scan",
+        "ja": "奨学金 2025：賞状のスキャン"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "02-giai-thuong",
@@ -326,11 +356,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Top 4 PSI 2026: team photo",
-        "vi": "Top 4 PSI 2026: ảnh team"
+        "vi": "Top 4 PSI 2026: ảnh team",
+        "ja": "トップ4 PSI 2026：チーム写真"
       },
       "need": {
         "vi": "Top 4 PSI 2026: ảnh team",
-        "en": "Top 4 PSI 2026: team photo"
+        "en": "Top 4 PSI 2026: team photo",
+        "ja": "トップ4 PSI 2026：チーム写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -347,11 +379,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Top 4 PSI 2026: pitching clip",
-        "vi": "Top 4 PSI 2026: clip lúc pitching"
+        "vi": "Top 4 PSI 2026: clip lúc pitching",
+        "ja": "トップ4 PSI 2026：ピッチの動画"
       },
       "need": {
         "vi": "Top 4 PSI 2026: clip lúc pitching",
-        "en": "Top 4 PSI 2026: pitching clip"
+        "en": "Top 4 PSI 2026: pitching clip",
+        "ja": "トップ4 PSI 2026：ピッチの動画"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "02-giai-thuong",
@@ -368,11 +402,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Innoworks: demo booth / device",
-        "vi": "Innoworks: ảnh gian demo / thiết bị"
+        "vi": "Innoworks: ảnh gian demo / thiết bị",
+        "ja": "Innoworks：デモブース / 装置"
       },
       "need": {
         "vi": "Innoworks: ảnh gian demo / thiết bị",
-        "en": "Innoworks: demo booth / device"
+        "en": "Innoworks: demo booth / device",
+        "ja": "Innoworks：デモブース / 装置"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -389,11 +425,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Research: defense / sensor rig",
-        "vi": "NCKH: ảnh bảo vệ / bộ thiết bị đo"
+        "vi": "NCKH: ảnh bảo vệ / bộ thiết bị đo",
+        "ja": "学生研究：発表 / センサー装置"
       },
       "need": {
         "vi": "NCKH: ảnh bảo vệ / bộ thiết bị đo",
-        "en": "Research: defense / sensor rig"
+        "en": "Research: defense / sensor rig",
+        "ja": "学生研究：発表 / センサー装置"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "02-giai-thuong",
@@ -404,19 +442,21 @@
       "kind": "image",
       "group": "P3",
       "scene": "S06",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P3/jlpt-n3-1000.webp",
       "poster": null,
-      "aspect": "4/3",
+      "aspect": "1000/1414",
       "alt": {
-        "en": "JLPT N3: PDF/image or verification link",
-        "vi": "JLPT N3: file PDF/ảnh hoặc link xác thực (Credly…)"
+        "en": "JLPT N3 certificate, private details covered",
+        "vi": "Bằng JLPT N3, đã che thông tin riêng",
+        "ja": "JLPT N3の認定書（個人情報は非表示）"
       },
       "need": {
-        "vi": "JLPT N3: file PDF/ảnh hoặc link xác thực (Credly…)",
-        "en": "JLPT N3: PDF/image or verification link"
+        "en": "JLPT N3 certificate, private details covered",
+        "vi": "Bằng JLPT N3, đã che thông tin riêng",
+        "ja": "JLPT N3の認定書（個人情報は非表示）"
       },
-      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "03-chung-chi",
       "fallback": null
     },
@@ -425,19 +465,21 @@
       "kind": "image",
       "group": "P3",
       "scene": "S06",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P3/toeic-705-1600.webp",
       "poster": null,
-      "aspect": "4/3",
+      "aspect": "1600/850",
       "alt": {
-        "en": "TOEIC 705: PDF/image or verification link",
-        "vi": "TOEIC 705: file PDF/ảnh hoặc link xác thực (Credly…)"
+        "en": "TOEIC certificate: 705, listening 375, reading 330; private details covered",
+        "vi": "Bằng TOEIC: 705 điểm, nghe 375, đọc 330; đã che thông tin riêng",
+        "ja": "TOEICのスコア証明書：705点（リスニング375、リーディング330）。個人情報は非表示"
       },
       "need": {
-        "vi": "TOEIC 705: file PDF/ảnh hoặc link xác thực (Credly…)",
-        "en": "TOEIC 705: PDF/image or verification link"
+        "en": "TOEIC certificate: 705, listening 375, reading 330; private details covered",
+        "vi": "Bằng TOEIC: 705 điểm, nghe 375, đọc 330; đã che thông tin riêng",
+        "ja": "TOEICのスコア証明書：705点（リスニング375、リーディング330）。個人情報は非表示"
       },
-      "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "03-chung-chi",
       "fallback": null
     },
@@ -452,11 +494,13 @@
       "aspect": "4/3",
       "alt": {
         "en": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): PDF/image or verification link",
-        "vi": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): file PDF/ảnh hoặc link xác thực (Credly…)"
+        "vi": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): file PDF/ảnh hoặc link xác thực (Credly…)",
+        "ja": "AWS 認定・修了証（Academy Graduate、Cloud Technical Essentials、Architecting Solutions）：PDF・画像、または認証リンク"
       },
       "need": {
         "vi": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): file PDF/ảnh hoặc link xác thực (Credly…)",
-        "en": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): PDF/image or verification link"
+        "en": "Chứng chỉ AWS (Academy Graduate, Cloud Technical Essentials, Architecting Solutions): PDF/image or verification link",
+        "ja": "AWS 認定・修了証（Academy Graduate、Cloud Technical Essentials、Architecting Solutions）：PDF・画像、または認証リンク"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "03-chung-chi",
@@ -473,11 +517,13 @@
       "aspect": "4/3",
       "alt": {
         "en": "Google · The Bits and Bytes of Computer Networking: PDF/image or verification link",
-        "vi": "Google · The Bits and Bytes of Computer Networking: file PDF/ảnh hoặc link xác thực (Credly…)"
+        "vi": "Google · The Bits and Bytes of Computer Networking: file PDF/ảnh hoặc link xác thực (Credly…)",
+        "ja": "Google · The Bits and Bytes of Computer Networking：PDF・画像、または認証リンク"
       },
       "need": {
         "vi": "Google · The Bits and Bytes of Computer Networking: file PDF/ảnh hoặc link xác thực (Credly…)",
-        "en": "Google · The Bits and Bytes of Computer Networking: PDF/image or verification link"
+        "en": "Google · The Bits and Bytes of Computer Networking: PDF/image or verification link",
+        "ja": "Google · The Bits and Bytes of Computer Networking：PDF・画像、または認証リンク"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "03-chung-chi",
@@ -494,11 +540,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "AI20K VinUni: class photo",
-        "vi": "AI20K VinUni: ảnh lớp"
+        "vi": "AI20K VinUni: ảnh lớp",
+        "ja": "AI20K VinUni：クラス写真"
       },
       "need": {
         "vi": "AI20K VinUni: ảnh lớp",
-        "en": "AI20K VinUni: class photo"
+        "en": "AI20K VinUni: class photo",
+        "ja": "AI20K VinUni：クラス写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -515,11 +563,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "AI20K: P-020 team photo",
-        "vi": "AI20K: ảnh team P-020"
+        "vi": "AI20K: ảnh team P-020",
+        "ja": "AI20K：P-020チーム写真"
       },
       "need": {
         "vi": "AI20K: ảnh team P-020",
-        "en": "AI20K: P-020 team photo"
+        "en": "AI20K: P-020 team photo",
+        "ja": "AI20K：P-020チーム写真"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -536,11 +586,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "AI20K: Demo Day",
-        "vi": "AI20K: Demo Day"
+        "vi": "AI20K: Demo Day",
+        "ja": "AI20K：Demo Day"
       },
       "need": {
         "vi": "AI20K: Demo Day",
-        "en": "AI20K: Demo Day"
+        "en": "AI20K: Demo Day",
+        "ja": "AI20K：Demo Day"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -557,11 +609,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "VinRobotics internship (if allowed)",
-        "vi": "Thực tập VinRobotics (nếu được phép đăng)"
+        "vi": "Thực tập VinRobotics (nếu được phép đăng)",
+        "ja": "VinRoboticsのインターン（掲載許可がある場合）"
       },
       "need": {
         "vi": "Thực tập VinRobotics (nếu được phép đăng)",
-        "en": "VinRobotics internship (if allowed)"
+        "en": "VinRobotics internship (if allowed)",
+        "ja": "VinRoboticsのインターン（掲載許可がある場合）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -578,11 +632,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "PhenikaaX internship (if allowed)",
-        "vi": "Thực tập PhenikaaX (nếu được phép đăng)"
+        "vi": "Thực tập PhenikaaX (nếu được phép đăng)",
+        "ja": "PhenikaaXのインターン（掲載許可がある場合）"
       },
       "need": {
         "vi": "Thực tập PhenikaaX (nếu được phép đăng)",
-        "en": "PhenikaaX internship (if allowed)"
+        "en": "PhenikaaX internship (if allowed)",
+        "ja": "PhenikaaXのインターン（掲載許可がある場合）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -599,11 +655,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "AI-Studio internship (if allowed)",
-        "vi": "Thực tập AI-Studio (nếu được phép đăng)"
+        "vi": "Thực tập AI-Studio (nếu được phép đăng)",
+        "ja": "AI-Studioのインターン（掲載許可がある場合）"
       },
       "need": {
         "vi": "Thực tập AI-Studio (nếu được phép đăng)",
-        "en": "AI-Studio internship (if allowed)"
+        "en": "AI-Studio internship (if allowed)",
+        "ja": "AI-Studioのインターン（掲載許可がある場合）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "04-su-kien",
@@ -620,11 +678,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "AI20K Demo Day: 5–15 s clip",
-        "vi": "AI20K Demo Day: clip 5–15 s"
+        "vi": "AI20K Demo Day: clip 5–15 s",
+        "ja": "AI20K Demo Day：5〜15秒の動画"
       },
       "need": {
         "vi": "AI20K Demo Day: clip 5–15 s",
-        "en": "AI20K Demo Day: 5–15 s clip"
+        "en": "AI20K Demo Day: 5–15 s clip",
+        "ja": "AI20K Demo Day：5〜15秒の動画"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "04-su-kien",
@@ -635,19 +695,44 @@
       "kind": "video",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
-      "poster": "P5.smartbilliard.shot-1",
+      "status": "final",
+      "src": "/media/video/smartbilliard-intro.mp4",
+      "poster": "P5.smartbilliard.intro-poster",
       "aspect": "16/9",
       "alt": {
-        "en": "smartbilliard: demo clip",
-        "vi": "smartbilliard: clip camera bàn bi-a có khung nhận diện vẽ đè"
+        "en": "SmartBilliard intro film, 81 seconds, Vietnamese voice-over",
+        "vi": "Phim giới thiệu SmartBilliard, 81 giây, có lời đọc",
+        "ja": "SmartBilliardの紹介動画（81秒、ベトナム語ナレーション）"
       },
       "need": {
-        "vi": "smartbilliard: clip camera bàn bi-a có khung nhận diện vẽ đè",
-        "en": "smartbilliard: demo clip"
+        "en": "SmartBilliard intro film, 81 seconds, Vietnamese voice-over",
+        "vi": "Phim giới thiệu SmartBilliard, 81 giây, có lời đọc",
+        "ja": "SmartBilliardの紹介動画（81秒、ベトナム語ナレーション）"
       },
-      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.intro-poster",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/video/smartbilliard-intro-poster.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "SmartBilliard logo from the intro film",
+        "vi": "Logo SmartBilliard trong phim giới thiệu",
+        "ja": "紹介動画のSmartBilliardロゴ"
+      },
+      "need": {
+        "en": "SmartBilliard logo from the intro film",
+        "vi": "Logo SmartBilliard trong phim giới thiệu",
+        "ja": "紹介動画のSmartBilliardロゴ"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/smartbilliard",
       "fallback": null
     },
@@ -656,40 +741,44 @@
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-dashboard-1600.webp",
       "poster": null,
       "aspect": "16/9",
       "alt": {
-        "en": "smartbilliard: screenshot 1",
-        "vi": "smartbilliard: ảnh chụp màn hình 1"
+        "en": "Owner dashboard: every table, its clock and its bill (sample data)",
+        "vi": "Màn hình chủ quán: từng bàn, giờ chơi và tiền (dữ liệu mẫu)",
+        "ja": "オーナー画面：各台のプレー時間と料金（サンプルデータ）"
       },
       "need": {
-        "vi": "smartbilliard: ảnh chụp màn hình 1",
-        "en": "smartbilliard: screenshot 1"
+        "en": "Owner dashboard: every table, its clock and its bill (sample data)",
+        "vi": "Màn hình chủ quán: từng bàn, giờ chơi và tiền (dữ liệu mẫu)",
+        "ja": "オーナー画面：各台のプレー時間と料金（サンプルデータ）"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/smartbilliard",
-      "fallback": "G13.smartbilliard"
+      "fallback": null
     },
     {
       "id": "P5.smartbilliard.shot-2",
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-reports-1600.webp",
       "poster": null,
       "aspect": "16/9",
       "alt": {
-        "en": "smartbilliard: screenshot 2",
-        "vi": "smartbilliard: ảnh chụp màn hình 2"
+        "en": "Revenue report for 30 days (sample data)",
+        "vi": "Báo cáo doanh thu 30 ngày (dữ liệu mẫu)",
+        "ja": "30日間の売上レポート（サンプルデータ）"
       },
       "need": {
-        "vi": "smartbilliard: ảnh chụp màn hình 2",
-        "en": "smartbilliard: screenshot 2"
+        "en": "Revenue report for 30 days (sample data)",
+        "vi": "Báo cáo doanh thu 30 ngày (dữ liệu mẫu)",
+        "ja": "30日間の売上レポート（サンプルデータ）"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/smartbilliard",
       "fallback": null
     },
@@ -698,19 +787,328 @@
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-app-home-640.webp",
+      "poster": null,
+      "aspect": "640/1385",
+      "alt": {
+        "en": "Player app: points, streak and vouchers (sample data)",
+        "vi": "App người chơi: điểm, chuỗi ngày và voucher (dữ liệu mẫu)",
+        "ja": "プレーヤー用アプリ：ポイント、連続来店、クーポン（サンプルデータ）"
+      },
+      "need": {
+        "en": "Player app: points, streak and vouchers (sample data)",
+        "vi": "App người chơi: điểm, chuỗi ngày và voucher (dữ liệu mẫu)",
+        "ja": "プレーヤー用アプリ：ポイント、連続来店、クーポン（サンプルデータ）"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.shot-4",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-app-spin-640.webp",
+      "poster": null,
+      "aspect": "640/1385",
+      "alt": {
+        "en": "Player app: lucky wheel",
+        "vi": "App người chơi: vòng quay may mắn",
+        "ja": "プレーヤー用アプリ：ラッキールーレット"
+      },
+      "need": {
+        "en": "Player app: lucky wheel",
+        "vi": "App người chơi: vòng quay may mắn",
+        "ja": "プレーヤー用アプリ：ラッキールーレット"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.shot-5",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-app-rank-640.webp",
+      "poster": null,
+      "aspect": "640/1385",
+      "alt": {
+        "en": "Player app: Elo ranking (sample data)",
+        "vi": "App người chơi: bảng xếp hạng Elo (dữ liệu mẫu)",
+        "ja": "プレーヤー用アプリ：Eloランキング（サンプルデータ）"
+      },
+      "need": {
+        "en": "Player app: Elo ranking (sample data)",
+        "vi": "App người chơi: bảng xếp hạng Elo (dữ liệu mẫu)",
+        "ja": "プレーヤー用アプリ：Eloランキング（サンプルデータ）"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.event-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-event-booth-1600.webp",
+      "poster": null,
+      "aspect": "1600/1066",
+      "alt": {
+        "en": "The SmartBilliard team at its booth at the Phenikaa startup contest",
+        "vi": "Đội SmartBilliard bên gian hàng ở cuộc thi khởi nghiệp Phenikaa",
+        "ja": "フェニカア大学の起業コンテストで、ブースに立つSmartBilliardチーム"
+      },
+      "need": {
+        "en": "The SmartBilliard team at its booth at the Phenikaa startup contest",
+        "vi": "Đội SmartBilliard bên gian hàng ở cuộc thi khởi nghiệp Phenikaa",
+        "ja": "フェニカア大学の起業コンテストで、ブースに立つSmartBilliardチーム"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.event-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-event-stage-1600.webp",
+      "poster": null,
+      "aspect": "1600/1066",
+      "alt": {
+        "en": "On the red carpet at the semi-final, SmartBilliard catalogues in hand",
+        "vi": "Trên thảm đỏ vòng bán kết, tay cầm catalogue SmartBilliard",
+        "ja": "準決勝のレッドカーペットで、SmartBilliardのカタログを手に"
+      },
+      "need": {
+        "en": "On the red carpet at the semi-final, SmartBilliard catalogues in hand",
+        "vi": "Trên thảm đỏ vòng bán kết, tay cầm catalogue SmartBilliard",
+        "ja": "準決勝のレッドカーペットで、SmartBilliardのカタログを手に"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null
+    },
+    {
+      "id": "P5.smartbilliard.standee-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-standee-product-1200.webp",
+      "poster": null,
+      "aspect": "1200/2698",
+      "alt": {
+        "en": "Standee: the problem, the solution and the market",
+        "vi": "Standee: vấn đề, giải pháp và thị trường",
+        "ja": "スタンドバナー：課題、解決策、市場"
+      },
+      "need": {
+        "en": "Standee: the problem, the solution and the market",
+        "vi": "Standee: vấn đề, giải pháp và thị trường",
+        "ja": "スタンドバナー：課題、解決策、市場"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.standee-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-standee-business-1200.webp",
+      "poster": null,
+      "aspect": "1200/2700",
+      "alt": {
+        "en": "Standee: business and marketing plan",
+        "vi": "Standee: kế hoạch kinh doanh và marketing",
+        "ja": "スタンドバナー：事業・マーケティング計画"
+      },
+      "need": {
+        "en": "Standee: business and marketing plan",
+        "vi": "Standee: kế hoạch kinh doanh và marketing",
+        "ja": "スタンドバナー：事業・マーケティング計画"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-1-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 1: cover",
+        "vi": "Catalogue, trang 1: bìa",
+        "ja": "カタログ 1ページ：表紙"
+      },
+      "need": {
+        "en": "Catalogue, page 1: cover",
+        "vi": "Catalogue, trang 1: bìa",
+        "ja": "カタログ 1ページ：表紙"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-2-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 2: what goes wrong in a billiard hall",
+        "vi": "Catalogue, trang 2: hiện trạng của chủ quán",
+        "ja": "カタログ 2ページ：ビリヤード場の悩み"
+      },
+      "need": {
+        "en": "Catalogue, page 2: what goes wrong in a billiard hall",
+        "vi": "Catalogue, trang 2: hiện trạng của chủ quán",
+        "ja": "カタログ 2ページ：ビリヤード場の悩み"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-3",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-3-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 3: AI checks, the owner decides",
+        "vi": "Catalogue, trang 3: AI đối soát, chủ quán quyết định",
+        "ja": "カタログ 3ページ：AIが照合し、オーナーが判断"
+      },
+      "need": {
+        "en": "Catalogue, page 3: AI checks, the owner decides",
+        "vi": "Catalogue, trang 3: AI đối soát, chủ quán quyết định",
+        "ja": "カタログ 3ページ：AIが照合し、オーナーが判断"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-4",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-4-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 4: the whole hall on one screen",
+        "vi": "Catalogue, trang 4: cả quán trên một màn hình",
+        "ja": "カタログ 4ページ：お店全体を一つの画面で"
+      },
+      "need": {
+        "en": "Catalogue, page 4: the whole hall on one screen",
+        "vi": "Catalogue, trang 4: cả quán trên một màn hình",
+        "ja": "カタログ 4ページ：お店全体を一つの画面で"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-5",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-5-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 5: reasons for regulars to come back",
+        "vi": "Catalogue, trang 5: lý do để khách quen quay lại",
+        "ja": "カタログ 5ページ：常連がまた来たくなる理由"
+      },
+      "need": {
+        "en": "Catalogue, page 5: reasons for regulars to come back",
+        "vi": "Catalogue, trang 5: lý do để khách quen quay lại",
+        "ja": "カタログ 5ページ：常連がまた来たくなる理由"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.catalogue-6",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/smartbilliard-catalogue-6-1100.webp",
+      "poster": null,
+      "aspect": "1100/1554",
+      "alt": {
+        "en": "Catalogue, page 6: QR matches and rankings",
+        "vi": "Catalogue, trang 6: thi đấu QR và bảng xếp hạng",
+        "ja": "カタログ 6ページ：QR対戦とランキング"
+      },
+      "need": {
+        "en": "Catalogue, page 6: QR matches and rankings",
+        "vi": "Catalogue, trang 6: thi đấu QR và bảng xếp hạng",
+        "ja": "カタログ 6ページ：QR対戦とランキング"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/smartbilliard",
+      "fallback": null,
+      "scroll": true
+    },
+    {
+      "id": "P5.smartbilliard.table",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "generated",
+      "src": "/media/img/P5/smartbilliard-booth-2000.webp",
       "poster": null,
       "aspect": "16/9",
       "alt": {
-        "en": "smartbilliard: screenshot 3",
-        "vi": "smartbilliard: ảnh chụp màn hình 3"
+        "en": "Painting: the SmartBilliard display table with standees, laptop, event photos, catalogue and the cat mascot",
+        "vi": "Tranh: bàn trưng bày SmartBilliard có standee, laptop, ảnh sự kiện, catalogue và linh vật mèo",
+        "ja": "絵：スタンドバナー、ノートPC、イベント写真、カタログ、猫のマスコットが並ぶSmartBilliardの展示テーブル"
       },
       "need": {
-        "vi": "smartbilliard: ảnh chụp màn hình 3",
-        "en": "smartbilliard: screenshot 3"
+        "en": "Painting: the SmartBilliard display table with standees, laptop, event photos, catalogue and the cat mascot",
+        "vi": "Tranh: bàn trưng bày SmartBilliard có standee, laptop, ảnh sự kiện, catalogue và linh vật mèo",
+        "ja": "絵：スタンドバナー、ノートPC、イベント写真、カタログ、猫のマスコットが並ぶSmartBilliardの展示テーブル"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Tranh Gemini, ghép ảnh thật bằng booth_smartbilliard.py · Gemini painting, real pictures fitted by booth_smartbilliard.py",
       "folder": "05-du-an/smartbilliard",
       "fallback": null
     },
@@ -719,19 +1117,44 @@
       "kind": "video",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
-      "poster": "P5.estatesmart.shot-1",
+      "status": "final",
+      "src": "/media/video/estatesmart-intro.mp4",
+      "poster": "P5.estatesmart.intro-poster",
       "aspect": "16/9",
       "alt": {
-        "en": "estatesmart: demo clip",
-        "vi": "estatesmart: clip chat với agent ra top 3 kèm bản đồ"
+        "en": "EstateSmart intro film, 96 seconds, Vietnamese voice-over",
+        "vi": "Phim giới thiệu EstateSmart, 96 giây, có lời đọc",
+        "ja": "EstateSmartの紹介動画（96秒、ベトナム語ナレーション）"
       },
       "need": {
-        "vi": "estatesmart: clip chat với agent ra top 3 kèm bản đồ",
-        "en": "estatesmart: demo clip"
+        "en": "EstateSmart intro film, 96 seconds, Vietnamese voice-over",
+        "vi": "Phim giới thiệu EstateSmart, 96 giây, có lời đọc",
+        "ja": "EstateSmartの紹介動画（96秒、ベトナム語ナレーション）"
       },
-      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.intro-poster",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/video/estatesmart-intro-poster.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "Opening frame of the EstateSmart film",
+        "vi": "Khung mở đầu phim EstateSmart",
+        "ja": "EstateSmart紹介動画の冒頭"
+      },
+      "need": {
+        "en": "Opening frame of the EstateSmart film",
+        "vi": "Khung mở đầu phim EstateSmart",
+        "ja": "EstateSmart紹介動画の冒頭"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/estatesmart",
       "fallback": null
     },
@@ -740,40 +1163,44 @@
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-home-1600.webp",
       "poster": null,
-      "aspect": "16/9",
+      "aspect": "1600/704",
       "alt": {
-        "en": "estatesmart: screenshot 1",
-        "vi": "estatesmart: ảnh chụp màn hình 1"
+        "en": "Home page",
+        "vi": "Trang chủ",
+        "ja": "トップページ"
       },
       "need": {
-        "vi": "estatesmart: ảnh chụp màn hình 1",
-        "en": "estatesmart: screenshot 1"
+        "en": "Home page",
+        "vi": "Trang chủ",
+        "ja": "トップページ"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/estatesmart",
-      "fallback": "G13.estatesmart"
+      "fallback": null
     },
     {
       "id": "P5.estatesmart.shot-2",
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-top-3-1600.webp",
       "poster": null,
-      "aspect": "16/9",
+      "aspect": "1600/900",
       "alt": {
-        "en": "estatesmart: screenshot 2",
-        "vi": "estatesmart: ảnh chụp màn hình 2"
+        "en": "Chat on the left, the top 3 locations with their scores on the right",
+        "vi": "Bên trái là khung chat, bên phải là top 3 mặt bằng kèm điểm",
+        "ja": "左にチャット、右にスコアつきのおすすめ3か所"
       },
       "need": {
-        "vi": "estatesmart: ảnh chụp màn hình 2",
-        "en": "estatesmart: screenshot 2"
+        "en": "Chat on the left, the top 3 locations with their scores on the right",
+        "vi": "Bên trái là khung chat, bên phải là top 3 mặt bằng kèm điểm",
+        "ja": "左にチャット、右にスコアつきのおすすめ3か所"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/estatesmart",
       "fallback": null
     },
@@ -782,19 +1209,113 @@
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-map-1600.webp",
       "poster": null,
-      "aspect": "16/9",
+      "aspect": "1600/900",
       "alt": {
-        "en": "estatesmart: screenshot 3",
-        "vi": "estatesmart: ảnh chụp màn hình 3"
+        "en": "3D map around a location, with its strengths and risks",
+        "vi": "Bản đồ 3D quanh mặt bằng, kèm điểm mạnh và rủi ro",
+        "ja": "物件周辺の3Dマップと、強み・リスク"
       },
       "need": {
-        "vi": "estatesmart: ảnh chụp màn hình 3",
-        "en": "estatesmart: screenshot 3"
+        "en": "3D map around a location, with its strengths and risks",
+        "vi": "Bản đồ 3D quanh mặt bằng, kèm điểm mạnh và rủi ro",
+        "ja": "物件周辺の3Dマップと、強み・リスク"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.shot-4",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-report-1600.webp",
+      "poster": null,
+      "aspect": "1600/900",
+      "alt": {
+        "en": "Full report: score, 3D model and revenue forecast",
+        "vi": "Báo cáo đầy đủ: điểm phù hợp, mô hình 3D và dự báo doanh thu",
+        "ja": "詳細レポート：スコア、3Dモデル、売上予測"
+      },
+      "need": {
+        "en": "Full report: score, 3D model and revenue forecast",
+        "vi": "Báo cáo đầy đủ: điểm phù hợp, mô hình 3D và dự báo doanh thu",
+        "ja": "詳細レポート：スコア、3Dモデル、売上予測"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.shot-5",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-listing-1600.webp",
+      "poster": null,
+      "aspect": "1600/900",
+      "alt": {
+        "en": "Landlord page: posting a new location",
+        "vi": "Trang chủ nhà: đăng mặt bằng mới",
+        "ja": "貸主ページ：新しい物件の登録"
+      },
+      "need": {
+        "en": "Landlord page: posting a new location",
+        "vi": "Trang chủ nhà: đăng mặt bằng mới",
+        "ja": "貸主ページ：新しい物件の登録"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.daily-1",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-daily-hall-1000.webp",
+      "poster": null,
+      "aspect": "1000/1778",
+      "alt": {
+        "en": "A working day: a round hall full of laptops",
+        "vi": "Một ngày làm việc: hội trường tròn kín người và laptop",
+        "ja": "ある日の作業風景：ノートPCが並ぶ円形ホール"
+      },
+      "need": {
+        "en": "A working day: a round hall full of laptops",
+        "vi": "Một ngày làm việc: hội trường tròn kín người và laptop",
+        "ja": "ある日の作業風景：ノートPCが並ぶ円形ホール"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/estatesmart",
+      "fallback": null
+    },
+    {
+      "id": "P5.estatesmart.daily-2",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/estatesmart-daily-xp-1590.webp",
+      "poster": null,
+      "aspect": "1590/581",
+      "alt": {
+        "en": "XP leaderboard of the course: first of 681",
+        "vi": "Bảng xếp hạng XP của khoá: hạng 1 trên 681 học viên",
+        "ja": "コースのXPランキング：681人中1位"
+      },
+      "need": {
+        "en": "XP leaderboard of the course: first of 681",
+        "vi": "Bảng xếp hạng XP của khoá: hạng 1 trên 681 học viên",
+        "ja": "コースのXPランキング：681人中1位"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/estatesmart",
       "fallback": null
     },
@@ -803,19 +1324,21 @@
       "kind": "video",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
-      "poster": "P5.enose.shot-1",
+      "status": "final",
+      "src": "/media/video/enose-demo.mp4",
+      "poster": "P5.enose.demo-poster",
       "aspect": "16/9",
       "alt": {
-        "en": "enose: demo clip",
-        "vi": "enose: clip thiết bị chạy + dashboard"
+        "en": "Lab demo of the electronic nose: gas goes in, the dashboard names it. 47 seconds, no sound",
+        "vi": "Chạy thử mũi điện tử trong phòng lab: bơm khí vào, dashboard nhận ra khí. 47 giây, không tiếng",
+        "ja": "実験室での電子鼻のデモ：ガスを流すとダッシュボードが種類を判定。47秒、音声なし"
       },
       "need": {
-        "vi": "enose: clip thiết bị chạy + dashboard",
-        "en": "enose: demo clip"
+        "en": "Lab demo of the electronic nose: gas goes in, the dashboard names it. 47 seconds, no sound",
+        "vi": "Chạy thử mũi điện tử trong phòng lab: bơm khí vào, dashboard nhận ra khí. 47 giây, không tiếng",
+        "ja": "実験室での電子鼻のデモ：ガスを流すとダッシュボードが種類を判定。47秒、音声なし"
       },
-      "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/enose",
       "fallback": null
     },
@@ -830,11 +1353,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "enose: screenshot 1",
-        "vi": "enose: ảnh chụp màn hình 1"
+        "vi": "enose: ảnh chụp màn hình 1",
+        "ja": "enose：スクリーンショット1"
       },
       "need": {
         "vi": "enose: ảnh chụp màn hình 1",
-        "en": "enose: screenshot 1"
+        "en": "enose: screenshot 1",
+        "ja": "enose：スクリーンショット1"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/enose",
@@ -851,11 +1376,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "enose: screenshot 2",
-        "vi": "enose: ảnh chụp màn hình 2"
+        "vi": "enose: ảnh chụp màn hình 2",
+        "ja": "enose：スクリーンショット2"
       },
       "need": {
         "vi": "enose: ảnh chụp màn hình 2",
-        "en": "enose: screenshot 2"
+        "en": "enose: screenshot 2",
+        "ja": "enose：スクリーンショット2"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/enose",
@@ -872,11 +1399,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "enose: screenshot 3",
-        "vi": "enose: ảnh chụp màn hình 3"
+        "vi": "enose: ảnh chụp màn hình 3",
+        "ja": "enose：スクリーンショット3"
       },
       "need": {
         "vi": "enose: ảnh chụp màn hình 3",
-        "en": "enose: screenshot 3"
+        "en": "enose: screenshot 3",
+        "ja": "enose：スクリーンショット3"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/enose",
@@ -893,11 +1422,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "mas-lab: demo clip",
-        "vi": "mas-lab: clip đồ thị lan truyền"
+        "vi": "mas-lab: clip đồ thị lan truyền",
+        "ja": "mas-lab：デモ動画"
       },
       "need": {
         "vi": "mas-lab: clip đồ thị lan truyền",
-        "en": "mas-lab: demo clip"
+        "en": "mas-lab: demo clip",
+        "ja": "mas-lab：デモ動画"
       },
       "spec": "Quay màn hình 1920×1080, 10–20 s, con trỏ di chuyển chậm, không thông báo/tab cá nhân · Screen capture 1920×1080, 10–20 s, slow cursor, no personal tabs",
       "folder": "05-du-an/mas-lab",
@@ -914,11 +1445,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "mas-lab: screenshot 1",
-        "vi": "mas-lab: ảnh chụp màn hình 1"
+        "vi": "mas-lab: ảnh chụp màn hình 1",
+        "ja": "mas-lab：スクリーンショット1"
       },
       "need": {
         "vi": "mas-lab: ảnh chụp màn hình 1",
-        "en": "mas-lab: screenshot 1"
+        "en": "mas-lab: screenshot 1",
+        "ja": "mas-lab：スクリーンショット1"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/mas-lab",
@@ -935,11 +1468,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "mas-lab: screenshot 2",
-        "vi": "mas-lab: ảnh chụp màn hình 2"
+        "vi": "mas-lab: ảnh chụp màn hình 2",
+        "ja": "mas-lab：スクリーンショット2"
       },
       "need": {
         "vi": "mas-lab: ảnh chụp màn hình 2",
-        "en": "mas-lab: screenshot 2"
+        "en": "mas-lab: screenshot 2",
+        "ja": "mas-lab：スクリーンショット2"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/mas-lab",
@@ -956,11 +1491,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "mas-lab: screenshot 3",
-        "vi": "mas-lab: ảnh chụp màn hình 3"
+        "vi": "mas-lab: ảnh chụp màn hình 3",
+        "ja": "mas-lab：スクリーンショット3"
       },
       "need": {
         "vi": "mas-lab: ảnh chụp màn hình 3",
-        "en": "mas-lab: screenshot 3"
+        "en": "mas-lab: screenshot 3",
+        "ja": "mas-lab：スクリーンショット3"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/mas-lab",
@@ -977,15 +1514,156 @@
       "aspect": "4/3",
       "alt": {
         "en": "E-nose: real device on plain background",
-        "vi": "E-nose: ảnh thiết bị thật (bo ESP32, RPi, cảm biến) trên nền trơn"
+        "vi": "E-nose: ảnh thiết bị thật (bo ESP32, RPi, cảm biến) trên nền trơn",
+        "ja": "電子鼻：無地の背景で撮った実機"
       },
       "need": {
         "vi": "E-nose: ảnh thiết bị thật (bo ESP32, RPi, cảm biến) trên nền trơn",
-        "en": "E-nose: real device on plain background"
+        "en": "E-nose: real device on plain background",
+        "ja": "電子鼻：無地の背景で撮った実機"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "05-du-an/enose",
       "fallback": "G13.enose"
+    },
+    {
+      "id": "P5.enose.demo-poster",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/video/enose-demo-poster.webp",
+      "poster": null,
+      "aspect": "16/9",
+      "alt": {
+        "en": "The lab bench: dashboard on a laptop, the device in its gas chamber",
+        "vi": "Bàn thí nghiệm: dashboard trên laptop, thiết bị trong buồng khí",
+        "ja": "実験台：ノートPCのダッシュボードと、ガスチャンバー内の装置"
+      },
+      "need": {
+        "en": "The lab bench: dashboard on a laptop, the device in its gas chamber",
+        "vi": "Bàn thí nghiệm: dashboard trên laptop, thiết bị trong buồng khí",
+        "ja": "実験台：ノートPCのダッシュボードと、ガスチャンバー内の装置"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.event-poster",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/enose-event-poster-1000.webp",
+      "poster": null,
+      "aspect": "1000/1778",
+      "alt": {
+        "en": "At the Innoworks 2026 semi-final, next to the project poster",
+        "vi": "Ở vòng bán kết Innoworks 2026, bên standee của dự án",
+        "ja": "Innoworks 2026の準決勝、プロジェクトのポスターの横で"
+      },
+      "need": {
+        "en": "At the Innoworks 2026 semi-final, next to the project poster",
+        "vi": "Ở vòng bán kết Innoworks 2026, bên standee của dự án",
+        "ja": "Innoworks 2026の準決勝、プロジェクトのポスターの横で"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.event-desk",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/enose-event-desk-1000.webp",
+      "poster": null,
+      "aspect": "1000/1778",
+      "alt": {
+        "en": "Our table at the semi-final: badge, dashboard and the device",
+        "vi": "Bàn thi ở vòng bán kết: thẻ thí sinh, dashboard và thiết bị",
+        "ja": "準決勝のテーブル：参加証、ダッシュボード、装置"
+      },
+      "need": {
+        "en": "Our table at the semi-final: badge, dashboard and the device",
+        "vi": "Bàn thi ở vòng bán kết: thẻ thí sinh, dashboard và thiết bị",
+        "ja": "準決勝のテーブル：参加証、ダッシュボード、装置"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.lab",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/enose-lab-1280.webp",
+      "poster": null,
+      "aspect": "1280/720",
+      "alt": {
+        "en": "Measuring H₂S in the lab",
+        "vi": "Đo khí H₂S trong phòng lab",
+        "ja": "実験室でH₂Sを測定"
+      },
+      "need": {
+        "en": "Measuring H₂S in the lab",
+        "vi": "Đo khí H₂S trong phòng lab",
+        "ja": "実験室でH₂Sを測定"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.response",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/enose-response-1600.webp",
+      "poster": null,
+      "aspect": "1600/800",
+      "alt": {
+        "en": "Sensor response over 60 seconds: NH₃, H₂S and clean air",
+        "vi": "Phản ứng của cảm biến trong 60 giây: NH₃, H₂S và không khí sạch",
+        "ja": "60秒間のセンサー応答：NH₃、H₂S、清浄な空気"
+      },
+      "need": {
+        "en": "Sensor response over 60 seconds: NH₃, H₂S and clean air",
+        "vi": "Phản ứng của cảm biến trong 60 giây: NH₃, H₂S và không khí sạch",
+        "ja": "60秒間のセンサー応答：NH₃、H₂S、清浄な空気"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null
+    },
+    {
+      "id": "P5.enose.layers",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/enose-layers-1024.webp",
+      "poster": null,
+      "aspect": "1024/1536",
+      "alt": {
+        "en": "The five layers, from field sensors to the dashboard",
+        "vi": "Kiến trúc năm tầng, từ cảm biến ngoài hiện trường tới dashboard",
+        "ja": "現場のセンサーからダッシュボードまでの5層構成"
+      },
+      "need": {
+        "en": "The five layers, from field sensors to the dashboard",
+        "vi": "Kiến trúc năm tầng, từ cảm biến ngoài hiện trường tới dashboard",
+        "ja": "現場のセンサーからダッシュボードまでの5層構成"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/enose",
+      "fallback": null,
+      "scroll": true
     },
     {
       "id": "P5.sign-language.shot-1",
@@ -998,11 +1676,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "sign-language: one screenshot",
-        "vi": "sign-language: 1 ảnh chụp màn hình"
+        "vi": "sign-language: 1 ảnh chụp màn hình",
+        "ja": "sign-language：スクリーンショット1枚"
       },
       "need": {
         "vi": "sign-language: 1 ảnh chụp màn hình",
-        "en": "sign-language: one screenshot"
+        "en": "sign-language: one screenshot",
+        "ja": "sign-language：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/sign-language",
@@ -1019,11 +1699,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "devshare-lite: one screenshot",
-        "vi": "devshare-lite: 1 ảnh chụp màn hình"
+        "vi": "devshare-lite: 1 ảnh chụp màn hình",
+        "ja": "devshare-lite：スクリーンショット1枚"
       },
       "need": {
         "vi": "devshare-lite: 1 ảnh chụp màn hình",
-        "en": "devshare-lite: one screenshot"
+        "en": "devshare-lite: one screenshot",
+        "ja": "devshare-lite：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/devshare-lite",
@@ -1034,21 +1716,115 @@
       "kind": "image",
       "group": "P5",
       "scene": "S05",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P5/mojigoi-home-1600.webp",
       "poster": null,
-      "aspect": "16/9",
+      "aspect": "1600/1000",
       "alt": {
-        "en": "mojigoi: one screenshot",
-        "vi": "mojigoi: 1 ảnh chụp màn hình"
+        "en": "Home page",
+        "vi": "Trang chính",
+        "ja": "トップページ"
       },
       "need": {
-        "vi": "mojigoi: 1 ảnh chụp màn hình",
-        "en": "mojigoi: one screenshot"
+        "en": "Home page",
+        "vi": "Trang chính",
+        "ja": "トップページ"
       },
-      "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
+      "spec": "Ảnh gốc của dự án · Original project material",
       "folder": "05-du-an/mojigoi",
-      "fallback": "G13.mojigoi"
+      "fallback": null
+    },
+    {
+      "id": "P5.mojigoi.play",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/mojigoi-play-1600.webp",
+      "poster": null,
+      "aspect": "1600/1000",
+      "alt": {
+        "en": "Answering a question",
+        "vi": "Màn hình làm bài",
+        "ja": "問題を解く画面"
+      },
+      "need": {
+        "en": "Answering a question",
+        "vi": "Màn hình làm bài",
+        "ja": "問題を解く画面"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/mojigoi",
+      "fallback": null
+    },
+    {
+      "id": "P5.mojigoi.answer",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/mojigoi-answer-1600.webp",
+      "poster": null,
+      "aspect": "1600/1000",
+      "alt": {
+        "en": "The answer, explained right away",
+        "vi": "Đáp án và giải thích ngay sau khi chọn",
+        "ja": "解答と解説をすぐに表示"
+      },
+      "need": {
+        "en": "The answer, explained right away",
+        "vi": "Đáp án và giải thích ngay sau khi chọn",
+        "ja": "解答と解説をすぐに表示"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/mojigoi",
+      "fallback": null
+    },
+    {
+      "id": "P5.mojigoi.result",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/mojigoi-result-1600.webp",
+      "poster": null,
+      "aspect": "1600/1000",
+      "alt": {
+        "en": "Rank and score at the end of a run",
+        "vi": "Xếp hạng và điểm cuối lượt",
+        "ja": "終了後のランクとスコア"
+      },
+      "need": {
+        "en": "Rank and score at the end of a run",
+        "vi": "Xếp hạng và điểm cuối lượt",
+        "ja": "終了後のランクとスコア"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/mojigoi",
+      "fallback": null
+    },
+    {
+      "id": "P5.mojigoi.phone",
+      "kind": "image",
+      "group": "P5",
+      "scene": "S05",
+      "status": "final",
+      "src": "/media/img/P5/mojigoi-phone-780.webp",
+      "poster": null,
+      "aspect": "780/1688",
+      "alt": {
+        "en": "On a phone",
+        "vi": "Trên điện thoại",
+        "ja": "スマートフォンでの表示"
+      },
+      "need": {
+        "en": "On a phone",
+        "vi": "Trên điện thoại",
+        "ja": "スマートフォンでの表示"
+      },
+      "spec": "Ảnh gốc của dự án · Original project material",
+      "folder": "05-du-an/mojigoi",
+      "fallback": null
     },
     {
       "id": "P5.shop-guoc.shot-1",
@@ -1061,11 +1837,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "shop-guoc: one screenshot",
-        "vi": "shop-guoc: 1 ảnh chụp màn hình"
+        "vi": "shop-guoc: 1 ảnh chụp màn hình",
+        "ja": "shop-guoc：スクリーンショット1枚"
       },
       "need": {
         "vi": "shop-guoc: 1 ảnh chụp màn hình",
-        "en": "shop-guoc: one screenshot"
+        "en": "shop-guoc: one screenshot",
+        "ja": "shop-guoc：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/shop-guoc",
@@ -1082,11 +1860,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "diem-portfolio: one screenshot",
-        "vi": "diem-portfolio: 1 ảnh chụp màn hình"
+        "vi": "diem-portfolio: 1 ảnh chụp màn hình",
+        "ja": "diem-portfolio：スクリーンショット1枚"
       },
       "need": {
         "vi": "diem-portfolio: 1 ảnh chụp màn hình",
-        "en": "diem-portfolio: one screenshot"
+        "en": "diem-portfolio: one screenshot",
+        "ja": "diem-portfolio：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/diem-portfolio",
@@ -1103,11 +1883,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "taskhub: one screenshot",
-        "vi": "taskhub: 1 ảnh chụp màn hình"
+        "vi": "taskhub: 1 ảnh chụp màn hình",
+        "ja": "taskhub：スクリーンショット1枚"
       },
       "need": {
         "vi": "taskhub: 1 ảnh chụp màn hình",
-        "en": "taskhub: one screenshot"
+        "en": "taskhub: one screenshot",
+        "ja": "taskhub：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/taskhub",
@@ -1124,11 +1906,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "hotel-management: one screenshot",
-        "vi": "hotel-management: 1 ảnh chụp màn hình"
+        "vi": "hotel-management: 1 ảnh chụp màn hình",
+        "ja": "hotel-management：スクリーンショット1枚"
       },
       "need": {
         "vi": "hotel-management: 1 ảnh chụp màn hình",
-        "en": "hotel-management: one screenshot"
+        "en": "hotel-management: one screenshot",
+        "ja": "hotel-management：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/hotel-management",
@@ -1145,11 +1929,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "kiotviet: one screenshot",
-        "vi": "kiotviet: 1 ảnh chụp màn hình"
+        "vi": "kiotviet: 1 ảnh chụp màn hình",
+        "ja": "kiotviet：スクリーンショット1枚"
       },
       "need": {
         "vi": "kiotviet: 1 ảnh chụp màn hình",
-        "en": "kiotviet: one screenshot"
+        "en": "kiotviet: one screenshot",
+        "ja": "kiotviet：スクリーンショット1枚"
       },
       "spec": "Chụp màn hình desktop 1920×1080 hoặc mobile · Desktop 1920×1080 or mobile screenshot",
       "folder": "05-du-an/kiotviet",
@@ -1166,11 +1952,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone phenikaa-2023: one small photo",
-        "vi": "Cột mốc phenikaa-2023: một ảnh nhỏ"
+        "vi": "Cột mốc phenikaa-2023: một ảnh nhỏ",
+        "ja": "あゆみ phenikaa-2023：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc phenikaa-2023: một ảnh nhỏ",
-        "en": "Milestone phenikaa-2023: one small photo"
+        "en": "Milestone phenikaa-2023: one small photo",
+        "ja": "あゆみ phenikaa-2023：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1187,11 +1975,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone ai-studio: one small photo",
-        "vi": "Cột mốc ai-studio: một ảnh nhỏ"
+        "vi": "Cột mốc ai-studio: một ảnh nhỏ",
+        "ja": "あゆみ ai-studio：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc ai-studio: một ảnh nhỏ",
-        "en": "Milestone ai-studio: one small photo"
+        "en": "Milestone ai-studio: one small photo",
+        "ja": "あゆみ ai-studio：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1208,11 +1998,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone scholarship-2024: one small photo",
-        "vi": "Cột mốc scholarship-2024: một ảnh nhỏ"
+        "vi": "Cột mốc scholarship-2024: một ảnh nhỏ",
+        "ja": "あゆみ scholarship-2024：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc scholarship-2024: một ảnh nhỏ",
-        "en": "Milestone scholarship-2024: one small photo"
+        "en": "Milestone scholarship-2024: one small photo",
+        "ja": "あゆみ scholarship-2024：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1229,11 +2021,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone phenikaax: one small photo",
-        "vi": "Cột mốc phenikaax: một ảnh nhỏ"
+        "vi": "Cột mốc phenikaax: một ảnh nhỏ",
+        "ja": "あゆみ phenikaax：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc phenikaax: một ảnh nhỏ",
-        "en": "Milestone phenikaax: one small photo"
+        "en": "Milestone phenikaax: one small photo",
+        "ja": "あゆみ phenikaax：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1250,11 +2044,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone jlpt-n3: one small photo",
-        "vi": "Cột mốc jlpt-n3: một ảnh nhỏ"
+        "vi": "Cột mốc jlpt-n3: một ảnh nhỏ",
+        "ja": "あゆみ jlpt-n3：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc jlpt-n3: một ảnh nhỏ",
-        "en": "Milestone jlpt-n3: one small photo"
+        "en": "Milestone jlpt-n3: one small photo",
+        "ja": "あゆみ jlpt-n3：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1271,11 +2067,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone aws: one small photo",
-        "vi": "Cột mốc aws: một ảnh nhỏ"
+        "vi": "Cột mốc aws: một ảnh nhỏ",
+        "ja": "あゆみ aws：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc aws: một ảnh nhỏ",
-        "en": "Milestone aws: one small photo"
+        "en": "Milestone aws: one small photo",
+        "ja": "あゆみ aws：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1292,11 +2090,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone scholarship-2025: one small photo",
-        "vi": "Cột mốc scholarship-2025: một ảnh nhỏ"
+        "vi": "Cột mốc scholarship-2025: một ảnh nhỏ",
+        "ja": "あゆみ scholarship-2025：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc scholarship-2025: một ảnh nhỏ",
-        "en": "Milestone scholarship-2025: one small photo"
+        "en": "Milestone scholarship-2025: one small photo",
+        "ja": "あゆみ scholarship-2025：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1313,11 +2113,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone nckh-2026: one small photo",
-        "vi": "Cột mốc nckh-2026: một ảnh nhỏ"
+        "vi": "Cột mốc nckh-2026: một ảnh nhỏ",
+        "ja": "あゆみ nckh-2026：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc nckh-2026: một ảnh nhỏ",
-        "en": "Milestone nckh-2026: one small photo"
+        "en": "Milestone nckh-2026: one small photo",
+        "ja": "あゆみ nckh-2026：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1334,11 +2136,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone toeic: one small photo",
-        "vi": "Cột mốc toeic: một ảnh nhỏ"
+        "vi": "Cột mốc toeic: một ảnh nhỏ",
+        "ja": "あゆみ toeic：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc toeic: một ảnh nhỏ",
-        "en": "Milestone toeic: one small photo"
+        "en": "Milestone toeic: one small photo",
+        "ja": "あゆみ toeic：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1355,11 +2159,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone mas-lab: one small photo",
-        "vi": "Cột mốc mas-lab: một ảnh nhỏ"
+        "vi": "Cột mốc mas-lab: một ảnh nhỏ",
+        "ja": "あゆみ mas-lab：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc mas-lab: một ảnh nhỏ",
-        "en": "Milestone mas-lab: one small photo"
+        "en": "Milestone mas-lab: one small photo",
+        "ja": "あゆみ mas-lab：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1376,11 +2182,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone innoworks: one small photo",
-        "vi": "Cột mốc innoworks: một ảnh nhỏ"
+        "vi": "Cột mốc innoworks: một ảnh nhỏ",
+        "ja": "あゆみ innoworks：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc innoworks: một ảnh nhỏ",
-        "en": "Milestone innoworks: one small photo"
+        "en": "Milestone innoworks: one small photo",
+        "ja": "あゆみ innoworks：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1397,11 +2205,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone ai20k: one small photo",
-        "vi": "Cột mốc ai20k: một ảnh nhỏ"
+        "vi": "Cột mốc ai20k: một ảnh nhỏ",
+        "ja": "あゆみ ai20k：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc ai20k: một ảnh nhỏ",
-        "en": "Milestone ai20k: one small photo"
+        "en": "Milestone ai20k: one small photo",
+        "ja": "あゆみ ai20k：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1418,11 +2228,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Milestone psi-2026: one small photo",
-        "vi": "Cột mốc psi-2026: một ảnh nhỏ"
+        "vi": "Cột mốc psi-2026: một ảnh nhỏ",
+        "ja": "あゆみ psi-2026：小さな写真1枚"
       },
       "need": {
         "vi": "Cột mốc psi-2026: một ảnh nhỏ",
-        "en": "Milestone psi-2026: one small photo"
+        "en": "Milestone psi-2026: one small photo",
+        "ja": "あゆみ psi-2026：小さな写真1枚"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "06-cot-moc",
@@ -1439,11 +2251,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa: sea-of-clouds clip, locked-off, 10–20 s (hero cloud layer)",
-        "vi": "Tà Xùa: clip biển mây quay ngang, máy đứng yên/lia rất chậm, 10–20 s (lớp mây ở hero)"
+        "vi": "Tà Xùa: clip biển mây quay ngang, máy đứng yên/lia rất chậm, 10–20 s (lớp mây ở hero)",
+        "ja": "タースア：雲海の動画、固定カメラ、10〜20秒（ヒーローの雲レイヤー）"
       },
       "need": {
         "vi": "Tà Xùa: clip biển mây quay ngang, máy đứng yên/lia rất chậm, 10–20 s (lớp mây ở hero)",
-        "en": "Tà Xùa: sea-of-clouds clip, locked-off, 10–20 s (hero cloud layer)"
+        "en": "Tà Xùa: sea-of-clouds clip, locked-off, 10–20 s (hero cloud layer)",
+        "ja": "タースア：雲海の動画、固定カメラ、10〜20秒（ヒーローの雲レイヤー）"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "07-du-lich/ta-xua",
@@ -1460,11 +2274,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa: wide ridge / clouds photo (hero reference)",
-        "vi": "Tà Xùa: ảnh rộng sống lưng khủng long / biển mây (tham chiếu vẽ hero)"
+        "vi": "Tà Xùa: ảnh rộng sống lưng khủng long / biển mây (tham chiếu vẽ hero)",
+        "ja": "タースア：尾根と雲海の広角写真（ヒーローの参考）"
       },
       "need": {
         "vi": "Tà Xùa: ảnh rộng sống lưng khủng long / biển mây (tham chiếu vẽ hero)",
-        "en": "Tà Xùa: wide ridge / clouds photo (hero reference)"
+        "en": "Tà Xùa: wide ridge / clouds photo (hero reference)",
+        "ja": "タースア：尾根と雲海の広角写真（ヒーローの参考）"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
@@ -1481,11 +2297,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Tà Xùa: you looking out, from behind",
-        "vi": "Tà Xùa: ảnh bạn đứng nhìn ra xa, chụp từ sau lưng"
+        "vi": "Tà Xùa: ảnh bạn đứng nhìn ra xa, chụp từ sau lưng",
+        "ja": "タースア：遠くを眺める後ろ姿"
       },
       "need": {
         "vi": "Tà Xùa: ảnh bạn đứng nhìn ra xa, chụp từ sau lưng",
-        "en": "Tà Xùa: you looking out, from behind"
+        "en": "Tà Xùa: you looking out, from behind",
+        "ja": "タースア：遠くを眺める後ろ姿"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
@@ -1502,11 +2320,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "ta-xua: travel clip",
-        "vi": "Tà Xùa: clip khác cho ô cửa sổ (đường đi, cắm trại, bình minh)"
+        "vi": "Tà Xùa: clip khác cho ô cửa sổ (đường đi, cắm trại, bình minh)",
+        "ja": "タースア：旅の動画"
       },
       "need": {
         "vi": "Tà Xùa: clip khác cho ô cửa sổ (đường đi, cắm trại, bình minh)",
-        "en": "ta-xua: travel clip"
+        "en": "ta-xua: travel clip",
+        "ja": "タースア：旅の動画"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "07-du-lich/ta-xua",
@@ -1517,17 +2337,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ta-xua-la-co-864.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "864/1184",
       "alt": {
-        "en": "ta-xua: album photo 1",
-        "vi": "ta-xua: ảnh album 1"
+        "en": "Holding the flag above a sea of clouds",
+        "vi": "Cầm lá cờ trên biển mây",
+        "ja": "雲海の上で国旗を手に"
       },
       "need": {
-        "vi": "ta-xua: ảnh album 1",
-        "en": "ta-xua: album photo 1"
+        "en": "Holding the flag above a sea of clouds",
+        "vi": "Cầm lá cờ trên biển mây",
+        "ja": "雲海の上で国旗を手に"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
@@ -1538,17 +2360,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ta-xua-bien-may-1200.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1200/1600",
       "alt": {
-        "en": "ta-xua: album photo 2",
-        "vi": "ta-xua: ảnh album 2"
+        "en": "Watching the sea of clouds from a wooden deck",
+        "vi": "Ngắm biển mây từ sàn gỗ",
+        "ja": "木のデッキから雲海を眺めて"
       },
       "need": {
-        "vi": "ta-xua: ảnh album 2",
-        "en": "ta-xua: album photo 2"
+        "en": "Watching the sea of clouds from a wooden deck",
+        "vi": "Ngắm biển mây từ sàn gỗ",
+        "ja": "木のデッキから雲海を眺めて"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
@@ -1559,17 +2383,42 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ta-xua-hoang-hon-1200.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1200/1600",
       "alt": {
-        "en": "ta-xua: album photo 3",
-        "vi": "ta-xua: ảnh album 3"
+        "en": "Arms wide open at sunset",
+        "vi": "Dang tay giữa hoàng hôn",
+        "ja": "夕焼けの中で両手を広げて"
       },
       "need": {
-        "vi": "ta-xua: ảnh album 3",
-        "en": "ta-xua: album photo 3"
+        "en": "Arms wide open at sunset",
+        "vi": "Dang tay giữa hoàng hôn",
+        "ja": "夕焼けの中で両手を広げて"
+      },
+      "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
+      "folder": "07-du-lich/ta-xua",
+      "fallback": null
+    },
+    {
+      "id": "P7.ta-xua.album-4",
+      "kind": "image",
+      "group": "P7",
+      "scene": "S08",
+      "status": "final",
+      "src": "/media/img/P7/ta-xua-troi-sao-1200.webp",
+      "poster": null,
+      "aspect": "1200/1600",
+      "alt": {
+        "en": "Pointing at a sky full of stars",
+        "vi": "Chỉ tay lên trời sao",
+        "ja": "満天の星を指さして"
+      },
+      "need": {
+        "en": "Pointing at a sky full of stars",
+        "vi": "Chỉ tay lên trời sao",
+        "ja": "満天の星を指さして"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ta-xua",
@@ -1586,11 +2435,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "ha-giang: travel clip",
-        "vi": "Hà Giang: clip đèo / sông Nho Quế / xe chạy đường đèo"
+        "vi": "Hà Giang: clip đèo / sông Nho Quế / xe chạy đường đèo",
+        "ja": "ハザン：旅の動画"
       },
       "need": {
         "vi": "Hà Giang: clip đèo / sông Nho Quế / xe chạy đường đèo",
-        "en": "ha-giang: travel clip"
+        "en": "ha-giang: travel clip",
+        "ja": "ハザン：旅の動画"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "07-du-lich/ha-giang",
@@ -1601,17 +2452,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ha-giang-song-nho-que-940.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "940/1672",
       "alt": {
-        "en": "ha-giang: album photo 1",
-        "vi": "ha-giang: ảnh album 1"
+        "en": "A meal by the jade-green Nho Quế river",
+        "vi": "Bữa cơm bên sông Nho Quế xanh ngọc",
+        "ja": "翡翠色のニョクエ川を眺めながらの食事"
       },
       "need": {
-        "vi": "ha-giang: ảnh album 1",
-        "en": "ha-giang: album photo 1"
+        "en": "A meal by the jade-green Nho Quế river",
+        "vi": "Bữa cơm bên sông Nho Quế xanh ngọc",
+        "ja": "翡翠色のニョクエ川を眺めながらの食事"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
@@ -1622,17 +2475,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ha-giang-lang-nha-dat-1200.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1200/1600",
       "alt": {
-        "en": "ha-giang: album photo 2",
-        "vi": "ha-giang: ảnh album 2"
+        "en": "Looking over a village of earthen houses",
+        "vi": "Ngắm ngôi làng nhà tường đất",
+        "ja": "土壁の家が並ぶ村を眺めて"
       },
       "need": {
-        "vi": "ha-giang: ảnh album 2",
-        "en": "ha-giang: album photo 2"
+        "en": "Looking over a village of earthen houses",
+        "vi": "Ngắm ngôi làng nhà tường đất",
+        "ja": "土壁の家が並ぶ村を眺めて"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
@@ -1643,17 +2498,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/ha-giang-khuc-cua-1125.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1125/2000",
       "alt": {
-        "en": "ha-giang: album photo 3",
-        "vi": "ha-giang: ảnh album 3"
+        "en": "A drink above the winding pass road",
+        "vi": "Ly nước bên khúc cua đường đèo",
+        "ja": "曲がりくねった峠道を見下ろしてひと休み"
       },
       "need": {
-        "vi": "ha-giang: ảnh album 3",
-        "en": "ha-giang: album photo 3"
+        "en": "A drink above the winding pass road",
+        "vi": "Ly nước bên khúc cua đường đèo",
+        "ja": "曲がりくねった峠道を見下ろしてひと休み"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/ha-giang",
@@ -1670,11 +2527,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "tam-dao: travel clip",
-        "vi": "Tam Đảo: clip mây phủ thị trấn / nhà thờ đá / rừng thông"
+        "vi": "Tam Đảo: clip mây phủ thị trấn / nhà thờ đá / rừng thông",
+        "ja": "タムダオ：旅の動画"
       },
       "need": {
         "vi": "Tam Đảo: clip mây phủ thị trấn / nhà thờ đá / rừng thông",
-        "en": "tam-dao: travel clip"
+        "en": "tam-dao: travel clip",
+        "ja": "タムダオ：旅の動画"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "07-du-lich/tam-dao",
@@ -1685,17 +2544,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/tam-dao-thi-tran-trong-may-1125.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1125/2000",
       "alt": {
-        "en": "tam-dao: album photo 1",
-        "vi": "tam-dao: ảnh album 1"
+        "en": "Above the town, with clouds behind the hill",
+        "vi": "Trên cao nhìn xuống thị trấn, mây phủ sau đồi",
+        "ja": "雲に包まれた丘と町を見下ろして"
       },
       "need": {
-        "vi": "tam-dao: ảnh album 1",
-        "en": "tam-dao: album photo 1"
+        "en": "Above the town, with clouds behind the hill",
+        "vi": "Trên cao nhìn xuống thị trấn, mây phủ sau đồi",
+        "ja": "雲に包まれた丘と町を見下ろして"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/tam-dao",
@@ -1706,17 +2567,19 @@
       "kind": "image",
       "group": "P7",
       "scene": "S08",
-      "status": "placeholder",
-      "src": null,
+      "status": "final",
+      "src": "/media/img/P7/tam-dao-lau-dai-1125.webp",
       "poster": null,
-      "aspect": "3/2",
+      "aspect": "1125/2000",
       "alt": {
-        "en": "tam-dao: album photo 2",
-        "vi": "tam-dao: ảnh album 2"
+        "en": "In front of the castle-style building",
+        "vi": "Trước toà nhà kiểu lâu đài",
+        "ja": "お城のような建物の前で"
       },
       "need": {
-        "vi": "tam-dao: ảnh album 2",
-        "en": "tam-dao: album photo 2"
+        "en": "In front of the castle-style building",
+        "vi": "Trước toà nhà kiểu lâu đài",
+        "ja": "お城のような建物の前で"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/tam-dao",
@@ -1733,11 +2596,13 @@
       "aspect": "3/2",
       "alt": {
         "en": "tam-dao: album photo 3",
-        "vi": "tam-dao: ảnh album 3"
+        "vi": "tam-dao: ảnh album 3",
+        "ja": "タムダオ：アルバム写真3"
       },
       "need": {
         "vi": "tam-dao: ảnh album 3",
-        "en": "tam-dao: album photo 3"
+        "en": "tam-dao: album photo 3",
+        "ja": "タムダオ：アルバム写真3"
       },
       "spec": "≥2000 px, ảnh gốc chưa nén (không lấy bản đã gửi Zalo/Messenger) · ≥2000 px, original uncompressed",
       "folder": "07-du-lich/tam-dao",
@@ -1754,11 +2619,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Experience 1: volunteering, clubs, Japanese… (photo or clip)",
-        "vi": "Trải nghiệm 1: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+        "vi": "Trải nghiệm 1: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "ja": "経験1：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "need": {
         "vi": "Trải nghiệm 1: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
-        "en": "Experience 1: volunteering, clubs, Japanese… (photo or clip)"
+        "en": "Experience 1: volunteering, clubs, Japanese… (photo or clip)",
+        "ja": "経験1：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "08-trai-nghiem",
@@ -1775,11 +2642,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Experience 2: volunteering, clubs, Japanese… (photo or clip)",
-        "vi": "Trải nghiệm 2: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+        "vi": "Trải nghiệm 2: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "ja": "経験2：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "need": {
         "vi": "Trải nghiệm 2: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
-        "en": "Experience 2: volunteering, clubs, Japanese… (photo or clip)"
+        "en": "Experience 2: volunteering, clubs, Japanese… (photo or clip)",
+        "ja": "経験2：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "08-trai-nghiem",
@@ -1796,11 +2665,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Experience 3: volunteering, clubs, Japanese… (photo or clip)",
-        "vi": "Trải nghiệm 3: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)"
+        "vi": "Trải nghiệm 3: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
+        "ja": "経験3：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "need": {
         "vi": "Trải nghiệm 3: tình nguyện, CLB, học tiếng Nhật… (ảnh hoặc clip)",
-        "en": "Experience 3: volunteering, clubs, Japanese… (photo or clip)"
+        "en": "Experience 3: volunteering, clubs, Japanese… (photo or clip)",
+        "ja": "経験3：ボランティア、サークル、日本語学習など（写真または動画）"
       },
       "spec": "Quay ngang ≥1080p, 5–20 s, máy ổn định, không chèn chữ · Landscape ≥1080p, 5–20 s, steady, no text",
       "folder": "08-trai-nghiem",
@@ -1817,11 +2688,13 @@
       "aspect": "4/5",
       "alt": {
         "en": "Latest CV PDF (English; Japanese if any)",
-        "vi": "File CV PDF mới nhất (tiếng Anh; tiếng Nhật nếu có)"
+        "vi": "File CV PDF mới nhất (tiếng Anh; tiếng Nhật nếu có)",
+        "ja": "最新の履歴書PDF（英語、あれば日本語も）"
       },
       "need": {
         "vi": "File CV PDF mới nhất (tiếng Anh; tiếng Nhật nếu có)",
-        "en": "Latest CV PDF (English; Japanese if any)"
+        "en": "Latest CV PDF (English; Japanese if any)",
+        "ja": "最新の履歴書PDF（英語、あれば日本語も）"
       },
       "spec": "Scan/PDF rõ nét; che mã SV, số CCCD · Clear scan/PDF; hide student/ID numbers",
       "folder": "09-cv",
@@ -1838,11 +2711,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Japanese train interior, 3 transparent windows",
-        "vi": "Toa tàu Nhật, 3 cửa sổ trong suốt"
+        "vi": "Toa tàu Nhật, 3 cửa sổ trong suốt",
+        "ja": "日本の電車の車内、透明な窓が3つ"
       },
       "need": {
         "vi": "Toa tàu Nhật, 3 cửa sổ trong suốt",
-        "en": "Japanese train interior, 3 transparent windows"
+        "en": "Japanese train interior, 3 transparent windows",
+        "ja": "日本の電車の車内、透明な窓が3つ"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G1",
@@ -1859,11 +2734,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Long train corridor with windows",
-        "vi": "Hành lang toa dài nhiều cửa sổ"
+        "vi": "Hành lang toa dài nhiều cửa sổ",
+        "ja": "窓が並ぶ長い車内の通路"
       },
       "need": {
         "vi": "Hành lang toa dài nhiều cửa sổ",
-        "en": "Long train corridor with windows"
+        "en": "Long train corridor with windows",
+        "ja": "窓が並ぶ長い車内の通路"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G1b",
@@ -1880,11 +2757,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa hero: sky layer",
-        "vi": "Hero Tà Xùa: lớp sky"
+        "vi": "Hero Tà Xùa: lớp sky",
+        "ja": "タースアのヒーロー：skyレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa: lớp sky",
-        "en": "Tà Xùa hero: sky layer"
+        "en": "Tà Xùa hero: sky layer",
+        "ja": "タースアのヒーロー：skyレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2",
@@ -1901,11 +2780,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa hero: far layer",
-        "vi": "Hero Tà Xùa: lớp far"
+        "vi": "Hero Tà Xùa: lớp far",
+        "ja": "タースアのヒーロー：farレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa: lớp far",
-        "en": "Tà Xùa hero: far layer"
+        "en": "Tà Xùa hero: far layer",
+        "ja": "タースアのヒーロー：farレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2",
@@ -1922,11 +2803,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa hero: mid layer",
-        "vi": "Hero Tà Xùa: lớp mid"
+        "vi": "Hero Tà Xùa: lớp mid",
+        "ja": "タースアのヒーロー：midレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa: lớp mid",
-        "en": "Tà Xùa hero: mid layer"
+        "en": "Tà Xùa hero: mid layer",
+        "ja": "タースアのヒーロー：midレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2",
@@ -1943,11 +2826,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Tà Xùa hero: fore layer",
-        "vi": "Hero Tà Xùa: lớp fore"
+        "vi": "Hero Tà Xùa: lớp fore",
+        "ja": "タースアのヒーロー：foreレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa: lớp fore",
-        "en": "Tà Xùa hero: fore layer"
+        "en": "Tà Xùa hero: fore layer",
+        "ja": "タースアのヒーロー：foreレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2",
@@ -1964,11 +2849,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Tà Xùa hero (vertical): sky layer",
-        "vi": "Hero Tà Xùa (dọc): lớp sky"
+        "vi": "Hero Tà Xùa (dọc): lớp sky",
+        "ja": "タースアのヒーロー（縦）：skyレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa (dọc): lớp sky",
-        "en": "Tà Xùa hero (vertical): sky layer"
+        "en": "Tà Xùa hero (vertical): sky layer",
+        "ja": "タースアのヒーロー（縦）：skyレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2v",
@@ -1985,11 +2872,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Tà Xùa hero (vertical): mid layer",
-        "vi": "Hero Tà Xùa (dọc): lớp mid"
+        "vi": "Hero Tà Xùa (dọc): lớp mid",
+        "ja": "タースアのヒーロー（縦）：midレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa (dọc): lớp mid",
-        "en": "Tà Xùa hero (vertical): mid layer"
+        "en": "Tà Xùa hero (vertical): mid layer",
+        "ja": "タースアのヒーロー（縦）：midレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2v",
@@ -2006,11 +2895,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Tà Xùa hero (vertical): fore layer",
-        "vi": "Hero Tà Xùa (dọc): lớp fore"
+        "vi": "Hero Tà Xùa (dọc): lớp fore",
+        "ja": "タースアのヒーロー（縦）：foreレイヤー"
       },
       "need": {
         "vi": "Hero Tà Xùa (dọc): lớp fore",
-        "en": "Tà Xùa hero (vertical): fore layer"
+        "en": "Tà Xùa hero (vertical): fore layer",
+        "ja": "タースアのヒーロー（縦）：foreレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G2v",
@@ -2027,11 +2918,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Phenikaa station (vertical): sky layer",
-        "vi": "Ga Phenikaa (dọc): lớp sky"
+        "vi": "Ga Phenikaa (dọc): lớp sky",
+        "ja": "フェニカア駅（縦）：skyレイヤー"
       },
       "need": {
         "vi": "Ga Phenikaa (dọc): lớp sky",
-        "en": "Phenikaa station (vertical): sky layer"
+        "en": "Phenikaa station (vertical): sky layer",
+        "ja": "フェニカア駅（縦）：skyレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G3v",
@@ -2048,11 +2941,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Phenikaa station (vertical): station layer",
-        "vi": "Ga Phenikaa (dọc): lớp station"
+        "vi": "Ga Phenikaa (dọc): lớp station",
+        "ja": "フェニカア駅（縦）：stationレイヤー"
       },
       "need": {
         "vi": "Ga Phenikaa (dọc): lớp station",
-        "en": "Phenikaa station (vertical): station layer"
+        "en": "Phenikaa station (vertical): station layer",
+        "ja": "フェニカア駅（縦）：stationレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G3v",
@@ -2069,11 +2964,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Phenikaa station (vertical): fore layer",
-        "vi": "Ga Phenikaa (dọc): lớp fore"
+        "vi": "Ga Phenikaa (dọc): lớp fore",
+        "ja": "フェニカア駅（縦）：foreレイヤー"
       },
       "need": {
         "vi": "Ga Phenikaa (dọc): lớp fore",
-        "en": "Phenikaa station (vertical): fore layer"
+        "en": "Phenikaa station (vertical): fore layer",
+        "ja": "フェニカア駅（縦）：foreレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G3v",
@@ -2090,11 +2987,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Railway tunnel mouth in green hill",
-        "vi": "Miệng hầm đường sắt trong đồi xanh"
+        "vi": "Miệng hầm đường sắt trong đồi xanh",
+        "ja": "緑の丘にある鉄道トンネルの入口"
       },
       "need": {
         "vi": "Miệng hầm đường sắt trong đồi xanh",
-        "en": "Railway tunnel mouth in green hill"
+        "en": "Railway tunnel mouth in green hill",
+        "ja": "緑の丘にある鉄道トンネルの入口"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G4",
@@ -2111,11 +3010,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Modern Tokyo-style underground platform",
-        "vi": "Sân ga ngầm hiện đại kiểu Tokyo"
+        "vi": "Sân ga ngầm hiện đại kiểu Tokyo",
+        "ja": "東京風のモダンな地下ホーム"
       },
       "need": {
         "vi": "Sân ga ngầm hiện đại kiểu Tokyo",
-        "en": "Modern Tokyo-style underground platform"
+        "en": "Modern Tokyo-style underground platform",
+        "ja": "東京風のモダンな地下ホーム"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G5",
@@ -2132,11 +3033,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Summer festival meadow: sky layer",
-        "vi": "Đồng cỏ lễ hội: lớp sky"
+        "vi": "Đồng cỏ lễ hội: lớp sky",
+        "ja": "夏祭りの草原：skyレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội: lớp sky",
-        "en": "Summer festival meadow: sky layer"
+        "en": "Summer festival meadow: sky layer",
+        "ja": "夏祭りの草原：skyレイヤー"
       },
       "spec": "Tranh Gemini (agy) nguyên tấm: trời + đồng cỏ · Gemini (agy) single plate: sky + meadow",
       "folder": "gen/G6",
@@ -2153,11 +3056,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Summer festival meadow: field layer",
-        "vi": "Đồng cỏ lễ hội: lớp field"
+        "vi": "Đồng cỏ lễ hội: lớp field",
+        "ja": "夏祭りの草原：fieldレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội: lớp field",
-        "en": "Summer festival meadow: field layer"
+        "en": "Summer festival meadow: field layer",
+        "ja": "夏祭りの草原：fieldレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G6",
@@ -2174,11 +3079,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Summer festival meadow: lanterns layer",
-        "vi": "Đồng cỏ lễ hội: lớp lanterns"
+        "vi": "Đồng cỏ lễ hội: lớp lanterns",
+        "ja": "夏祭りの草原：lanternsレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội: lớp lanterns",
-        "en": "Summer festival meadow: lanterns layer"
+        "en": "Summer festival meadow: lanterns layer",
+        "ja": "夏祭りの草原：lanternsレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G6L",
@@ -2195,11 +3102,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Festival meadow (vertical): sky layer",
-        "vi": "Đồng cỏ lễ hội (dọc): lớp sky"
+        "vi": "Đồng cỏ lễ hội (dọc): lớp sky",
+        "ja": "夏祭りの草原（縦）：skyレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội (dọc): lớp sky",
-        "en": "Festival meadow (vertical): sky layer"
+        "en": "Festival meadow (vertical): sky layer",
+        "ja": "夏祭りの草原（縦）：skyレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G6v",
@@ -2216,11 +3125,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Festival meadow (vertical): field layer",
-        "vi": "Đồng cỏ lễ hội (dọc): lớp field"
+        "vi": "Đồng cỏ lễ hội (dọc): lớp field",
+        "ja": "夏祭りの草原（縦）：fieldレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội (dọc): lớp field",
-        "en": "Festival meadow (vertical): field layer"
+        "en": "Festival meadow (vertical): field layer",
+        "ja": "夏祭りの草原（縦）：fieldレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G6v",
@@ -2237,11 +3148,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Festival meadow (vertical): lanterns layer",
-        "vi": "Đồng cỏ lễ hội (dọc): lớp lanterns"
+        "vi": "Đồng cỏ lễ hội (dọc): lớp lanterns",
+        "ja": "夏祭りの草原（縦）：lanternsレイヤー"
       },
       "need": {
         "vi": "Đồng cỏ lễ hội (dọc): lớp lanterns",
-        "en": "Festival meadow (vertical): lanterns layer"
+        "en": "Festival meadow (vertical): lanterns layer",
+        "ja": "夏祭りの草原（縦）：lanternsレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G6v",
@@ -2258,11 +3171,13 @@
       "aspect": "4/1",
       "alt": {
         "en": "Coastal railway: sea layer",
-        "vi": "Đường ray ven biển: lớp sea"
+        "vi": "Đường ray ven biển: lớp sea",
+        "ja": "海沿いの線路：seaレイヤー"
       },
       "need": {
         "vi": "Đường ray ven biển: lớp sea",
-        "en": "Coastal railway: sea layer"
+        "en": "Coastal railway: sea layer",
+        "ja": "海沿いの線路：seaレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G7",
@@ -2279,11 +3194,13 @@
       "aspect": "4/1",
       "alt": {
         "en": "Coastal railway: hills layer",
-        "vi": "Đường ray ven biển: lớp hills"
+        "vi": "Đường ray ven biển: lớp hills",
+        "ja": "海沿いの線路：hillsレイヤー"
       },
       "need": {
         "vi": "Đường ray ven biển: lớp hills",
-        "en": "Coastal railway: hills layer"
+        "en": "Coastal railway: hills layer",
+        "ja": "海沿いの線路：hillsレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G7",
@@ -2300,11 +3217,13 @@
       "aspect": "4/1",
       "alt": {
         "en": "Coastal railway: poles layer",
-        "vi": "Đường ray ven biển: lớp poles"
+        "vi": "Đường ray ven biển: lớp poles",
+        "ja": "海沿いの線路：polesレイヤー"
       },
       "need": {
         "vi": "Đường ray ven biển: lớp poles",
-        "en": "Coastal railway: poles layer"
+        "en": "Coastal railway: poles layer",
+        "ja": "海沿いの線路：polesレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G7",
@@ -2321,11 +3240,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Sunset terminal: sky layer",
-        "vi": "Ga cuối hoàng hôn: lớp sky"
+        "vi": "Ga cuối hoàng hôn: lớp sky",
+        "ja": "夕暮れの終着駅：skyレイヤー"
       },
       "need": {
         "vi": "Ga cuối hoàng hôn: lớp sky",
-        "en": "Sunset terminal: sky layer"
+        "en": "Sunset terminal: sky layer",
+        "ja": "夕暮れの終着駅：skyレイヤー"
       },
       "spec": "Tranh Gemini (agy) nguyên tấm: trời, biển, hải đăng, tàu · Gemini (agy) single plate: sky, sea, lighthouse, train",
       "folder": "gen/G8",
@@ -2342,11 +3263,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Sunset terminal: sea layer",
-        "vi": "Ga cuối hoàng hôn: lớp sea"
+        "vi": "Ga cuối hoàng hôn: lớp sea",
+        "ja": "夕暮れの終着駅：seaレイヤー"
       },
       "need": {
         "vi": "Ga cuối hoàng hôn: lớp sea",
-        "en": "Sunset terminal: sea layer"
+        "en": "Sunset terminal: sea layer",
+        "ja": "夕暮れの終着駅：seaレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8",
@@ -2363,11 +3286,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Sunset terminal: lighthouse layer",
-        "vi": "Ga cuối hoàng hôn: lớp lighthouse"
+        "vi": "Ga cuối hoàng hôn: lớp lighthouse",
+        "ja": "夕暮れの終着駅：lighthouseレイヤー"
       },
       "need": {
         "vi": "Ga cuối hoàng hôn: lớp lighthouse",
-        "en": "Sunset terminal: lighthouse layer"
+        "en": "Sunset terminal: lighthouse layer",
+        "ja": "夕暮れの終着駅：lighthouseレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8",
@@ -2384,11 +3309,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Sunset terminal: fore layer",
-        "vi": "Ga cuối hoàng hôn: lớp fore"
+        "vi": "Ga cuối hoàng hôn: lớp fore",
+        "ja": "夕暮れの終着駅：foreレイヤー"
       },
       "need": {
         "vi": "Ga cuối hoàng hôn: lớp fore",
-        "en": "Sunset terminal: fore layer"
+        "en": "Sunset terminal: fore layer",
+        "ja": "夕暮れの終着駅：foreレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8",
@@ -2405,11 +3332,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Sunset terminal (vertical): sky layer",
-        "vi": "Ga cuối (dọc): lớp sky"
+        "vi": "Ga cuối (dọc): lớp sky",
+        "ja": "夕暮れの終着駅（縦）：skyレイヤー"
       },
       "need": {
         "vi": "Ga cuối (dọc): lớp sky",
-        "en": "Sunset terminal (vertical): sky layer"
+        "en": "Sunset terminal (vertical): sky layer",
+        "ja": "夕暮れの終着駅（縦）：skyレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8v",
@@ -2426,11 +3355,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Sunset terminal (vertical): lighthouse layer",
-        "vi": "Ga cuối (dọc): lớp lighthouse"
+        "vi": "Ga cuối (dọc): lớp lighthouse",
+        "ja": "夕暮れの終着駅（縦）：lighthouseレイヤー"
       },
       "need": {
         "vi": "Ga cuối (dọc): lớp lighthouse",
-        "en": "Sunset terminal (vertical): lighthouse layer"
+        "en": "Sunset terminal (vertical): lighthouse layer",
+        "ja": "夕暮れの終着駅（縦）：lighthouseレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8v",
@@ -2447,11 +3378,13 @@
       "aspect": "9/16",
       "alt": {
         "en": "Sunset terminal (vertical): fore layer",
-        "vi": "Ga cuối (dọc): lớp fore"
+        "vi": "Ga cuối (dọc): lớp fore",
+        "ja": "夕暮れの終着駅（縦）：foreレイヤー"
       },
       "need": {
         "vi": "Ga cuối (dọc): lớp fore",
-        "en": "Sunset terminal (vertical): fore layer"
+        "en": "Sunset terminal (vertical): fore layer",
+        "ja": "夕暮れの終着駅（縦）：foreレイヤー"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G8v",
@@ -2468,11 +3401,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Chibi Đạt character sheet",
-        "vi": "Bảng thiết kế nhân vật chibi Đạt (trước/nghiêng/sau)"
+        "vi": "Bảng thiết kế nhân vật chibi Đạt (trước/nghiêng/sau)",
+        "ja": "ちびĐạtのキャラクターシート"
       },
       "need": {
         "vi": "Bảng thiết kế nhân vật chibi Đạt (trước/nghiêng/sau)",
-        "en": "Chibi Đạt character sheet"
+        "en": "Chibi Đạt character sheet",
+        "ja": "ちびĐạtのキャラクターシート"
       },
       "spec": "Ảnh Gemini (agy) đã xoá watermark, tách lớp, xuất AVIF/WebP · Gemini (agy) image, watermark removed, layered, AVIF/WebP",
       "folder": "gen/G9",
@@ -2489,11 +3424,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Hà Giang station stamp",
-        "vi": "Con dấu ga Hà Giang"
+        "vi": "Con dấu ga Hà Giang",
+        "ja": "ハザン駅のスタンプ"
       },
       "need": {
         "vi": "Con dấu ga Hà Giang",
-        "en": "Hà Giang station stamp"
+        "en": "Hà Giang station stamp",
+        "ja": "ハザン駅のスタンプ"
       },
       "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
       "folder": "gen/G10",
@@ -2510,11 +3447,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Tam Đảo station stamp",
-        "vi": "Con dấu ga Tam Đảo"
+        "vi": "Con dấu ga Tam Đảo",
+        "ja": "タムダオ駅のスタンプ"
       },
       "need": {
         "vi": "Con dấu ga Tam Đảo",
-        "en": "Tam Đảo station stamp"
+        "en": "Tam Đảo station stamp",
+        "ja": "タムダオ駅のスタンプ"
       },
       "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
       "folder": "gen/G10",
@@ -2531,11 +3470,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Tà Xùa station stamp",
-        "vi": "Con dấu ga Tà Xùa"
+        "vi": "Con dấu ga Tà Xùa",
+        "ja": "タースア駅のスタンプ"
       },
       "need": {
         "vi": "Con dấu ga Tà Xùa",
-        "en": "Tà Xùa station stamp"
+        "en": "Tà Xùa station stamp",
+        "ja": "タースア駅のスタンプ"
       },
       "spec": "Tem Gemini (agy) một màu mực, xoá nền bằng stamp_alpha.py · Gemini (agy) one-ink stamp, background keyed out",
       "folder": "gen/G10",
@@ -2552,11 +3493,13 @@
       "aspect": "3/4",
       "alt": {
         "en": "Painting of Ma Pi Leng pass and the Nho Que river",
-        "vi": "Tranh vẽ đèo Mã Pì Lèng và sông Nho Quế"
+        "vi": "Tranh vẽ đèo Mã Pì Lèng và sông Nho Quế",
+        "ja": "マピレン峠とニョクエ川の絵"
       },
       "need": {
         "vi": "Tranh vẽ đèo Mã Pì Lèng và sông Nho Quế",
-        "en": "Painting of Ma Pi Leng pass and the Nho Que river"
+        "en": "Painting of Ma Pi Leng pass and the Nho Que river",
+        "ja": "マピレン峠とニョクエ川の絵"
       },
       "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
       "folder": "gen/T1",
@@ -2573,11 +3516,13 @@
       "aspect": "3/4",
       "alt": {
         "en": "Painting of the stone church of Tam Dao in the clouds",
-        "vi": "Tranh vẽ nhà thờ đá Tam Đảo trong mây"
+        "vi": "Tranh vẽ nhà thờ đá Tam Đảo trong mây",
+        "ja": "雲に包まれたタムダオの石造り教会の絵"
       },
       "need": {
         "vi": "Tranh vẽ nhà thờ đá Tam Đảo trong mây",
-        "en": "Painting of the stone church of Tam Dao in the clouds"
+        "en": "Painting of the stone church of Tam Dao in the clouds",
+        "ja": "雲に包まれたタムダオの石造り教会の絵"
       },
       "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
       "folder": "gen/T2",
@@ -2594,11 +3539,13 @@
       "aspect": "3/4",
       "alt": {
         "en": "Painting of the Ta Xua ridge above a sea of clouds",
-        "vi": "Tranh vẽ sống lưng khủng long Tà Xùa trên biển mây"
+        "vi": "Tranh vẽ sống lưng khủng long Tà Xùa trên biển mây",
+        "ja": "雲海の上に続くタースアの尾根の絵"
       },
       "need": {
         "vi": "Tranh vẽ sống lưng khủng long Tà Xùa trên biển mây",
-        "en": "Painting of the Ta Xua ridge above a sea of clouds"
+        "en": "Painting of the Ta Xua ridge above a sea of clouds",
+        "ja": "雲海の上に続くタースアの尾根の絵"
       },
       "spec": "Tranh Gemini (agy), đứng tạm cho tới khi có clip thật · Gemini (agy) painting, stands in until the real clip exists",
       "folder": "gen/T3",
@@ -2615,11 +3562,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a lantern with a lively flame",
-        "vi": "đèn lồng có ngọn lửa"
+        "vi": "đèn lồng có ngọn lửa",
+        "ja": "炎がゆれるランタン"
       },
       "need": {
         "vi": "đèn lồng có ngọn lửa",
-        "en": "a lantern with a lively flame"
+        "en": "a lantern with a lively flame",
+        "ja": "炎がゆれるランタン"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2636,11 +3585,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a wooden camera",
-        "vi": "máy ảnh gỗ"
+        "vi": "máy ảnh gỗ",
+        "ja": "木製のカメラ"
       },
       "need": {
         "vi": "máy ảnh gỗ",
-        "en": "a wooden camera"
+        "en": "a wooden camera",
+        "ja": "木製のカメラ"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2657,11 +3608,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a magnifying glass with an eye",
-        "vi": "kính lúp có con mắt"
+        "vi": "kính lúp có con mắt",
+        "ja": "目が映る虫眼鏡"
       },
       "need": {
         "vi": "kính lúp có con mắt",
-        "en": "a magnifying glass with an eye"
+        "en": "a magnifying glass with an eye",
+        "ja": "目が映る虫眼鏡"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2678,11 +3631,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a graph of wooden balls",
-        "vi": "đồ thị bi gỗ nối nhau"
+        "vi": "đồ thị bi gỗ nối nhau",
+        "ja": "木の玉をつないだグラフ"
       },
       "need": {
         "vi": "đồ thị bi gỗ nối nhau",
-        "en": "a graph of wooden balls"
+        "en": "a graph of wooden balls",
+        "ja": "木の玉をつないだグラフ"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2699,11 +3654,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a llama with a green scarf",
-        "vi": "lạc đà quàng khăn xanh"
+        "vi": "lạc đà quàng khăn xanh",
+        "ja": "緑のマフラーを巻いたラマ"
       },
       "need": {
         "vi": "lạc đà quàng khăn xanh",
-        "en": "a llama with a green scarf"
+        "en": "a llama with a green scarf",
+        "ja": "緑のマフラーを巻いたラマ"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2720,11 +3677,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a rocket with a lightning bolt",
-        "vi": "tên lửa có tia sét"
+        "vi": "tên lửa có tia sét",
+        "ja": "稲妻マークのロケット"
       },
       "need": {
         "vi": "tên lửa có tia sét",
-        "en": "a rocket with a lightning bolt"
+        "en": "a rocket with a lightning bolt",
+        "ja": "稲妻マークのロケット"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2741,11 +3700,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "an open toolbox",
-        "vi": "hộp đồ nghề mở"
+        "vi": "hộp đồ nghề mở",
+        "ja": "開いた工具箱"
       },
       "need": {
         "vi": "hộp đồ nghề mở",
-        "en": "an open toolbox"
+        "en": "an open toolbox",
+        "ja": "開いた工具箱"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2762,11 +3723,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "an elephant carrying drawers",
-        "vi": "voi cõng tủ hồ sơ"
+        "vi": "voi cõng tủ hồ sơ",
+        "ja": "引き出しを背負ったゾウ"
       },
       "need": {
         "vi": "voi cõng tủ hồ sơ",
-        "en": "an elephant carrying drawers"
+        "en": "an elephant carrying drawers",
+        "ja": "引き出しを背負ったゾウ"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2783,11 +3746,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "an atom in a glass globe",
-        "vi": "nguyên tử trong cầu kính"
+        "vi": "nguyên tử trong cầu kính",
+        "ja": "ガラス玉の中の原子"
       },
       "need": {
         "vi": "nguyên tử trong cầu kính",
-        "en": "an atom in a glass globe"
+        "en": "an atom in a glass globe",
+        "ja": "ガラス玉の中の原子"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2804,11 +3769,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a black toy locomotive",
-        "vi": "đầu tàu đồ chơi đen"
+        "vi": "đầu tàu đồ chơi đen",
+        "ja": "黒いおもちゃの機関車"
       },
       "need": {
         "vi": "đầu tàu đồ chơi đen",
-        "en": "a black toy locomotive"
+        "en": "a black toy locomotive",
+        "ja": "黒いおもちゃの機関車"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2825,11 +3792,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "three stacked cubes",
-        "vi": "ba khối lập phương"
+        "vi": "ba khối lập phương",
+        "ja": "積み重なった3つの立方体"
       },
       "need": {
         "vi": "ba khối lập phương",
-        "en": "three stacked cubes"
+        "en": "three stacked cubes",
+        "ja": "積み重なった3つの立方体"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2846,11 +3815,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a small circuit board",
-        "vi": "bo mạch nhỏ"
+        "vi": "bo mạch nhỏ",
+        "ja": "小さな基板"
       },
       "need": {
         "vi": "bo mạch nhỏ",
-        "en": "a small circuit board"
+        "en": "a small circuit board",
+        "ja": "小さな基板"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2867,11 +3838,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a raspberry on a board",
-        "vi": "quả mâm xôi trên bo mạch"
+        "vi": "quả mâm xôi trên bo mạch",
+        "ja": "基板にのったラズベリー"
       },
       "need": {
         "vi": "quả mâm xôi trên bo mạch",
-        "en": "a raspberry on a board"
+        "en": "a raspberry on a board",
+        "ja": "基板にのったラズベリー"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2888,11 +3861,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a coiled cable",
-        "vi": "cuộn cáp hai dây"
+        "vi": "cuộn cáp hai dây",
+        "ja": "巻いたケーブル"
       },
       "need": {
         "vi": "cuộn cáp hai dây",
-        "en": "a coiled cable"
+        "en": "a coiled cable",
+        "ja": "巻いたケーブル"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2909,11 +3884,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a whale carrying containers",
-        "vi": "cá voi chở container"
+        "vi": "cá voi chở container",
+        "ja": "コンテナを運ぶクジラ"
       },
       "need": {
         "vi": "cá voi chở container",
-        "en": "a whale carrying containers"
+        "en": "a whale carrying containers",
+        "ja": "コンテナを運ぶクジラ"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2930,11 +3907,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "gears in a loop",
-        "vi": "bánh răng quay vòng"
+        "vi": "bánh răng quay vòng",
+        "ja": "輪になった歯車"
       },
       "need": {
         "vi": "bánh răng quay vòng",
-        "en": "gears in a loop"
+        "en": "gears in a loop",
+        "ja": "輪になった歯車"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2951,11 +3930,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "a server cabinet with a padlock",
-        "vi": "tủ máy chủ có khoá"
+        "vi": "tủ máy chủ có khoá",
+        "ja": "南京錠つきのサーバーラック"
       },
       "need": {
         "vi": "tủ máy chủ có khoá",
-        "en": "a server cabinet with a padlock"
+        "en": "a server cabinet with a padlock",
+        "ja": "南京錠つきのサーバーラック"
       },
       "spec": "Đồ vật Gemini, tách nền bằng key_props.py · Gemini prop, keyed with key_props.py",
       "folder": "gen/G12",
@@ -2972,11 +3953,13 @@
       "aspect": "3763/974",
       "alt": {
         "vi": "Cảnh ngoài cửa sổ tàu: trời mây",
-        "en": "Train window view: sky"
+        "en": "Train window view: sky",
+        "ja": "車窓の景色：空"
       },
       "need": {
         "vi": "Cảnh ngoài cửa sổ tàu: trời mây",
-        "en": "Train window view: sky"
+        "en": "Train window view: sky",
+        "ja": "車窓の景色：空"
       },
       "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
       "folder": "gen/W1",
@@ -2993,11 +3976,13 @@
       "aspect": "3763/974",
       "alt": {
         "vi": "Cảnh ngoài cửa sổ tàu: làng và đồi",
-        "en": "Train window view: village and hills"
+        "en": "Train window view: village and hills",
+        "ja": "車窓の景色：村と丘"
       },
       "need": {
         "vi": "Cảnh ngoài cửa sổ tàu: làng và đồi",
-        "en": "Train window view: village and hills"
+        "en": "Train window view: village and hills",
+        "ja": "車窓の景色：村と丘"
       },
       "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
       "folder": "gen/W1",
@@ -3014,11 +3999,13 @@
       "aspect": "3763/974",
       "alt": {
         "vi": "Cảnh ngoài cửa sổ tàu: ruộng lúa gần",
-        "en": "Train window view: near rice rows"
+        "en": "Train window view: near rice rows",
+        "ja": "車窓の景色：手前の田んぼ"
       },
       "need": {
         "vi": "Cảnh ngoài cửa sổ tàu: ruộng lúa gần",
-        "en": "Train window view: near rice rows"
+        "en": "Train window view: near rice rows",
+        "ja": "車窓の景色：手前の田んぼ"
       },
       "spec": "Tranh Gemini (agy) tách lớp, lặp liền mạch, trôi bằng CSS · Gemini (agy) painting split into seamless strips, scrolled with CSS",
       "folder": "gen/W1",
@@ -3035,11 +4022,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Train arriving at a rural station",
-        "vi": "Tàu tới ga quê"
+        "vi": "Tàu tới ga quê",
+        "ja": "田舎の駅に到着する電車"
       },
       "need": {
         "vi": "Tàu tới ga quê",
-        "en": "Train arriving at a rural station"
+        "en": "Train arriving at a rural station",
+        "ja": "田舎の駅に到着する電車"
       },
       "spec": "Clip Gemini web từ tranh G3, 720p, 12 fps × 120 khung, tua theo cuộn · Gemini web clip animated from G3, 720p, 12 fps × 120 frames, scroll-scrubbed",
       "folder": "gen/video",
@@ -3057,11 +4046,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Train in tunnel (scroll-scrubbed sequence)",
-        "vi": "Tàu chạy trong hầm (chuỗi ảnh cuộn tua)"
+        "vi": "Tàu chạy trong hầm (chuỗi ảnh cuộn tua)",
+        "ja": "トンネルを走る電車（スクロール連動の連番画像）"
       },
       "need": {
         "vi": "Tàu chạy trong hầm (chuỗi ảnh cuộn tua)",
-        "en": "Train in tunnel (scroll-scrubbed sequence)"
+        "en": "Train in tunnel (scroll-scrubbed sequence)",
+        "ja": "トンネルを走る電車（スクロール連動の連番画像）"
       },
       "spec": "Clip Gemini web từ tranh G4, 720p, 12 fps × 120 khung, không LUT · Gemini web clip animated from G4, 720p, 12 fps × 120 frames, no LUT",
       "folder": "gen/video",
@@ -3112,11 +4103,13 @@
       "aspect": "21/9",
       "alt": {
         "en": "Sea of clouds (fallback for Tà Xùa clip)",
-        "vi": "Biển mây (dự phòng cho clip Tà Xùa)"
+        "vi": "Biển mây (dự phòng cho clip Tà Xùa)",
+        "ja": "雲海（タースアの動画の代わり）"
       },
       "need": {
         "vi": "Biển mây (dự phòng cho clip Tà Xùa)",
-        "en": "Sea of clouds (fallback for Tà Xùa clip)"
+        "en": "Sea of clouds (fallback for Tà Xùa clip)",
+        "ja": "雲海（タースアの動画の代わり）"
       },
       "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
       "folder": null,
@@ -3133,11 +4126,13 @@
       "aspect": "16/9",
       "alt": {
         "vi": "Sân ga ngầm ấm áp, đèn khẽ đung đưa",
-        "en": "Cozy underground platform with softly swaying lamps"
+        "en": "Cozy underground platform with softly swaying lamps",
+        "ja": "ランプがやさしく揺れる、あたたかな地下ホーム"
       },
       "need": {
         "vi": "Sân ga ngầm ấm áp (tranh động)",
-        "en": "Cozy underground platform (animated painting)"
+        "en": "Cozy underground platform (animated painting)",
+        "ja": "あたたかな地下ホーム（動く絵）"
       },
       "spec": "Clip Gemini web tiến dọc sân ga, khung cách đều theo chuyển động (even_seq.py), tua theo cuộn · Gemini web dolly clip, evenly spaced frames, scroll-scrubbed",
       "folder": "gen/video",
@@ -3181,11 +4176,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Subway platform (poster)",
-        "vi": "Sân ga ngầm (ảnh poster)"
+        "vi": "Sân ga ngầm (ảnh poster)",
+        "ja": "地下ホーム（ポスター画像）"
       },
       "need": {
         "en": "Poster frame of V5",
-        "vi": "Khung poster của V5"
+        "vi": "Khung poster của V5",
+        "ja": "V5のポスター画像"
       },
       "spec": "Generated by media:loop",
       "folder": "gen/video",
@@ -3202,11 +4199,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Train along the coast",
-        "vi": "Tàu chạy ven biển"
+        "vi": "Tàu chạy ven biển",
+        "ja": "海沿いを走る電車"
       },
       "need": {
         "vi": "Tàu chạy ven biển",
-        "en": "Train along the coast"
+        "en": "Train along the coast",
+        "ja": "海沿いを走る電車"
       },
       "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
       "folder": null,
@@ -3223,11 +4222,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Green Vietnamese rice fields (drone)",
-        "vi": "Ruộng lúa xanh Việt Nam (flycam)"
+        "vi": "Ruộng lúa xanh Việt Nam (flycam)",
+        "ja": "ベトナムの緑の田んぼ（ドローン撮影）"
       },
       "need": {
         "vi": "Ruộng lúa xanh Việt Nam (flycam)",
-        "en": "Green Vietnamese rice fields (drone)"
+        "en": "Green Vietnamese rice fields (drone)",
+        "ja": "ベトナムの緑の田んぼ（ドローン撮影）"
       },
       "spec": "Clip Gemini web (Veo) từ tranh G, làm sạch logo, ≤3 MB · Gemini web clip animated from the G art, ≤3 MB",
       "folder": null,
@@ -3244,11 +4245,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Chibi Đạt 3D",
-        "vi": "Chibi Đạt 3D (idle / look / wave)"
+        "vi": "Chibi Đạt 3D (idle / look / wave)",
+        "ja": "ちびĐạt 3D"
       },
       "need": {
         "vi": "Chibi Đạt 3D (idle / look / wave)",
-        "en": "Chibi Đạt 3D"
+        "en": "Chibi Đạt 3D",
+        "ja": "ちびĐạt 3D"
       },
       "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
       "folder": null,
@@ -3265,11 +4268,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Exploded E-nose board",
-        "vi": "Bo E-nose tách lớp"
+        "vi": "Bo E-nose tách lớp",
+        "ja": "電子鼻の基板の分解図"
       },
       "need": {
         "vi": "Bo E-nose tách lớp",
-        "en": "Exploded E-nose board"
+        "en": "Exploded E-nose board",
+        "ja": "電子鼻の基板の分解図"
       },
       "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
       "folder": null,
@@ -3286,11 +4291,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Billiard table + ceiling camera",
-        "vi": "Bàn bi-a + camera trần"
+        "vi": "Bàn bi-a + camera trần",
+        "ja": "ビリヤード台と天井カメラ"
       },
       "need": {
         "vi": "Bàn bi-a + camera trần",
-        "en": "Billiard table + ceiling camera"
+        "en": "Billiard table + ceiling camera",
+        "ja": "ビリヤード台と天井カメラ"
       },
       "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
       "folder": null,
@@ -3307,11 +4314,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "EstateSmart tube house",
-        "vi": "Nhà ống EstateSmart"
+        "vi": "Nhà ống EstateSmart",
+        "ja": "EstateSmartの細長い家"
       },
       "need": {
         "vi": "Nhà ống EstateSmart",
-        "en": "EstateSmart tube house"
+        "en": "EstateSmart tube house",
+        "ja": "EstateSmartの細長い家"
       },
       "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
       "folder": null,
@@ -3328,11 +4337,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Small low-poly train",
-        "vi": "Đoàn tàu nhỏ low-poly"
+        "vi": "Đoàn tàu nhỏ low-poly",
+        "ja": "ローポリの小さな電車"
       },
       "need": {
         "vi": "Đoàn tàu nhỏ low-poly",
-        "en": "Small low-poly train"
+        "en": "Small low-poly train",
+        "ja": "ローポリの小さな電車"
       },
       "spec": "GLB nén Draco, ≤2 MB (chibi ≤3 MB), có poster · Draco GLB ≤2 MB (chibi ≤3 MB), with poster",
       "folder": null,
@@ -3349,11 +4360,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Billiard hall watched by an AI camera",
-        "vi": "Tranh: Quán bi-a có camera AI"
+        "vi": "Tranh: Quán bi-a có camera AI",
+        "ja": "絵：AIカメラが見守るビリヤード場"
       },
       "need": {
         "vi": "Tranh: Quán bi-a có camera AI",
-        "en": "Painting: Billiard hall watched by an AI camera"
+        "en": "Painting: Billiard hall watched by an AI camera",
+        "ja": "絵：AIカメラが見守るビリヤード場"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3370,11 +4383,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Hanoi street corner with a map pin",
-        "vi": "Tranh: Góc phố Hà Nội có ghim bản đồ"
+        "vi": "Tranh: Góc phố Hà Nội có ghim bản đồ",
+        "ja": "絵：地図のピンが立つハノイの街角"
       },
       "need": {
         "vi": "Tranh: Góc phố Hà Nội có ghim bản đồ",
-        "en": "Painting: Hanoi street corner with a map pin"
+        "en": "Painting: Hanoi street corner with a map pin",
+        "ja": "絵：地図のピンが立つハノイの街角"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3391,11 +4406,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Electronic nose on a workbench",
-        "vi": "Tranh: Mũi điện tử trên bàn thợ"
+        "vi": "Tranh: Mũi điện tử trên bàn thợ",
+        "ja": "絵：作業台の上の電子鼻"
       },
       "need": {
         "vi": "Tranh: Mũi điện tử trên bàn thợ",
-        "en": "Painting: Electronic nose on a workbench"
+        "en": "Painting: Electronic nose on a workbench",
+        "ja": "絵：作業台の上の電子鼻"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3412,11 +4429,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Lanterns joined into a network",
-        "vi": "Tranh: Đèn trời nối nhau thành mạng"
+        "vi": "Tranh: Đèn trời nối nhau thành mạng",
+        "ja": "絵：ネットワークのようにつながる灯り"
       },
       "need": {
         "vi": "Tranh: Đèn trời nối nhau thành mạng",
-        "en": "Painting: Lanterns joined into a network"
+        "en": "Painting: Lanterns joined into a network",
+        "ja": "絵：ネットワークのようにつながる灯り"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3433,11 +4452,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Laptop tracing the bones of a hand",
-        "vi": "Tranh: Laptop vẽ khung xương bàn tay"
+        "vi": "Tranh: Laptop vẽ khung xương bàn tay",
+        "ja": "絵：手の骨格をなぞるノートパソコン"
       },
       "need": {
         "vi": "Tranh: Laptop vẽ khung xương bàn tay",
-        "en": "Painting: Laptop tracing the bones of a hand"
+        "en": "Painting: Laptop tracing the bones of a hand",
+        "ja": "絵：手の骨格をなぞるノートパソコン"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3454,11 +4475,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Laptop with speech bubbles",
-        "vi": "Tranh: Laptop và bong bóng trò chuyện"
+        "vi": "Tranh: Laptop và bong bóng trò chuyện",
+        "ja": "絵：吹き出しとノートパソコン"
       },
       "need": {
         "vi": "Tranh: Laptop và bong bóng trò chuyện",
-        "en": "Painting: Laptop with speech bubbles"
+        "en": "Painting: Laptop with speech bubbles",
+        "ja": "絵：吹き出しとノートパソコン"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3475,11 +4498,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Floating island with a torii gate",
-        "vi": "Tranh: Đảo bay có cổng torii"
+        "vi": "Tranh: Đảo bay có cổng torii",
+        "ja": "絵：鳥居のある空飛ぶ島"
       },
       "need": {
         "vi": "Tranh: Đảo bay có cổng torii",
-        "en": "Painting: Floating island with a torii gate"
+        "en": "Painting: Floating island with a torii gate",
+        "ja": "絵：鳥居のある空飛ぶ島"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3496,11 +4521,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Wooden clog shop",
-        "vi": "Tranh: Cửa hàng guốc gỗ"
+        "vi": "Tranh: Cửa hàng guốc gỗ",
+        "ja": "絵：木のサンダルのお店"
       },
       "need": {
         "vi": "Tranh: Cửa hàng guốc gỗ",
-        "en": "Painting: Wooden clog shop"
+        "en": "Painting: Wooden clog shop",
+        "ja": "絵：木のサンダルのお店"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3517,11 +4544,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting: Watercolour desk",
-        "vi": "Tranh: Bàn vẽ màu nước"
+        "vi": "Tranh: Bàn vẽ màu nước",
+        "ja": "絵：水彩画の机"
       },
       "need": {
         "vi": "Tranh: Bàn vẽ màu nước",
-        "en": "Painting: Watercolour desk"
+        "en": "Painting: Watercolour desk",
+        "ja": "絵：水彩画の机"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3538,11 +4567,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: AI classroom",
-        "vi": "Tranh: Lớp học AI"
+        "vi": "Tranh: Lớp học AI",
+        "ja": "絵：AIの教室"
       },
       "need": {
         "vi": "Tranh: Lớp học AI",
-        "en": "Painting: AI classroom"
+        "en": "Painting: AI classroom",
+        "ja": "絵：AIの教室"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3559,11 +4590,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: Team table",
-        "vi": "Tranh: Bàn làm việc nhóm"
+        "vi": "Tranh: Bàn làm việc nhóm",
+        "ja": "絵：チームの作業机"
       },
       "need": {
         "vi": "Tranh: Bàn làm việc nhóm",
-        "en": "Painting: Team table"
+        "en": "Painting: Team table",
+        "ja": "絵：チームの作業机"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3580,11 +4613,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: Demo day stage",
-        "vi": "Tranh: Sân khấu demo day"
+        "vi": "Tranh: Sân khấu demo day",
+        "ja": "絵：デモデーのステージ"
       },
       "need": {
         "vi": "Tranh: Sân khấu demo day",
-        "en": "Painting: Demo day stage"
+        "en": "Painting: Demo day stage",
+        "ja": "絵：デモデーのステージ"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3601,11 +4636,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: Self-driving car workshop",
-        "vi": "Tranh: Xưởng xe tự lái"
+        "vi": "Tranh: Xưởng xe tự lái",
+        "ja": "絵：自動運転車の工房"
       },
       "need": {
         "vi": "Tranh: Xưởng xe tự lái",
-        "en": "Painting: Self-driving car workshop"
+        "en": "Painting: Self-driving car workshop",
+        "ja": "絵：自動運転車の工房"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3622,11 +4659,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: Robotics lab",
-        "vi": "Tranh: Phòng lab robot"
+        "vi": "Tranh: Phòng lab robot",
+        "ja": "絵：ロボット研究室"
       },
       "need": {
         "vi": "Tranh: Phòng lab robot",
-        "en": "Painting: Robotics lab"
+        "en": "Painting: Robotics lab",
+        "ja": "絵：ロボット研究室"
       },
       "spec": "Tranh Gemini web · Gemini web painting",
       "folder": "gen/N",
@@ -3643,11 +4682,13 @@
       "aspect": "6/5",
       "alt": {
         "en": "Painting: Image labelling studio",
-        "vi": "Tranh: Phòng gán nhãn ảnh"
+        "vi": "Tranh: Phòng gán nhãn ảnh",
+        "ja": "絵：画像ラベリングの作業部屋"
       },
       "need": {
         "vi": "Tranh: Phòng gán nhãn ảnh",
-        "en": "Painting: Image labelling studio"
+        "en": "Painting: Image labelling studio",
+        "ja": "絵：画像ラベリングの作業部屋"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3664,11 +4705,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Graduation cap on books",
-        "vi": "Mũ cử nhân trên chồng sách"
+        "vi": "Mũ cử nhân trên chồng sách",
+        "ja": "本の上の角帽"
       },
       "need": {
         "vi": "Mũ cử nhân trên chồng sách",
-        "en": "Graduation cap on books"
+        "en": "Graduation cap on books",
+        "ja": "本の上の角帽"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3685,11 +4728,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Framed cat with a selection box",
-        "vi": "Khung ảnh mèo được khoanh vùng"
+        "vi": "Khung ảnh mèo được khoanh vùng",
+        "ja": "選択枠で囲まれたネコの額縁"
       },
       "need": {
         "vi": "Khung ảnh mèo được khoanh vùng",
-        "en": "Framed cat with a selection box"
+        "en": "Framed cat with a selection box",
+        "ja": "選択枠で囲まれたネコの額縁"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3706,11 +4751,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Medal",
-        "vi": "Huy chương"
+        "vi": "Huy chương",
+        "ja": "メダル"
       },
       "need": {
         "vi": "Huy chương",
-        "en": "Medal"
+        "en": "Medal",
+        "ja": "メダル"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3727,11 +4774,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Robot car with a camera",
-        "vi": "Xe robot gắn camera"
+        "vi": "Xe robot gắn camera",
+        "ja": "カメラつきのロボットカー"
       },
       "need": {
         "vi": "Xe robot gắn camera",
-        "en": "Robot car with a camera"
+        "en": "Robot car with a camera",
+        "ja": "カメラつきのロボットカー"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3748,11 +4797,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Daruma and brush",
-        "vi": "Búp bê daruma và bút lông"
+        "vi": "Búp bê daruma và bút lông",
+        "ja": "だるまと筆"
       },
       "need": {
         "vi": "Búp bê daruma và bút lông",
-        "en": "Daruma and brush"
+        "en": "Daruma and brush",
+        "ja": "だるまと筆"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3769,11 +4820,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Cloud with a ladder",
-        "vi": "Đám mây có thang"
+        "vi": "Đám mây có thang",
+        "ja": "はしごのかかった雲"
       },
       "need": {
         "vi": "Đám mây có thang",
-        "en": "Cloud with a ladder"
+        "en": "Cloud with a ladder",
+        "ja": "はしごのかかった雲"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3790,11 +4843,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Two medals",
-        "vi": "Hai huy chương"
+        "vi": "Hai huy chương",
+        "ja": "2つのメダル"
       },
       "need": {
         "vi": "Hai huy chương",
-        "en": "Two medals"
+        "en": "Two medals",
+        "ja": "2つのメダル"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3811,11 +4866,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Flask and sensor board",
-        "vi": "Bình thí nghiệm và cảm biến"
+        "vi": "Bình thí nghiệm và cảm biến",
+        "ja": "フラスコとセンサー基板"
       },
       "need": {
         "vi": "Bình thí nghiệm và cảm biến",
-        "en": "Flask and sensor board"
+        "en": "Flask and sensor board",
+        "ja": "フラスコとセンサー基板"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3832,11 +4889,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Globe with headphones",
-        "vi": "Quả địa cầu đeo tai nghe"
+        "vi": "Quả địa cầu đeo tai nghe",
+        "ja": "ヘッドホンをつけた地球儀"
       },
       "need": {
         "vi": "Quả địa cầu đeo tai nghe",
-        "en": "Globe with headphones"
+        "en": "Globe with headphones",
+        "ja": "ヘッドホンをつけた地球儀"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3853,11 +4912,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Network of bright balls",
-        "vi": "Mạng các quả cầu sáng"
+        "vi": "Mạng các quả cầu sáng",
+        "ja": "光る玉のネットワーク"
       },
       "need": {
         "vi": "Mạng các quả cầu sáng",
-        "en": "Network of bright balls"
+        "en": "Network of bright balls",
+        "ja": "光る玉のネットワーク"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3874,11 +4935,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Silver cup with a gear",
-        "vi": "Cúp bạc có bánh răng"
+        "vi": "Cúp bạc có bánh răng",
+        "ja": "歯車のついた銀のカップ"
       },
       "need": {
         "vi": "Cúp bạc có bánh răng",
-        "en": "Silver cup with a gear"
+        "en": "Silver cup with a gear",
+        "ja": "歯車のついた銀のカップ"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3895,11 +4958,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Wooden house on a map",
-        "vi": "Nhà gỗ trên bản đồ"
+        "vi": "Nhà gỗ trên bản đồ",
+        "ja": "地図の上の木の家"
       },
       "need": {
         "vi": "Nhà gỗ trên bản đồ",
-        "en": "Wooden house on a map"
+        "en": "Wooden house on a map",
+        "ja": "地図の上の木の家"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3916,11 +4981,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Gold cup with a ball",
-        "vi": "Cúp vàng và bi"
+        "vi": "Cúp vàng và bi",
+        "ja": "金のカップとビリヤードの球"
       },
       "need": {
         "vi": "Cúp vàng và bi",
-        "en": "Gold cup with a ball"
+        "en": "Gold cup with a ball",
+        "ja": "金のカップとビリヤードの球"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3937,11 +5004,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Robot arm holding a sprout",
-        "vi": "Cánh tay robot cầm mầm cây"
+        "vi": "Cánh tay robot cầm mầm cây",
+        "ja": "芽を持つロボットアーム"
       },
       "need": {
         "vi": "Cánh tay robot cầm mầm cây",
-        "en": "Robot arm holding a sprout"
+        "en": "Robot arm holding a sprout",
+        "ja": "芽を持つロボットアーム"
       },
       "spec": "Tranh Gemini web · Gemini web painting",
       "folder": "gen/N",
@@ -3958,11 +5027,13 @@
       "aspect": "1/1",
       "alt": {
         "en": "Suitcase and ticket",
-        "vi": "Va li và vé tàu"
+        "vi": "Va li và vé tàu",
+        "ja": "スーツケースと切符"
       },
       "need": {
         "vi": "Va li và vé tàu",
-        "en": "Suitcase and ticket"
+        "en": "Suitcase and ticket",
+        "ja": "スーツケースと切符"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -3979,11 +5050,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Coastal line: sky",
-        "vi": "Tuyến ven biển: trời"
+        "vi": "Tuyến ven biển: trời",
+        "ja": "海沿いの路線：空"
       },
       "need": {
         "vi": "Tuyến ven biển: trời",
-        "en": "Coastal line: sky"
+        "en": "Coastal line: sky",
+        "ja": "海沿いの路線：空"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4000,11 +5073,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Coastal line: sea and islands",
-        "vi": "Tuyến ven biển: biển và đảo"
+        "vi": "Tuyến ven biển: biển và đảo",
+        "ja": "海沿いの路線：海と島"
       },
       "need": {
         "vi": "Tuyến ven biển: biển và đảo",
-        "en": "Coastal line: sea and islands"
+        "en": "Coastal line: sea and islands",
+        "ja": "海沿いの路線：海と島"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4021,11 +5096,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Coastal line: track",
-        "vi": "Tuyến ven biển: đường ray"
+        "vi": "Tuyến ven biển: đường ray",
+        "ja": "海沿いの路線：線路"
       },
       "need": {
         "vi": "Tuyến ven biển: đường ray",
-        "en": "Coastal line: track"
+        "en": "Coastal line: track",
+        "ja": "海沿いの路線：線路"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4042,11 +5119,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Train window",
-        "vi": "Ô cửa sổ toa tàu"
+        "vi": "Ô cửa sổ toa tàu",
+        "ja": "電車の窓"
       },
       "need": {
         "vi": "Ô cửa sổ toa tàu",
-        "en": "Train window"
+        "en": "Train window",
+        "ja": "電車の窓"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4063,11 +5142,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Wooden table",
-        "vi": "Mặt bàn gỗ"
+        "vi": "Mặt bàn gỗ",
+        "ja": "木のテーブル"
       },
       "need": {
         "vi": "Mặt bàn gỗ",
-        "en": "Wooden table"
+        "en": "Wooden table",
+        "ja": "木のテーブル"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4084,11 +5165,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting of Ma Pi Leng pass",
-        "vi": "Tranh đèo Mã Pì Lèng"
+        "vi": "Tranh đèo Mã Pì Lèng",
+        "ja": "マピレン峠の絵"
       },
       "need": {
         "vi": "Tranh đèo Mã Pì Lèng",
-        "en": "Painting of Ma Pi Leng pass"
+        "en": "Painting of Ma Pi Leng pass",
+        "ja": "マピレン峠の絵"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4105,11 +5188,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting of Tam Dao",
-        "vi": "Tranh Tam Đảo"
+        "vi": "Tranh Tam Đảo",
+        "ja": "タムダオの絵"
       },
       "need": {
         "vi": "Tranh Tam Đảo",
-        "en": "Painting of Tam Dao"
+        "en": "Painting of Tam Dao",
+        "ja": "タムダオの絵"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4126,11 +5211,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "Painting of Ta Xua",
-        "vi": "Tranh Tà Xùa"
+        "vi": "Tranh Tà Xùa",
+        "ja": "タースアの絵"
       },
       "need": {
         "vi": "Tranh Tà Xùa",
-        "en": "Painting of Ta Xua"
+        "en": "Painting of Ta Xua",
+        "ja": "タースアの絵"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4147,11 +5234,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "The terminal at night",
-        "vi": "Ga cuối về đêm"
+        "vi": "Ga cuối về đêm",
+        "ja": "夜の終着駅"
       },
       "need": {
         "vi": "Ga cuối về đêm",
-        "en": "The terminal at night"
+        "en": "The terminal at night",
+        "ja": "夜の終着駅"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",
@@ -4168,11 +5257,13 @@
       "aspect": "15/4",
       "alt": {
         "en": "Painted cream and green train, side view",
-        "vi": "Tàu kem xanh nhìn ngang"
+        "vi": "Tàu kem xanh nhìn ngang",
+        "ja": "クリーム色と緑の電車の絵、横から"
       },
       "need": {
         "en": "Painted cream and green train, side view",
-        "vi": "Tàu kem xanh nhìn ngang"
+        "vi": "Tàu kem xanh nhìn ngang",
+        "ja": "クリーム色と緑の電車の絵、横から"
       },
       "spec": "Tranh Gemini đã tách nền · Gemini painting, keyed",
       "folder": "gen/L1",
@@ -4189,11 +5280,13 @@
       "aspect": "16/9",
       "alt": {
         "en": "The coast from the window",
-        "vi": "Tuyến ven biển nhìn từ cửa sổ"
+        "vi": "Tuyến ven biển nhìn từ cửa sổ",
+        "ja": "窓から見た海岸"
       },
       "need": {
         "vi": "Tuyến ven biển nhìn từ cửa sổ",
-        "en": "The coast from the window"
+        "en": "The coast from the window",
+        "ja": "窓から見た海岸"
       },
       "spec": "Tranh Gemini web, cắt bằng cut_sheets.py · Gemini web painting, cut with cut_sheets.py",
       "folder": "gen/N",

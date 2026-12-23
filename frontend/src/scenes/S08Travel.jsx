@@ -12,14 +12,16 @@ import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 const C = {
-  title: { en: 'Through the window', vi: 'Qua ô cửa sổ' },
-  intro: { en: 'Three places I keep going back to in my head', vi: 'Ba nơi mình cứ nhớ mãi' },
-  origin: { en: 'where the journey began', vi: 'nơi hành trình bắt đầu' },
-  back: { en: 'Back to the start', vi: 'Về đầu hành trình' },
-  album: { en: 'Open album', vi: 'Xem album' },
+  title: { en: 'Through the window', vi: 'Qua ô cửa sổ', ja: '車窓から' },
+  intro: { en: 'Three places I keep going back to in my head', vi: 'Ba nơi mình cứ nhớ mãi', ja: '今も心に残る3つの場所' },
+  origin: { en: 'where the journey began', vi: 'nơi hành trình bắt đầu', ja: '旅の始まりの場所' },
+  back: { en: 'Back to the start', vi: 'Về đầu hành trình', ja: '旅の始めに戻る' },
+  album: { en: 'Open album', vi: 'Xem album', ja: 'アルバムを見る' },
 }
 const POLES = [0.24, 0.5, 0.77] // when, between two places, a pole whips past
 
+// Only the photos that are there: an empty slot never shows in the album.
+const photosOf = (tr) => tr.album.filter((id) => !resolveMedia(id).isPlaceholder)
 // Own clip once there is one, else the painting of the place.
 const viewOf = (tr) => {
   const own = resolveMedia(tr.clip)
@@ -70,12 +72,12 @@ export default function S08Travel() {
         <p className="pass__cap">{t(tr.caption, lang)}</p>
         {tr.isOrigin && <p className="pass__origin">★ {t(C.origin, lang)}</p>}
         {tr.isOrigin && <button type="button" className="btn btn--primary pass__btn" onClick={() => scrollToId('s02', { reducedMotion: reduced })}>↺ {t(C.back, lang)}</button>}
-        {tr.album.some((id) => !resolveMedia(id).isPlaceholder) && <button type="button" className="btn btn--primary pass__btn" onClick={() => setAlbum(tr)}>{t(C.album, lang)}</button>}
+        {photosOf(tr).length > 0 && <button type="button" className="btn btn--primary pass__btn" onClick={() => setAlbum(tr)}>{t(C.album, lang)}</button>}
       </div>
       <span className="pass__stamp" aria-hidden="true">{!resolveMedia(tr.stamp).isPlaceholder && <MediaSlot id={tr.stamp} compact />}</span>
     </article>
   )
-  const box = album && <Lightbox items={album.album} index={0} onClose={() => setAlbum(null)} />
+  const box = album && <Lightbox items={photosOf(album)} index={0} onClose={() => setAlbum(null)} />
 
   if (reduced) {
     return (

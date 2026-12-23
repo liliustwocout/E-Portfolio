@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import useCardFonts from '../hooks/useCardFonts.js'
 import { CARD_H, CARD_W, drawCardFace } from '../lib/cardFace.js'
 import { CARD_STEP, VISIBLE, hookPoint, slideSteps, stringWidth } from '../lib/layout.js'
 
@@ -7,7 +8,8 @@ const clamp = (x, a, b) => Math.min(b, Math.max(a, x))
 
 function Face({ award, lang, side }) {
   const ref = useRef(null)
-  useEffect(() => { drawCardFace(ref.current.getContext('2d'), award, lang, side) }, [award, lang, side])
+  const fonts = useCardFonts(award, lang)
+  useEffect(() => { drawCardFace(ref.current.getContext('2d'), award, lang, side) }, [award, lang, side, fonts])
   return <canvas ref={ref} className={`award__face award__face--${side}`} width={CARD_W} height={CARD_H} />
 }
 

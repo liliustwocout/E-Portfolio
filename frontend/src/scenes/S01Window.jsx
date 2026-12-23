@@ -6,6 +6,7 @@ import useSceneProgress from '../hooks/useSceneProgress.js'
 import useReducedMotion from '../hooks/useReducedMotion.js'
 import { resolveMedia } from '../lib/media.js'
 import { rangeProgress, scrollToId } from '../lib/scroll.js'
+import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 
 // Window rectangles in % of the carriage art (G1.interior, 16:9).
@@ -74,7 +75,7 @@ export default function S01Window() {
     <div ref={wrap} className="s01">
       <div className="s01__stage stage">
         <div className="s01__carriage" style={{ transform: `scale(${1 + zoom * 3.2})`, transformOrigin: origin }}>
-          <div ref={views} className="s01__views" role="img" aria-label={lang === 'vi' ? 'Đồng quê trôi qua cửa sổ tàu' : 'Countryside passing the train windows'}>
+          <div ref={views} className="s01__views" role="img" aria-label={t({ en: 'Countryside passing the train windows', vi: 'Đồng quê trôi qua cửa sổ tàu', ja: '車窓を流れる田園風景' }, lang)}>
             {VIEW.map((name) => {
               const m = resolveMedia(`V1.${name}`)
               return m.isPlaceholder ? null : (
@@ -98,7 +99,7 @@ export default function S01Window() {
           </div>
         </div>
         <button type="button" className="s01__down" style={{ opacity: 1 - rangeProgress(zoom, 0.03, 0.16), visibility: zoom > 0.16 ? 'hidden' : 'visible' }}
-          aria-label={lang === 'vi' ? 'Cuộn xuống' : 'Scroll down'} onClick={() => scrollToId('s02', { reducedMotion: reduced })}>
+          aria-label={t({ en: 'Scroll down', vi: 'Cuộn xuống', ja: '下へスクロール' }, lang)} onClick={() => scrollToId('s02', { reducedMotion: reduced })}>
           <svg viewBox="0 0 60 66" aria-hidden="true"><path d="M23 5C27 3 34 4 38 5C37 14 37 22 38 31C43 30 49 30 55 32C48 43 40 53 30 62C21 53 12 43 5 32C11 30 17 30 22 31C24 22 24 14 23 5Z" /></svg>
         </button>
       </div>

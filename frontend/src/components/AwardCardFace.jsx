@@ -3,6 +3,7 @@ import MediaSlot from './MediaSlot.jsx'
 import { t } from '../lib/i18n.js'
 import { useLang } from '../lib/LangContext.jsx'
 import { inkFor } from '../lib/cardFace.js'
+import { resolveMedia } from '../lib/media.js'
 
 // 2D card for small screens / no WebGL: tap to flip (CSS 3D).
 export function AwardCard2D({ award }) {
@@ -18,7 +19,9 @@ export function AwardCard2D({ award }) {
           <span className="acard__date">{award.date}</span>
         </span>
         <span className="acard__face acard__back">
-          <MediaSlot id={award.image} compact />
+          {award.proof && !resolveMedia(award.proof).isPlaceholder
+            ? <span className="acard__proof"><MediaSlot id={award.proof} fit="contain" /></span>
+            : <MediaSlot id={award.image} compact />}
           <span className="acard__sum">{t(award.summary, lang)}</span>
         </span>
       </span>

@@ -1,10 +1,10 @@
 [
   {
     "id": "ha-giang",
-    "place": { "en": "Hà Giang", "vi": "Hà Giang" },
-    "province": { "en": "Hà Giang", "vi": "Hà Giang" },
+    "place": { "en": "Hà Giang", "vi": "Hà Giang", "ja": "ハザン" },
+    "province": { "en": "Hà Giang", "vi": "Hà Giang", "ja": "ハザン" },
     "date": "TODO",
-    "caption": { "en": "Mã Pì Lèng pass, the jade-green Nho Quế river.", "vi": "Đèo Mã Pì Lèng, sông Nho Quế xanh ngọc." },
+    "caption": { "en": "Mã Pì Lèng pass, the jade-green Nho Quế river.", "vi": "Đèo Mã Pì Lèng, sông Nho Quế xanh ngọc.", "ja": "マピレン峠と、翡翠色のニョクエ川。" },
     "clip": "P7.ha-giang.clip",
     "poster": "P7.ha-giang.album-1",
     "album": ["P7.ha-giang.album-1", "P7.ha-giang.album-2", "P7.ha-giang.album-3"],
@@ -13,10 +13,10 @@
   },
   {
     "id": "tam-dao",
-    "place": { "en": "Tam Đảo", "vi": "Tam Đảo" },
-    "province": { "en": "Vĩnh Phúc", "vi": "Vĩnh Phúc" },
+    "place": { "en": "Tam Đảo", "vi": "Tam Đảo", "ja": "タムダオ" },
+    "province": { "en": "Vĩnh Phúc", "vi": "Vĩnh Phúc", "ja": "ヴィンフック省" },
     "date": "TODO",
-    "caption": { "en": "A little town inside the clouds.", "vi": "Thị trấn nằm trong mây." },
+    "caption": { "en": "A little town inside the clouds.", "vi": "Thị trấn nằm trong mây.", "ja": "雲の中にある小さな町。" },
     "clip": "P7.tam-dao.clip",
     "poster": "P7.tam-dao.album-1",
     "album": ["P7.tam-dao.album-1", "P7.tam-dao.album-2", "P7.tam-dao.album-3"],
@@ -26,13 +26,13 @@
   {
     "id": "ta-xua",
     "isOrigin": true,
-    "place": { "en": "Tà Xùa", "vi": "Tà Xùa" },
-    "province": { "en": "Sơn La", "vi": "Sơn La" },
+    "place": { "en": "Tà Xùa", "vi": "Tà Xùa", "ja": "タースア" },
+    "province": { "en": "Sơn La", "vi": "Sơn La", "ja": "ソンラ省" },
     "date": "TODO",
-    "caption": { "en": "Where the journey begins: the dinosaur-spine ridge above a sea of clouds.", "vi": "Nơi hành trình bắt đầu: sống lưng khủng long trên biển mây." },
+    "caption": { "en": "Where the journey begins: the dinosaur-spine ridge above a sea of clouds.", "vi": "Nơi hành trình bắt đầu: sống lưng khủng long trên biển mây.", "ja": "旅の始まりの場所。雲海の上に続く「恐竜の背骨」の尾根。" },
     "clip": "P7.ta-xua.clip",
     "poster": "P7.ta-xua.album-1",
-    "album": ["P7.ta-xua.album-1", "P7.ta-xua.album-2", "P7.ta-xua.album-3"],
+    "album": ["P7.ta-xua.album-1", "P7.ta-xua.album-2", "P7.ta-xua.album-3", "P7.ta-xua.album-4"],
     "stamp": "G10.stamp-ta-xua",
     "lat": 21.31, "lon": 104.47
   }

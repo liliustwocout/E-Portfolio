@@ -4,6 +4,7 @@ import { useTexture } from '@react-three/drei'
 import { BallCollider, CuboidCollider, Physics, RigidBody, useRopeJoint, useSphericalJoint } from '@react-three/rapier'
 import { MeshLineGeometry, MeshLineMaterial } from 'meshline'
 import * as THREE from 'three'
+import useCardFonts from '../hooks/useCardFonts.js'
 import { CARD_H, CARD_W, drawCardFace } from '../lib/cardFace.js'
 import { CARD_STEP, VISIBLE, hookPoint, slideSteps, stringWidth } from '../lib/layout.js'
 
@@ -15,6 +16,7 @@ const ROPE_TOP = 0.15 // where the lantern string starts, as a share of the stag
 const CORD = 0.05 // one of the three cord segments, same unit
 
 function useCardTextures(award, lang) {
+  const fonts = useCardFonts(award, lang)
   return useMemo(() => {
     const make = (side) => {
       const c = document.createElement('canvas'); c.width = CARD_W * TEX_SCALE; c.height = CARD_H * TEX_SCALE
@@ -25,7 +27,8 @@ function useCardTextures(award, lang) {
       return tex
     }
     return { front: make('front'), back: make('back') }
-  }, [award, lang])
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- painted again when the letters arrive
+  }, [award, lang, fonts])
 }
 
 const DYNAMIC = 0, KINEMATIC = 2 // rapier body types
